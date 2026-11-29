@@ -93,7 +93,7 @@
   <channel id="rsn-philadelphia.eastCoast">
     <display-name>RSN PHILADELPHIA (EAST)</display-name>
   </channel>
-  <programme start="20261129033513 -0300" stop="20261129043444 -0300" channel="1786.13go">
+  <programme start="20261129034317 -0300" stop="20261129043444 -0300" channel="1786.13go">
     <title lang="es">Río Oscuro</title>
     <desc lang="es">Río Oscuro | Capítulo 27 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
@@ -285,11 +285,7 @@
     <title lang="es">Probando el barrio</title>
     <desc lang="es">Probando el Barrio | Capítulo 09 | </desc>
   </programme>
-  <programme start="20261129015935 -0300" stop="20261129033918 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 109 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261129033918 -0300" stop="20261129051707 -0300" channel="1814.13go">
+  <programme start="20261129034035 -0300" stop="20261129051707 -0300" channel="1814.13go">
     <title lang="es">Vecinos al Límite</title>
     <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 110 | </desc>
   </programme>
@@ -364,6 +360,10 @@
   <programme start="20261130002840 -0300" stop="20261130020909 -0300" channel="1814.13go">
     <title lang="es">Mundos Opuestos</title>
     <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 108 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
+  </programme>
+  <programme start="20261130020909 -0300" stop="20261130035119 -0300" channel="1814.13go">
+    <title lang="es">Mundos Opuestos</title>
+    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 109 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
   </programme>
   <programme start="20261129023635 -0300" stop="20261129041350 -0300" channel="1828.13go">
     <title lang="es">Lugares que Hablan</title>
