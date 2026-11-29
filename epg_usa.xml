@@ -93,289 +93,281 @@
   <channel id="rsn-philadelphia.eastCoast">
     <display-name>RSN PHILADELPHIA (EAST)</display-name>
   </channel>
-  <programme start="20261129034317 -0300" stop="20261129043444 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 27 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261129043444 -0300" stop="20261129053401 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 28 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261129053402 -0300" stop="20261129064201 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 20 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129064201 -0300" stop="20261129074244 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 21 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129074244 -0300" stop="20261129084142 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 22 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129084142 -0300" stop="20261129094502 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 17 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129094502 -0300" stop="20261129104232 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 18 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129104232 -0300" stop="20261129114055 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 19 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129114055 -0300" stop="20261129124158 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 20 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129124158 -0300" stop="20261129134242 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 21 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129134242 -0300" stop="20261129144140 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 22 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129144140 -0300" stop="20261129154500 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 17 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129154500 -0300" stop="20261129164230 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 18 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129164230 -0300" stop="20261129174053 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 19 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129174053 -0300" stop="20261129184156 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 20 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129184156 -0300" stop="20261129194240 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 21 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129194240 -0300" stop="20261129204138 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 22 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261129204138 -0300" stop="20261129213652 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 25 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261129213652 -0300" stop="20261129223705 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 26 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261129223705 -0300" stop="20261129233641 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 27 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261129233641 -0300" stop="20261130003554 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 28 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261130003554 -0300" stop="20261130013618 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 29 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261130013618 -0300" stop="20261130023651 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 25 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261130023651 -0300" stop="20261130033704 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 26 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261129025622 -0300" stop="20261129035220 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 05 | Viña | </desc>
-  </programme>
-  <programme start="20261129035220 -0300" stop="20261129045118 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 06 | Maipú | </desc>
-  </programme>
-  <programme start="20261129045119 -0300" stop="20261129054806 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 07 | Playa Ancha | </desc>
-  </programme>
-  <programme start="20261129054806 -0300" stop="20261129065332 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 08 | Parque Bustamante | </desc>
-  </programme>
-  <programme start="20261129065332 -0300" stop="20261129075840 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 05 | Viña | </desc>
-  </programme>
-  <programme start="20261129075840 -0300" stop="20261129085736 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 06 | Maipú | </desc>
-  </programme>
-  <programme start="20261129085736 -0300" stop="20261129095422 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 07 | Playa Ancha | </desc>
-  </programme>
-  <programme start="20261129095422 -0300" stop="20261129105945 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 08 | Parque Bustamante | </desc>
-  </programme>
-  <programme start="20261129105945 -0300" stop="20261129115627 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 09 | </desc>
-  </programme>
-  <programme start="20261129115627 -0300" stop="20261129125732 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 05 | Viña | </desc>
-  </programme>
-  <programme start="20261129125732 -0300" stop="20261129135628 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 06 | Maipú | </desc>
-  </programme>
-  <programme start="20261129135628 -0300" stop="20261129145314 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 07 | Playa Ancha | </desc>
-  </programme>
-  <programme start="20261129145314 -0300" stop="20261129155837 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 08 | Parque Bustamante | </desc>
-  </programme>
-  <programme start="20261129155837 -0300" stop="20261129165519 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 09 | </desc>
-  </programme>
-  <programme start="20261129165519 -0300" stop="20261129175624 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 05 | Viña | </desc>
-  </programme>
-  <programme start="20261129175624 -0300" stop="20261129185520 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 06 | Maipú | </desc>
-  </programme>
-  <programme start="20261129185520 -0300" stop="20261129195206 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 07 | Playa Ancha | </desc>
-  </programme>
-  <programme start="20261129195206 -0300" stop="20261129205729 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 08 | Parque Bustamante | </desc>
-  </programme>
-  <programme start="20261129205729 -0300" stop="20261129215411 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 09 | </desc>
-  </programme>
-  <programme start="20261129215411 -0300" stop="20261129225516 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 05 | Viña | </desc>
-  </programme>
-  <programme start="20261129225516 -0300" stop="20261129235412 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 06 | Maipú | </desc>
-  </programme>
-  <programme start="20261129235412 -0300" stop="20261130005058 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 07 | Playa Ancha | </desc>
-  </programme>
-  <programme start="20261130005058 -0300" stop="20261130015621 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 08 | Parque Bustamante | </desc>
-  </programme>
-  <programme start="20261130015621 -0300" stop="20261130025303 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | Capítulo 09 | </desc>
-  </programme>
-  <programme start="20261129034035 -0300" stop="20261129051707 -0300" channel="1814.13go">
-    <title lang="es">Vecinos al Límite</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 110 | </desc>
-  </programme>
-  <programme start="20261129051708 -0300" stop="20261129070321 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 01 | </desc>
-  </programme>
-  <programme start="20261129070321 -0300" stop="20261129080115 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 02 | </desc>
-  </programme>
-  <programme start="20261129080115 -0300" stop="20261129090145 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 03 | </desc>
-  </programme>
-  <programme start="20261129090145 -0300" stop="20261129100625 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 04 | </desc>
-  </programme>
-  <programme start="20261129100625 -0300" stop="20261129110233 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 05 | </desc>
-  </programme>
-  <programme start="20261129110233 -0300" stop="20261129120321 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 01 | </desc>
-  </programme>
-  <programme start="20261129120321 -0300" stop="20261129130115 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 02 | </desc>
-  </programme>
-  <programme start="20261129130115 -0300" stop="20261129140145 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 03 | </desc>
-  </programme>
-  <programme start="20261129140145 -0300" stop="20261129150625 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 04 | </desc>
-  </programme>
-  <programme start="20261129150625 -0300" stop="20261129160233 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 05 | </desc>
-  </programme>
-  <programme start="20261129160233 -0300" stop="20261129170321 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 01 | </desc>
-  </programme>
-  <programme start="20261129170321 -0300" stop="20261129180115 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 02 | </desc>
-  </programme>
-  <programme start="20261129180115 -0300" stop="20261129190145 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 03 | </desc>
-  </programme>
-  <programme start="20261129190145 -0300" stop="20261129200625 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 04 | </desc>
-  </programme>
-  <programme start="20261129200625 -0300" stop="20261129210233 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 05 | </desc>
-  </programme>
-  <programme start="20261129210233 -0300" stop="20261129225358 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 106 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261129225358 -0300" stop="20261130002840 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 107 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261130002840 -0300" stop="20261130020909 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 108 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261130020909 -0300" stop="20261130035119 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 109 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261129023635 -0300" stop="20261129041350 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 03 | </desc>
-  </programme>
-  <programme start="20261129041350 -0300" stop="20261129054947 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 02 | </desc>
-  </programme>
-  <programme start="20261129054947 -0300" stop="20261129072749 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 01 | Ultimo Lugar de la Carretera Austral | </desc>
+  <programme start="20261129084957 -0300" stop="20261129094552 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 36 | </desc>
+  </programme>
+  <programme start="20261129094552 -0300" stop="20261129104539 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 37 | </desc>
+  </programme>
+  <programme start="20261129104539 -0300" stop="20261129114543 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 38 | </desc>
+  </programme>
+  <programme start="20261129114543 -0300" stop="20261129124522 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 39 | </desc>
+  </programme>
+  <programme start="20261129124522 -0300" stop="20261129134644 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 40 | </desc>
+  </programme>
+  <programme start="20261129134645 -0300" stop="20261129144455 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 41 | </desc>
+  </programme>
+  <programme start="20261129144455 -0300" stop="20261129154605 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 36 | </desc>
+  </programme>
+  <programme start="20261129154605 -0300" stop="20261129164552 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 37 | </desc>
+  </programme>
+  <programme start="20261129164552 -0300" stop="20261129174556 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 38 | </desc>
+  </programme>
+  <programme start="20261129174556 -0300" stop="20261129184535 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 39 | </desc>
+  </programme>
+  <programme start="20261129184535 -0300" stop="20261129194657 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 40 | </desc>
+  </programme>
+  <programme start="20261129194658 -0300" stop="20261129204508 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 41 | </desc>
+  </programme>
+  <programme start="20261129204508 -0300" stop="20261129213716 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 85 | </desc>
+  </programme>
+  <programme start="20261129213717 -0300" stop="20261129222336 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 86 | </desc>
+  </programme>
+  <programme start="20261129222336 -0300" stop="20261129231007 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 87 | </desc>
+  </programme>
+  <programme start="20261129231007 -0300" stop="20261129235142 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 88 | </desc>
+  </programme>
+  <programme start="20261129235143 -0300" stop="20261130004031 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 89 | </desc>
+  </programme>
+  <programme start="20261130004031 -0300" stop="20261130012225 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 85 | </desc>
+  </programme>
+  <programme start="20261130012226 -0300" stop="20261130020845 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 86 | </desc>
+  </programme>
+  <programme start="20261130020845 -0300" stop="20261130025515 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 87 | </desc>
+  </programme>
+  <programme start="20261130025515 -0300" stop="20261130033651 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 88 | </desc>
+  </programme>
+  <programme start="20261130033651 -0300" stop="20261130042539 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 89 | </desc>
+  </programme>
+  <programme start="20261130042540 -0300" stop="20261130050734 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 85 | </desc>
+  </programme>
+  <programme start="20261130050734 -0300" stop="20261130055353 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 86 | </desc>
+  </programme>
+  <programme start="20261130055353 -0300" stop="20261130064800 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 39 | </desc>
+  </programme>
+  <programme start="20261130064800 -0300" stop="20261130074921 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 40 | </desc>
+  </programme>
+  <programme start="20261130074921 -0300" stop="20261130084729 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 41 | </desc>
+  </programme>
+  <programme start="20261129085410 -0300" stop="20261129094810 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres | </desc>
+  </programme>
+  <programme start="20261129094811 -0300" stop="20261129103414 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 2) | </desc>
+  </programme>
+  <programme start="20261129103415 -0300" stop="20261129114858 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 3) | </desc>
+  </programme>
+  <programme start="20261129114859 -0300" stop="20261129124747 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Costa Amalfitana y Nápoles | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129124748 -0300" stop="20261129135058 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Siena | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129135058 -0300" stop="20261129144826 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres | </desc>
+  </programme>
+  <programme start="20261129144826 -0300" stop="20261129153430 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 2) | </desc>
+  </programme>
+  <programme start="20261129153430 -0300" stop="20261129164913 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 3) | </desc>
+  </programme>
+  <programme start="20261129164914 -0300" stop="20261129174802 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Costa Amalfitana y Nápoles | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129174803 -0300" stop="20261129185113 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Siena | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129185114 -0300" stop="20261129194841 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres | </desc>
+  </programme>
+  <programme start="20261129194841 -0300" stop="20261129203445 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 2) | </desc>
+  </programme>
+  <programme start="20261129203445 -0300" stop="20261129214928 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 3) | </desc>
+  </programme>
+  <programme start="20261129214929 -0300" stop="20261129224817 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Costa Amalfitana y Nápoles | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129224818 -0300" stop="20261129235128 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Siena | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129235129 -0300" stop="20261130004856 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres | </desc>
+  </programme>
+  <programme start="20261130004857 -0300" stop="20261130013500 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 2) | </desc>
+  </programme>
+  <programme start="20261130013501 -0300" stop="20261130024944 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 3) | </desc>
+  </programme>
+  <programme start="20261130024944 -0300" stop="20261130034833 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Costa Amalfitana y Nápoles | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261130034833 -0300" stop="20261130045144 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Siena | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261130045144 -0300" stop="20261130054911 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres | </desc>
+  </programme>
+  <programme start="20261130054912 -0300" stop="20261130063516 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Inglaterra</title>
+    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 2) | </desc>
+  </programme>
+  <programme start="20261130063516 -0300" stop="20261130075046 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Costa Amalfitana y Nápoles | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261130075046 -0300" stop="20261130085355 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: Italia</title>
+    <desc lang="es">City Tour On Tour: Italia | Siena | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  </programme>
+  <programme start="20261129081810 -0300" stop="20261129092801 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 07 | </desc>
+  </programme>
+  <programme start="20261129092802 -0300" stop="20261129102821 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 08 | </desc>
+  </programme>
+  <programme start="20261129102822 -0300" stop="20261129113016 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 09 | </desc>
+  </programme>
+  <programme start="20261129113017 -0300" stop="20261129123753 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 05 | </desc>
+  </programme>
+  <programme start="20261129123753 -0300" stop="20261129134823 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 06 | </desc>
+  </programme>
+  <programme start="20261129134824 -0300" stop="20261129150009 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 07 | </desc>
+  </programme>
+  <programme start="20261129150009 -0300" stop="20261129160029 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 08 | </desc>
+  </programme>
+  <programme start="20261129160029 -0300" stop="20261129170224 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 09 | </desc>
+  </programme>
+  <programme start="20261129170224 -0300" stop="20261129181001 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 05 | </desc>
+  </programme>
+  <programme start="20261129181001 -0300" stop="20261129192031 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 06 | </desc>
+  </programme>
+  <programme start="20261129192032 -0300" stop="20261129203216 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 07 | </desc>
+  </programme>
+  <programme start="20261129203217 -0300" stop="20261129215230 -0300" channel="1814.13go">
+    <title lang="es">Amor Ciego 2</title>
+    <desc lang="es">Amor Ciego 2 | Capítulo 04 | </desc>
+  </programme>
+  <programme start="20261129215231 -0300" stop="20261129225914 -0300" channel="1814.13go">
+    <title lang="es">Amor Ciego 2</title>
+    <desc lang="es">Amor Ciego 2 | Capítulo 05 | </desc>
+  </programme>
+  <programme start="20261129225915 -0300" stop="20261130001220 -0300" channel="1814.13go">
+    <title lang="es">Amor Ciego 2</title>
+    <desc lang="es">Amor Ciego 2 | Capítulo 06 | </desc>
+  </programme>
+  <programme start="20261130001220 -0300" stop="20261130024442 -0300" channel="1814.13go">
+    <title lang="es">Amor Ciego 2</title>
+    <desc lang="es">Amor Ciego 2 | Capítulo 07 | </desc>
+  </programme>
+  <programme start="20261130024443 -0300" stop="20261130051849 -0300" channel="1814.13go">
+    <title lang="es">Amor Ciego</title>
+    <desc lang="es">Amor Ciego 2 | Capítulo 08 | </desc>
+  </programme>
+  <programme start="20261130051850 -0300" stop="20261130071819 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 05 | </desc>
+  </programme>
+  <programme start="20261130071819 -0300" stop="20261130082848 -0300" channel="1814.13go">
+    <title lang="es">Ellos la hicieron</title>
+    <desc lang="es">Ellos la hicieron | Capítulo 06 | </desc>
   </programme>
   <programme start="20261129072749 -0300" stop="20261129090142 -0300" channel="1828.13go">
     <title lang="es">Lugares que Hablan</title>
@@ -401,275 +393,311 @@
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares Que Hablan | T14 | Capítulo 04 | </desc>
   </programme>
-  <programme start="20261129030110 -0300" stop="20261129041619 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Maná | Viña 2003 | </desc>
+  <programme start="20261129165421 -0300" stop="20261129183136 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 03 | </desc>
   </programme>
-  <programme start="20261129041620 -0300" stop="20261129051347 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Luis Guerra | Viña 2000 | </desc>
+  <programme start="20261129183136 -0300" stop="20261129200733 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 02 | </desc>
   </programme>
-  <programme start="20261129051347 -0300" stop="20261129061002 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Enrique Iglesias | Viña 2000 | </desc>
+  <programme start="20261129200733 -0300" stop="20261129214535 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 01 | Ultimo Lugar de la Carretera Austral | </desc>
   </programme>
-  <programme start="20261129061003 -0300" stop="20261129065721 -0300" channel="1844.13go">
+  <programme start="20261129081507 -0300" stop="20261129092638 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación DJ Méndez | Viña 2004 | </desc>
+    <desc lang="es">Miguel Bosé | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129065722 -0300" stop="20261129081931 -0300" channel="1844.13go">
+  <programme start="20261129092639 -0300" stop="20261129100927 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Maná | Viña 2003 | </desc>
+    <desc lang="es">Presentación Douglas | Viña 2004 | </desc>
   </programme>
-  <programme start="20261129081931 -0300" stop="20261129091654 -0300" channel="1844.13go">
+  <programme start="20261129100928 -0300" stop="20261129104039 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Luis Guerra | Viña 2000 | </desc>
+    <desc lang="es">Amango | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129091654 -0300" stop="20261129101307 -0300" channel="1844.13go">
+  <programme start="20261129104039 -0300" stop="20261129105900 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Enrique Iglesias | Viña 2000 | </desc>
+    <desc lang="es">Natalia Oreiro | Viña 2001 | </desc>
   </programme>
-  <programme start="20261129101307 -0300" stop="20261129110022 -0300" channel="1844.13go">
+  <programme start="20261129105901 -0300" stop="20261129121304 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación DJ Méndez | Viña 2004 | </desc>
+    <desc lang="es">Earth, Wind &amp; Fire | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129110022 -0300" stop="20261129121929 -0300" channel="1844.13go">
+  <programme start="20261129121304 -0300" stop="20261129132645 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Maná | Viña 2003 | </desc>
+    <desc lang="es">Miguel Bosé | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129121929 -0300" stop="20261129131652 -0300" channel="1844.13go">
+  <programme start="20261129132645 -0300" stop="20261129140933 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Luis Guerra | Viña 2000 | </desc>
+    <desc lang="es">Presentación Douglas | Viña 2004 | </desc>
   </programme>
-  <programme start="20261129131652 -0300" stop="20261129141305 -0300" channel="1844.13go">
+  <programme start="20261129140934 -0300" stop="20261129144045 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Enrique Iglesias | Viña 2000 | </desc>
+    <desc lang="es">Amango | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129141305 -0300" stop="20261129150020 -0300" channel="1844.13go">
+  <programme start="20261129144046 -0300" stop="20261129145907 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación DJ Méndez | Viña 2004 | </desc>
+    <desc lang="es">Natalia Oreiro | Viña 2001 | </desc>
   </programme>
-  <programme start="20261129150020 -0300" stop="20261129161927 -0300" channel="1844.13go">
+  <programme start="20261129145907 -0300" stop="20261129161311 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Maná | Viña 2003 | </desc>
+    <desc lang="es">Earth, Wind &amp; Fire | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129161927 -0300" stop="20261129171650 -0300" channel="1844.13go">
+  <programme start="20261129161311 -0300" stop="20261129172651 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Luis Guerra | Viña 2000 | </desc>
+    <desc lang="es">Miguel Bosé | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129171650 -0300" stop="20261129181303 -0300" channel="1844.13go">
+  <programme start="20261129172652 -0300" stop="20261129180940 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Enrique Iglesias | Viña 2000 | </desc>
+    <desc lang="es">Presentación Douglas | Viña 2004 | </desc>
   </programme>
-  <programme start="20261129181303 -0300" stop="20261129190018 -0300" channel="1844.13go">
+  <programme start="20261129180941 -0300" stop="20261129184052 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación DJ Méndez | Viña 2004 | </desc>
+    <desc lang="es">Amango | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129190018 -0300" stop="20261129201925 -0300" channel="1844.13go">
+  <programme start="20261129184052 -0300" stop="20261129185913 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Maná | Viña 2003 | </desc>
+    <desc lang="es">Natalia Oreiro | Viña 2001 | </desc>
   </programme>
-  <programme start="20261129201925 -0300" stop="20261129211648 -0300" channel="1844.13go">
+  <programme start="20261129185914 -0300" stop="20261129201317 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Luis Guerra | Viña 2000 | </desc>
+    <desc lang="es">Earth, Wind &amp; Fire | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129211648 -0300" stop="20261129221301 -0300" channel="1844.13go">
+  <programme start="20261129201317 -0300" stop="20261129212658 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Enrique Iglesias | Viña 2000 | </desc>
+    <desc lang="es">Miguel Bosé | Viña 2008 | </desc>
   </programme>
-  <programme start="20261129221301 -0300" stop="20261129230016 -0300" channel="1844.13go">
+  <programme start="20261129212658 -0300" stop="20261129220946 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación DJ Méndez | Viña 2004 | </desc>
+    <desc lang="es">Presentación Douglas | Viña 2004 | </desc>
   </programme>
-  <programme start="20261129230016 -0300" stop="20261130001923 -0300" channel="1844.13go">
+  <programme start="20261129220947 -0300" stop="20261129224058 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Maná | Viña 2003 | </desc>
+    <desc lang="es">Amango | Viña 2008 | </desc>
   </programme>
-  <programme start="20261130001923 -0300" stop="20261130011646 -0300" channel="1844.13go">
+  <programme start="20261129224059 -0300" stop="20261129225920 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Luis Guerra | Viña 2000 | </desc>
+    <desc lang="es">Natalia Oreiro | Viña 2001 | </desc>
   </programme>
-  <programme start="20261130011646 -0300" stop="20261130021259 -0300" channel="1844.13go">
+  <programme start="20261129225920 -0300" stop="20261130001324 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Enrique Iglesias | Viña 2000 | </desc>
+    <desc lang="es">Earth, Wind &amp; Fire | Viña 2008 | </desc>
   </programme>
-  <programme start="20261130021259 -0300" stop="20261130030014 -0300" channel="1844.13go">
+  <programme start="20261130001324 -0300" stop="20261130012705 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación DJ Méndez | Viña 2004 | </desc>
+    <desc lang="es">Miguel Bosé | Viña 2008 | </desc>
   </programme>
-  <programme start="20261128055902 -0300" stop="20261128061450 -0300" channel="1924.13go">
+  <programme start="20261130012705 -0300" stop="20261130020953 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Douglas | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261130020954 -0300" stop="20261130024105 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Amango | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261130024105 -0300" stop="20261130025927 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Natalia Oreiro | Viña 2001 | </desc>
+  </programme>
+  <programme start="20261130025927 -0300" stop="20261130041330 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Earth, Wind &amp; Fire | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261130041331 -0300" stop="20261130052711 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Miguel Bosé | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261130052712 -0300" stop="20261130061000 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Douglas | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261130061001 -0300" stop="20261130064112 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Amango | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261130064112 -0300" stop="20261130065933 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Natalia Oreiro | Viña 2001 | </desc>
+  </programme>
+  <programme start="20261130065933 -0300" stop="20261130081637 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Earth, Wind &amp; Fire | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261128055900 -0300" stop="20261128061448 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 78 | Cuando La Perdí | </desc>
   </programme>
-  <programme start="20261128061450 -0300" stop="20261128065251 -0300" channel="1924.13go">
+  <programme start="20261128061448 -0300" stop="20261128065249 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 79 | Contrato De Amor | </desc>
   </programme>
-  <programme start="20261128065251 -0300" stop="20261128071717 -0300" channel="1924.13go">
+  <programme start="20261128065249 -0300" stop="20261128071715 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 80 | Cobardía | </desc>
   </programme>
-  <programme start="20261128071717 -0300" stop="20261128083008 -0300" channel="1924.13go">
+  <programme start="20261128071715 -0300" stop="20261128083006 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | El Norte y sus misterios | </desc>
   </programme>
-  <programme start="20261128083008 -0300" stop="20261128100220 -0300" channel="1924.13go">
+  <programme start="20261128083006 -0300" stop="20261128100218 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | El Norte y sus secretos | </desc>
   </programme>
-  <programme start="20261128100220 -0300" stop="20261128112829 -0300" channel="1924.13go">
+  <programme start="20261128100218 -0300" stop="20261128112827 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | Nuestro Norte Viviente | </desc>
   </programme>
-  <programme start="20261128112829 -0300" stop="20261128125231 -0300" channel="1924.13go">
+  <programme start="20261128112827 -0300" stop="20261128125229 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T15 | Capítulo 12 | Lagos y volcanes | </desc>
   </programme>
-  <programme start="20261128125231 -0300" stop="20261128135203 -0300" channel="1924.13go">
+  <programme start="20261128125229 -0300" stop="20261128135201 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | Temporada 2 | Capítulo 11 | Shanghái | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261128135203 -0300" stop="20261128141855 -0300" channel="1924.13go">
+  <programme start="20261128135201 -0300" stop="20261128141853 -0300" channel="1924.13go">
     <title lang="es">Pulentos</title>
     <desc lang="es">Pulentos | Aquelarre | </desc>
   </programme>
-  <programme start="20261128141855 -0300" stop="20261128153008 -0300" channel="1924.13go">
+  <programme start="20261128141853 -0300" stop="20261128153006 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | El Norte y sus misterios | </desc>
   </programme>
-  <programme start="20261128153008 -0300" stop="20261128170220 -0300" channel="1924.13go">
+  <programme start="20261128153006 -0300" stop="20261128170218 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | El Norte y sus secretos | </desc>
   </programme>
-  <programme start="20261128170220 -0300" stop="20261128182829 -0300" channel="1924.13go">
+  <programme start="20261128170218 -0300" stop="20261128182827 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | Nuestro Norte Viviente | </desc>
   </programme>
-  <programme start="20261128182829 -0300" stop="20261128195231 -0300" channel="1924.13go">
+  <programme start="20261128182827 -0300" stop="20261128195229 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T15 | Capítulo 12 | Lagos y volcanes | </desc>
   </programme>
-  <programme start="20261128195231 -0300" stop="20261128205203 -0300" channel="1924.13go">
+  <programme start="20261128195229 -0300" stop="20261128205201 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | Temporada 2 | Capítulo 11 | Shanghái | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261128205203 -0300" stop="20261128230025 -0300" channel="1924.13go">
+  <programme start="20261128205201 -0300" stop="20261128230023 -0300" channel="1924.13go">
     <title lang="es">Diana</title>
     <desc lang="es">Diana | Capítulo 08 | Diana Bolocco protagoniza una noche delirante, dinámica, diferente y divertida con grandes invitados.</desc>
   </programme>
-  <programme start="20261128230025 -0300" stop="20261129012954 -0300" channel="1924.13go">
+  <programme start="20261128230023 -0300" stop="20261129012952 -0300" channel="1924.13go">
     <title lang="es">Raquel y César Antonio</title>
     <desc lang="es">Raquel y César Antonio presentan | Temporada 1982 | Capítulo 05 | </desc>
   </programme>
-  <programme start="20261129012954 -0300" stop="20261129050025 -0300" channel="1924.13go">
+  <programme start="20261129012952 -0300" stop="20261129050023 -0300" channel="1924.13go">
     <title lang="es">Diana</title>
     <desc lang="es">Diana | Capítulo 08 | Diana Bolocco protagoniza una noche delirante, dinámica, diferente y divertida con grandes invitados.</desc>
   </programme>
-  <programme start="20261129050025 -0300" stop="20261129054855 -0300" channel="1924.13go">
+  <programme start="20261129050023 -0300" stop="20261129054853 -0300" channel="1924.13go">
     <title lang="es">Pulentos</title>
     <desc lang="es">Pulentos | Aquelarre | </desc>
   </programme>
-  <programme start="20261129054855 -0300" stop="20261129061715 -0300" channel="1924.13go">
+  <programme start="20261129054853 -0300" stop="20261129061717 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 80 | Cobardía | </desc>
   </programme>
-  <programme start="20261129061715 -0300" stop="20261129064756 -0300" channel="1924.13go">
+  <programme start="20261129061717 -0300" stop="20261129064758 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 81 | Clases De Natación | </desc>
   </programme>
-  <programme start="20261129064756 -0300" stop="20261129071925 -0300" channel="1924.13go">
+  <programme start="20261129064758 -0300" stop="20261129071927 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 82 | Cigarro Con Rouge | </desc>
   </programme>
-  <programme start="20261129071925 -0300" stop="20261129082447 -0300" channel="1924.13go">
+  <programme start="20261129071927 -0300" stop="20261129082449 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 13 | </desc>
   </programme>
-  <programme start="20261129082447 -0300" stop="20261129092955 -0300" channel="1924.13go">
+  <programme start="20261129082449 -0300" stop="20261129092957 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 14 | </desc>
   </programme>
-  <programme start="20261129092955 -0300" stop="20261129105504 -0300" channel="1924.13go">
+  <programme start="20261129092957 -0300" stop="20261129105506 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 15 | </desc>
   </programme>
-  <programme start="20261129105504 -0300" stop="20261129115153 -0300" channel="1924.13go">
+  <programme start="20261129105506 -0300" stop="20261129115155 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 01 | Tortel | </desc>
   </programme>
-  <programme start="20261129115153 -0300" stop="20261129125612 -0300" channel="1924.13go">
+  <programme start="20261129115155 -0300" stop="20261129125614 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | T2 | Capítulo 12 | Hong Kong | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261129125612 -0300" stop="20261129131337 -0300" channel="1924.13go">
+  <programme start="20261129125614 -0300" stop="20261129131339 -0300" channel="1924.13go">
     <title lang="es">Villa Dulce</title>
     <desc lang="es">Villa Dulce | Mato por Comida | </desc>
   </programme>
-  <programme start="20261129131337 -0300" stop="20261129142447 -0300" channel="1924.13go">
+  <programme start="20261129131339 -0300" stop="20261129142449 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 13 | </desc>
   </programme>
-  <programme start="20261129142447 -0300" stop="20261129152955 -0300" channel="1924.13go">
+  <programme start="20261129142449 -0300" stop="20261129152957 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 14 | </desc>
   </programme>
-  <programme start="20261129152955 -0300" stop="20261129165504 -0300" channel="1924.13go">
+  <programme start="20261129152957 -0300" stop="20261129165506 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 15 | </desc>
   </programme>
-  <programme start="20261129165504 -0300" stop="20261129175153 -0300" channel="1924.13go">
+  <programme start="20261129165506 -0300" stop="20261129175155 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 01 | Tortel | </desc>
   </programme>
-  <programme start="20261129175153 -0300" stop="20261129185612 -0300" channel="1924.13go">
+  <programme start="20261129175155 -0300" stop="20261129185614 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | T2 | Capítulo 12 | Hong Kong | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261129185612 -0300" stop="20261129191715 -0300" channel="1924.13go">
+  <programme start="20261129185614 -0300" stop="20261129191717 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 80 | Cobardía | </desc>
   </programme>
-  <programme start="20261129191715 -0300" stop="20261129194756 -0300" channel="1924.13go">
+  <programme start="20261129191717 -0300" stop="20261129194758 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 81 | Clases De Natación | </desc>
   </programme>
-  <programme start="20261129194756 -0300" stop="20261129201925 -0300" channel="1924.13go">
+  <programme start="20261129194758 -0300" stop="20261129201927 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 82 | Cigarro Con Rouge | </desc>
   </programme>
-  <programme start="20261129201925 -0300" stop="20261129204337 -0300" channel="1924.13go">
+  <programme start="20261129201927 -0300" stop="20261129204339 -0300" channel="1924.13go">
     <title lang="es">Villa Dulce</title>
     <desc lang="es">Villa Dulce | Mato por Comida | </desc>
   </programme>
-  <programme start="20261129204337 -0300" stop="20261129215651 -0300" channel="1924.13go">
+  <programme start="20261129204339 -0300" stop="20261129215653 -0300" channel="1924.13go">
     <title lang="es">Yo amo los 90</title>
     <desc lang="es">Yo amo los 90 | Capítulo 10 | </desc>
   </programme>
-  <programme start="20261129215651 -0300" stop="20261129235234 -0300" channel="1924.13go">
+  <programme start="20261129215653 -0300" stop="20261129235236 -0300" channel="1924.13go">
     <title lang="es">Raquel y César Antonio</title>
     <desc lang="es">Raquel y César Antonio presentan | Temporada 1982 | Capítulo 06 | </desc>
   </programme>
-  <programme start="20261129235234 -0300" stop="20261130005126 -0300" channel="1924.13go">
+  <programme start="20261129235236 -0300" stop="20261130005128 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 03 | Cisnes | </desc>
   </programme>
-  <programme start="20261130005126 -0300" stop="20261130015651 -0300" channel="1924.13go">
+  <programme start="20261130005128 -0300" stop="20261130015653 -0300" channel="1924.13go">
     <title lang="es">Yo amo los 90</title>
     <desc lang="es">Yo amo los 90 | Capítulo 10 | </desc>
   </programme>
-  <programme start="20261130015651 -0300" stop="20261130035234 -0300" channel="1924.13go">
+  <programme start="20261130015653 -0300" stop="20261130035236 -0300" channel="1924.13go">
     <title lang="es">Raquel y César Antonio</title>
     <desc lang="es">Raquel y César Antonio presentan | Temporada 1982 | Capítulo 06 | </desc>
   </programme>
-  <programme start="20261130035234 -0300" stop="20261130045126 -0300" channel="1924.13go">
+  <programme start="20261130035236 -0300" stop="20261130045128 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 03 | Cisnes | </desc>
   </programme>
-  <programme start="20261130045126 -0300" stop="20261130055651 -0300" channel="1924.13go">
+  <programme start="20261130045128 -0300" stop="20261130055653 -0300" channel="1924.13go">
     <title lang="es">Yo amo los 90</title>
     <desc lang="es">Yo amo los 90 | Capítulo 10 | </desc>
   </programme>
-  <programme start="20261130055651 -0300" stop="20261130061803 -0300" channel="1924.13go">
+  <programme start="20261130055653 -0300" stop="20261130061803 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 83 | Chantaje Fatal | </desc>
   </programme>
@@ -989,34 +1017,6 @@
     <title lang="es">DE TÚ A TÚ - 2021</title>
     <desc lang="es">DE TÚ A TÚ - CAP 25 - CHRISTIAN HENRÍQUEZ | </desc>
   </programme>
-  <programme start="20261129030100 -0300" stop="20261129035000 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Kathryn begs Thomas to cosign the lease on her house.</desc>
-  </programme>
-  <programme start="20261129035000 -0300" stop="20261129043900 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Kathryn experiences complications related to her pregnancy.</desc>
-  </programme>
-  <programme start="20261129043900 -0300" stop="20261129052800 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Craig continues to question why Kathryn is on the outs.</desc>
-  </programme>
-  <programme start="20261129052800 -0300" stop="20261129061700 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Landon heads to New York for an opportunity.</desc>
-  </programme>
-  <programme start="20261129061700 -0300" stop="20261129070600 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Secrets are revealed and friendships are tested.</desc>
-  </programme>
-  <programme start="20261129070600 -0300" stop="20261129075500 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Kathryn says the baby is coming ahead of schedule.</desc>
-  </programme>
-  <programme start="20261129075500 -0300" stop="20261129084400 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Thomas and Kathryn prepare for the birth of their baby.</desc>
-  </programme>
   <programme start="20261129084400 -0300" stop="20261129093300 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">Fiery accusations are made during a celebratory dinner.</desc>
@@ -1109,29 +1109,29 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Cameron suspects that she may be experiencing labor pains.</desc>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="bravo.eastCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">A missing jet ski strap makes for a chaotic start.</desc>
-  </programme>
-  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="bravo.eastCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">The crew&apos;s night off takes a tense turn when strangers confront them on the dock, leading to Chef Moe stepping in to defend the group. Matt’s bad mood boils over into a tense conversation with Alex, who calls him out for taking his frust... HD Version</desc>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="bravo.eastCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">The charter guests flirt with Matt Fitzpatrick-Buck.</desc>
-  </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="bravo.eastCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">A change in the deck team leads to a night of worry.</desc>
-  </programme>
-  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="bravo.eastCoast">
+  <programme start="20261130035700 -0300" stop="20261130044600 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
-    <desc lang="en">Madison shocks the group with rumors about Olivia.</desc>
+    <desc lang="en">Cameron plays the pregnancy waiting game.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="bravo.eastCoast">
+  <programme start="20261130044600 -0300" stop="20261130054800 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
-    <desc lang="en">Craig faces the wrath of those he wronged at his party.</desc>
+    <desc lang="en">Ashley confronts Kathryn; the group is forced to pick sides.</desc>
+  </programme>
+  <programme start="20261130054800 -0300" stop="20261130063700 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep visits his mom and admits some truths about himself.</desc>
+  </programme>
+  <programme start="20261130063700 -0300" stop="20261130072600 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Austen prepares to debut his beer; Craig&apos;s pillows.</desc>
+  </programme>
+  <programme start="20261130072600 -0300" stop="20261130081500 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Austen is hit with romantic reality.</desc>
+  </programme>
+  <programme start="20261130081500 -0300" stop="20261130090400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Thomas invites the gang to watch him play in a polo match.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="bravo.eastCoast">
     <title lang="en">Southern Charm</title>
@@ -1205,29 +1205,29 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Allie cancels a date with Whitner; Patricia hosts a brunch.</desc>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="bravo.westCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">Fraser Olender tours the yacht, meets the new crew members.</desc>
+  <programme start="20261130034500 -0300" stop="20261130050000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">Back from Moskito Island, Sai faces her new reality.</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="bravo.westCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">A new crew faces power struggles and setbacks.</desc>
+  <programme start="20261130050000 -0300" stop="20261130053000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Watch What Happens Live With Andy Cohen</title>
+    <desc lang="en">Host Andy Cohen discusses pop-culture events with guests and viewers.</desc>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="bravo.westCoast">
-    <title lang="en">Below Deck</title>
-    <desc lang="en">Demanding guests with long preference sheets cause problems.</desc>
+  <programme start="20261130053000 -0300" stop="20261130060000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Watch What Happens Live With Andy Cohen</title>
+    <desc lang="en">Andy Cohen interviews Jeff Lewis and Stacey Rusch.</desc>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="bravo.westCoast">
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="bravo.eastCoast">
     <title lang="en">Below Deck</title>
-    <desc lang="en">A missing jet ski strap makes for a chaotic start.</desc>
+    <desc lang="en">The crew deals with fallout from Abbi&apos;s decision to leave.</desc>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="bravo.westCoast">
+  <programme start="20261130070000 -0300" stop="20261130080000 -0300" channel="bravo.eastCoast">
     <title lang="en">Below Deck</title>
-    <desc lang="en">The crew&apos;s night off takes a tense turn when strangers confront them on the dock, leading to Chef Moe stepping in to defend the group. Matt’s bad mood boils over into a tense conversation with Alex, who calls him out for taking his frust... HD Version</desc>
+    <desc lang="en">Florida State University alumni charter guests arrive.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="bravo.westCoast">
+  <programme start="20261130080000 -0300" stop="20261130090000 -0300" channel="bravo.eastCoast">
     <title lang="en">Below Deck</title>
-    <desc lang="en">The charter guests flirt with Matt Fitzpatrick-Buck.</desc>
+    <desc lang="en">Captain Lee worries that Chandler is mismanaging his team.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="bravo.westCoast">
     <title lang="en">Below Deck</title>
@@ -1301,33 +1301,29 @@
     <title lang="en">Married at First Sight</title>
     <desc lang="en">As the sun sets in paradise, some couples need expert help.</desc>
   </programme>
-  <programme start="20261128235850 -0300" stop="20261129001015 -0300" channel="entchannel.40media">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">La aventura de Allan</sub-title>
-    <desc lang="es">Allan tiene la tarea de encontrar más sujetapapeles para la oficina. *Te escupe*</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fedd2b9b4959c5a79e384b55f13f8ebc?w=400" />
+  <programme start="20261130034500 -0300" stop="20261130044500 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Stacey’s attempt to pull off the perfect surprise birthday for Wendy quickly spirals into chaos. The group&apos;s skepticism grows as they begin to question Stacey’s friendships. Ashley navigates her resurfaced past family trauma that’s still... HD Version</desc>
   </programme>
-  <programme start="20261129001015 -0300" stop="20261129002917 -0300" channel="entchannel.40media">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">¿El jefe encuentra el amor?</sub-title>
-    <desc lang="es">DESCARGO DE RESPONSABILIDAD: Solo un aviso - este es el episodio más aterrador de cualquier caricatura que jamás se haya creado.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6bb68c94d10bc037245b07f8259a496?w=400" />
+  <programme start="20261130044500 -0300" stop="20261130054500 -0300" channel="bravo.westCoast">
+    <title lang="en">Small Town Trouble: Texas</title>
+    <desc lang="en">Aaryn and Annari navigate their new relationship.</desc>
   </programme>
-  <programme start="20261129002917 -0300" stop="20261129010350 -0300" channel="entchannel.40media">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">Les dimos armas</sub-title>
-    <desc lang="es">Caine prepara al grupo para un juego brutal, en el que deben trabajar en parejas para buscar armas y sobrevivir a tres «muertes» para ganar.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/984abb51c65c0197569232d4c6146991?w=400" />
+  <programme start="20261130054500 -0300" stop="20261130064500 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Allie cancels a date with Whitner; Patricia hosts a brunch.</desc>
   </programme>
-  <programme start="20261129010350 -0300" stop="20261129015205 -0300" channel="entchannel.40media">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Acuerdo no violento</sub-title>
-    <desc lang="es">Tras el encuentro cercano de Jesse con la muerte, Walt acepta producir más drogas para Tuco, mientras Skyler sospecha que su hermana robó un costoso regalo para bebés.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c7c49cba6ba420861bed47f9177c5b9a?w=400" />
+  <programme start="20261130064500 -0300" stop="20261130080000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">Back from Moskito Island, Sai faces her new reality.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130083000 -0300" channel="bravo.westCoast">
+    <title lang="en">Watch What Happens Live With Andy Cohen</title>
+    <desc lang="en">Host Andy Cohen discusses pop-culture events with guests and viewers.</desc>
+  </programme>
+  <programme start="20261130083000 -0300" stop="20261130090000 -0300" channel="bravo.westCoast">
+    <title lang="en">Watch What Happens Live With Andy Cohen</title>
+    <desc lang="en">Andy Cohen interviews Jeff Lewis and Stacey Rusch.</desc>
   </programme>
   <programme start="20261129015205 -0300" stop="20261129034824 -0300" channel="entchannel.40media">
     <title lang="es">Dos Tipos Peligrosos</title>
@@ -1998,12 +1994,6 @@
     <desc lang="es">Cuando el show de Gabbo causa que el programa de Krusty sea cancelado, Krusty rápidamente llega a la pobreza. Pero Bart y Lisa le ayudan a organizar un especial de regreso, con la presencia de Bette Midler, Elizabeth Taylor, Hugh Hefner, Johnny Carson, Luke Perry, los Red Hot...</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/935fb9909edc3af5960be930b1edddee?w=400" />
-  </programme>
-  <programme start="20261129000027 -0300" stop="20261129014634 -0300" channel="entclassic.40media">
-    <title lang="es">El Cuervo</title>
-    <desc lang="es">En Detroit, Míchigan, el músico de rock Eric Draven, es brutalmente asesinado al ser arrojado por una ventana de su departamento y su novia, Shelly Webster, que tras ser violada por varios hombres es llevada al hospital donde, unas horas después, muere también. El doble crimen...</desc>
-    <category lang="es">Fantasía</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6e0769cf54bddbb222e89ad8388eebb9?w=400" />
   </programme>
   <programme start="20261129014634 -0300" stop="20261129032635 -0300" channel="entclassic.40media">
     <title lang="es">Juegos sexuales</title>
@@ -2738,13 +2728,7 @@
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a776a419d72cb13ac7efd89e30f1e3d?w=400" />
   </programme>
-  <programme start="20261128235954 -0300" stop="20261129013037 -0300" channel="entcomedy.40media">
-    <title lang="es">Analízate</title>
-    <desc lang="es">El mafioso Paul Vitti está de nuevo en la cárcel y va a necesitar asesoramiento serio cuando salga. Naturalmente, vuelve a su analista, el Dr. Ben Sobel en busca de ayuda y encuentra que es el propio Sobel quien necesita ayuda seria, puesto que ha heredado la práctica familiar...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f461430698356e0e36358021eef197a4?w=400" />
-  </programme>
-  <programme start="20261129013037 -0300" stop="20261129030740 -0300" channel="entcomedy.40media">
+  <programme start="20261129013542 -0300" stop="20261129030740 -0300" channel="entcomedy.40media">
     <title lang="es">Sunshine Cleaning</title>
     <desc lang="es">Rose y Norah Lorkowski son dos hermanas en paro que encuentran una particular forma de ganarse la vida: limpiar las escenas de crimen después de que la policía haya hecho su trabajo. Durante años, Rose (Amy Adams) fue líder de las animadoras y parecía tener un futuro prometedo...</desc>
     <category lang="es">Comedia</category>
@@ -4119,12 +4103,6 @@
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/974d8c01a4374e0bf0a19f05d47880b8?w=400" />
   </programme>
-  <programme start="20261129000124 -0300" stop="20261129014155 -0300" channel="entfamily.40media">
-    <title lang="es">Viceversa</title>
-    <desc lang="es">Charlie es un niño que tiene un deseo bastante peculiar: cambiarse por su padre Marshall, un ejecutivo de una empresa de juguetes. Lo malo es que su deseo se cumple, aunque padre e hijo conservan su cuerpo original: mientras Marshall permanece adulto, pero con la mente de un n...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/17d1b0813a8a44e77b98cd1775f6c1f7?w=400" />
-  </programme>
   <programme start="20261129014155 -0300" stop="20261129031719 -0300" channel="entfamily.40media">
     <title lang="es">Elementos</title>
     <desc lang="es">En una ciudad en la que conviven el fuego, el agua, la tierra y el aire, una joven llena de fuego y un tipo que fluye descubrirán lo mucho que tienen en común.</desc>
@@ -4956,13 +4934,7 @@
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/669ccdd84f08937fab86a59a99b5a8d6?w=400" />
   </programme>
-  <programme start="20261128235953 -0300" stop="20261129022246 -0300" channel="entmovies.40media">
-    <title lang="es">La caída del halcón negro</title>
-    <desc lang="es">En octubre de 1993, una unidad de élite del Ejército de Estados Unidos es enviada a Mogadiscio, la capital de Somalia, para realizar una misión en plena guerra civil. Sin embargo, lo que parecía ser una misión sencilla se convierte en una pesadilla.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/bd205835b08a8d88a231b7eed02a5556?w=400" />
-  </programme>
-  <programme start="20261129022246 -0300" stop="20261129042125 -0300" channel="entmovies.40media">
+  <programme start="20261129022813 -0300" stop="20261129042125 -0300" channel="entmovies.40media">
     <title lang="es">Amigos Intocables</title>
     <desc lang="es">Un hombre tetraplégico y millonario contrata como cuidador a domicilio a Driss, un inmigrante de un barrio marginal recién salido de la cárcel. Aunque no parece la persona más indicada, congenian hasta forjar una amistad tan sólida como inesperada.</desc>
     <category lang="es">Drama</category>
@@ -5454,26 +5426,6 @@
     <category lang="es">Animación</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a74f9a5b9d740801400a21a5f6a79df?w=400" />
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A beloved former firefighter is found dead in his garage.</desc>
-  </programme>
-  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A mother of five is found dead in her bedroom.</desc>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A woman goes missing, leaving her young son behind.</desc>
-  </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A former marine may have let his desire to help go too far.</desc>
-  </programme>
-  <programme start="20261129070000 -0300" stop="20261129090000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">Criminals force a bank executive to rob his own bank.</desc>
-  </programme>
   <programme start="20261129090000 -0300" stop="20261129110000 -0300" channel="nbc-news.eastCoast">
     <title lang="en">Dateline NBC</title>
     <desc lang="en">A man trying to avoid his past hides out during a hurricane.</desc>
@@ -5538,16 +5490,29 @@
     <title lang="en">Dateline NBC</title>
     <desc lang="en">A complicated Texas love triangle ends in murder.</desc>
   </programme>
-  <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">The National Dog Show</title>
-    <desc lang="en">The Kennel Club of Philadelphia&apos;s annual event.</desc>
+  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">The investigation into a mother&apos;s apparent suicide.</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">The National Dog Show</title>
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A beloved former firefighter is found dead in his garage.</desc>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">The National Dog Show</title>
-    <desc lang="en">More than 2,000 dogs vie to be named Best in Show.</desc>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Early Today</title>
+    <desc lang="en">Features general national and international news stories, financial and entertainment news and more.</desc>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Early Today</title>
+    <desc lang="en">Features general national and international news stories, financial and entertainment news and more.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130083000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Early Today</title>
+    <desc lang="en">Features general national and international news stories, financial and entertainment news and more.</desc>
+  </programme>
+  <programme start="20261130083000 -0300" stop="20261130090000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Early Today</title>
+    <desc lang="en">Features general national and international news stories, financial and entertainment news and more.</desc>
   </programme>
   <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">The National Dog Show</title>
@@ -5591,33 +5556,31 @@
   <programme start="20261130030000 -0300" stop="20261130040000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Juliana acusa a Nila de pegarle gonorrea a una comuna.</desc>
+  <programme start="20261130040000 -0300" stop="20261130050000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
+    <desc lang="en">Top dog athletes compete for the gold at the National Final.</desc>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Los concursantes se visten de su equipo de fútbol favorito.</desc>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Alejandra exige que duerman al pitbull de su esposo.</desc>
+  <programme start="20261130080000 -0300" stop="20261130083000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261129083000 -0300" stop="20261129085500 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Fútbol estelar</title>
-    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  <programme start="20261130083000 -0300" stop="20261130090000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
   </programme>
   <programme start="20261129085500 -0300" stop="20261129110000 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Fútbol Premier League</title>
@@ -5671,29 +5634,25 @@
     <title lang="en">Caso cerrado</title>
     <desc lang="en">Diana salió de prisión y reclama un dinero y una propiedad.</desc>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129050000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Por tu maldito amor</title>
-    <desc lang="en">Un aventurero se encuentra en una encrucijada de amor.</desc>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Una niña elimina su lengua natal de su vocabulario.</desc>
-  </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Juliana acusa a Nila de pegarle gonorrea a una comuna.</desc>
-  </programme>
-  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="nbc-universo.westCoast">
+  <programme start="20261130040000 -0300" stop="20261130050000 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">12 corazones</title>
     <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Alejandra exige que duerman al pitbull de su esposo.</desc>
+  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
   </programme>
-  <programme start="20261129083000 -0300" stop="20261129085500 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Fútbol estelar</title>
-    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261130070000 -0300" stop="20261130080000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130090000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
   </programme>
   <programme start="20261129085500 -0300" stop="20261129110000 -0300" channel="nbc-universo.westCoast">
     <title lang="en">Fútbol Premier League</title>
@@ -5747,52 +5706,28 @@
     <title lang="en">Entre Compadres Te Veas</title>
     <desc lang="en">Un hombre y sus dos hijos se hacen pasar por compadres.</desc>
   </programme>
-  <programme start="20261129033000 -0300" stop="20261130030000 -0300" channel="nbc.eastCoast">
+  <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Gabriela busca la custodia de su hijo con autismo.</desc>
+  </programme>
+  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Niños hacen las tareas del hogar y tienen accidentes.</desc>
+  </programme>
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Diana salió de prisión y reclama un dinero y una propiedad.</desc>
+  </programme>
+  <programme start="20261130070000 -0300" stop="20261130080000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130090000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261130083000 -0300" channel="nbc.eastCoast">
     <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261129033000 -0300" stop="20261129040000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
-  </programme>
-  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
-  </programme>
-  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo</title>
-    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129053000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129060000 -0300" stop="20261129063000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129063000 -0300" stop="20261129070000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129093000 -0300" channel="noticias-telemundo-ahora.eastCoast">
     <title lang="en">Noticias Telemundo en la noche</title>
@@ -5934,33 +5869,49 @@
     <title lang="en">Noticias Telemundo</title>
     <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261129025600 -0300" stop="20261129034600 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">The group goes to the Philippines; NeNe works on her role.</desc>
+  <programme start="20261130033000 -0300" stop="20261130040000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261129034600 -0300" stop="20261129043500 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">The women visit a volcano in the Philippines.</desc>
+  <programme start="20261130040000 -0300" stop="20261130043000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261129043500 -0300" stop="20261129052400 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">Kenya shoots her TV pilot; Todd drops a bomb.</desc>
+  <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261129052400 -0300" stop="20261129061300 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">Kandi makes an announcement; Kenya screens her TV pilot.</desc>
+  <programme start="20261130050000 -0300" stop="20261130053000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261129061300 -0300" stop="20261129071500 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">Dr. Jackie delivers exciting news to Kandi and Todd.</desc>
+  <programme start="20261130053000 -0300" stop="20261130060000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261129071500 -0300" stop="20261129080400 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">Kenya seeks Kim Fields&apos; advice regarding her TV pilot.</desc>
+  <programme start="20261130060000 -0300" stop="20261130063000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261129080400 -0300" stop="20261129085300 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">Kim Fields enjoys a night on the town; Kenya throws a party.</desc>
+  <programme start="20261130063000 -0300" stop="20261130070000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130083000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261130083000 -0300" stop="20261130090000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
   <programme start="20261129085300 -0300" stop="20261129094200 -0300" channel="real-housewives-vault.eastCoast">
     <title lang="en">The Real Housewives of New York City</title>
@@ -6054,31 +6005,29 @@
     <title lang="en">The Real Housewives of Atlanta</title>
     <desc lang="en">Cynthia and Porsha clash while on a booze cruise.</desc>
   </programme>
-  <programme start="20261129033000 -0300" stop="20261129040000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">49ers Game Plan</title>
-    <desc lang="en">Matt Maiocco holds his exclusive weekly one-on-one interview with 49ers coach Kyle Shanahan.</desc>
+  <programme start="20261130040200 -0300" stop="20261130045100 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Cynthia and Porsha&apos;s argument heats up; Peter returns home.</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Cal Football Postgame Live</title>
+  <programme start="20261130045100 -0300" stop="20261130054000 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">In Miami, Porsha rents a yacht for a day on the water.</desc>
   </programme>
-  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Cal Football Postgame Live</title>
+  <programme start="20261130054000 -0300" stop="20261130062900 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">In Miami, Porsha goes on a steamy date with a new suitor.</desc>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129070000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">NBA G League Basketball</title>
-    <desc lang="en">From Kaiser Permanente Arena in Santa Cruz, Calif.</desc>
+  <programme start="20261130062900 -0300" stop="20261130071800 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Porsha and Phaedra get caught insulting Kandi at her event.</desc>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Cal Football Postgame Live</title>
+  <programme start="20261130071800 -0300" stop="20261130080800 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Porsha heads to Los Angeles to cover an awards show.</desc>
   </programme>
-  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Cal Football Postgame Live</title>
-  </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">The Aging Brain</title>
-  </programme>
-  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Men&apos;s Health - All-Natural Secret for Prostate Health</title>
+  <programme start="20261130080800 -0300" stop="20261130085700 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Mama Joyce helps Kandi prepare for the arrival of her baby.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">Poker Night in America</title>
@@ -6165,7 +6114,6 @@
   </programme>
   <programme start="20261129223000 -0300" stop="20261130010000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">NBA Basketball</title>
-    <desc lang="en">From Chase Center in San Francisco.</desc>
   </programme>
   <programme start="20261130010000 -0300" stop="20261130020000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">Warriors Postgame Live</title>
@@ -6179,48 +6127,26 @@
     <title lang="en">49ers Postgame Live</title>
     <desc lang="en">Kylen Mills, Matt Maiocco and Rod Brooks host the official postgame show of the San Francisco 49ers.</desc>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">World Poker Tour</title>
-    <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
+  <programme start="20261130033000 -0300" stop="20261130040000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Dubs Talk Live</title>
+    <desc lang="en">In-depth analysis, breaking news coverage and exclusive interviews.</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+  <programme start="20261130040000 -0300" stop="20261130050000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Postgame Live</title>
+    <desc lang="en">Kylen Mills, Matt Maiocco and Rod Brooks host the official postgame show of the San Francisco 49ers.</desc>
   </programme>
-  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
+  <programme start="20261130050000 -0300" stop="20261130070000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">NBA Basketball</title>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129053000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
-    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  <programme start="20261130070000 -0300" stop="20261130080000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Postgame Live</title>
+    <desc lang="en">Kylen Mills, Matt Maiocco and Rod Brooks host the official postgame show of the San Francisco 49ers.</desc>
   </programme>
-  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
+  <programme start="20261130080000 -0300" stop="20261130083000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">The Aging Brain</title>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129063000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
-    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
-  </programme>
-  <programme start="20261129063000 -0300" stop="20261129070000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
-  </programme>
-  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
-    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
-  </programme>
-  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
-  </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Quick Slants</title>
-    <desc lang="en">Tom E. Curran uses his insider status to weave through the latest Patriot storylines.</desc>
-  </programme>
-  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">The Next Pats Podcast</title>
-    <desc lang="en">Phil analyzes what is happening with the Patriots and around the league with guest insights.</desc>
+  <programme start="20261130083000 -0300" stop="20261130090000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Men&apos;s Health - All-Natural Secret for Prostate Health</title>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129093000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">The Quick Snap Podcast</title>
@@ -6288,7 +6214,6 @@
   </programme>
   <programme start="20261129180000 -0300" stop="20261129203000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">NBA Basketball</title>
-    <desc lang="en">From Frost Bank Center in San Antonio.</desc>
   </programme>
   <programme start="20261129203000 -0300" stop="20261129210000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">Celtics Postgame Live</title>
@@ -6342,28 +6267,41 @@
     <title lang="en">Greatest Sports Legends: Then and Now</title>
     <desc lang="en">Hosts Gregg Murphy and Wes Hall compare sports legends of the past to those of today.</desc>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129050000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">World Class Championship Boxing</title>
-    <desc lang="en">Boxing action.</desc>
+  <programme start="20261130033000 -0300" stop="20261130043000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">Professional poker action from a series of international tournaments.</desc>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129053000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">The Card Life</title>
-    <desc lang="en">This month, our focus is on kids and collecting.</desc>
+  <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
   </programme>
-  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">Hobby House</title>
-    <desc lang="en">Following the daily life of a local card shop based in Lancaster, Pa.</desc>
+  <programme start="20261130050000 -0300" stop="20261130053000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">NHL Hockey</title>
-    <desc lang="en">From Ball Arena in Denver.</desc>
+  <programme start="20261130053000 -0300" stop="20261130060000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">Sharks Postgame</title>
+  <programme start="20261130060000 -0300" stop="20261130063000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">Pro Football Weekly</title>
-    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
+  <programme start="20261130063000 -0300" stop="20261130070000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130090000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129093000 -0300" channel="rsn-california.eastCoast">
     <title lang="en">Florida Adventure Quest</title>
@@ -6472,44 +6410,17 @@
     <title lang="en">49ers Cal-Hi Sports Report</title>
     <desc lang="en">Scores, highlights and features from high school sports across the Bay Area.</desc>
   </programme>
-  <programme start="20261129033000 -0300" stop="20261129040000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Best Mattress Topper Ever!</title>
-    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">NBA Basketball</title>
+    <desc lang="en">From Golden 1 Center in Sacramento, Calif.</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Pain Relief Revealed</title>
-    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  <programme start="20261130060000 -0300" stop="20261130080000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">More than 500 dogs compete in the annual show.</desc>
   </programme>
-  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
-  </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Pain Relief Revealed</title>
-    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
-  </programme>
-  <programme start="20261129060000 -0300" stop="20261129063000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
-  </programme>
-  <programme start="20261129063000 -0300" stop="20261129070000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Pain Relief Revealed</title>
-    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
-  </programme>
-  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Best Mattress Topper Ever!</title>
-    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
-  </programme>
-  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Inside Golf</title>
-    <desc lang="en">Philadelphia&apos;s premier golf show for over 25 years.</desc>
-  </programme>
-  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Best Mattress Topper Ever!</title>
-    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
-  </programme>
-  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Paid Programming</title>
-    <desc lang="en">Paid programming.</desc>
+  <programme start="20261130080000 -0300" stop="20261130090000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">49ers Cal-Hi Sports Report</title>
+    <desc lang="en">Scores, highlights and features from high school sports across the Bay Area.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129113000 -0300" channel="rsn-philadelphia.eastCoast">
     <title lang="en">NBA Basketball</title>
@@ -6582,29 +6493,44 @@
     <title lang="en">World Poker Tour</title>
     <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
   </programme>
-  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Juego de villanos</title>
-    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  <programme start="20261130033000 -0300" stop="20261130040000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Juego de villanos</title>
-    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  <programme start="20261130040000 -0300" stop="20261130043000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
   </programme>
-  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Persiguiendo injusticias</title>
-    <desc lang="en">Casos de crímenes controversiales, entrevistas e información clave sobre evidencias.</desc>
+  <programme start="20261130043000 -0300" stop="20261130050000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">ARV: Archivo oculto</title>
-    <desc lang="en">Misterios reales captados en cámara, donde lo paranormal, lo alienígena y la fe desafían la lógica.</desc>
+  <programme start="20261130050000 -0300" stop="20261130053000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
   </programme>
-  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Top Chef VIP</title>
-    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  <programme start="20261130053000 -0300" stop="20261130060000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Top Chef VIP</title>
-    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  <programme start="20261130060000 -0300" stop="20261130063000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+  </programme>
+  <programme start="20261130063000 -0300" stop="20261130070000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">NBC10 News Today at 5A</title>
+    <desc lang="en">The latest local news, weather and investigative stories.</desc>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">NBC10 News Today at 5:30a</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting your community.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130090000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">NBC10 News Today at 6a</title>
+    <desc lang="en">The latest local news, weather and investigative stories impacting your community.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="telemundo-al-dia.eastCoast">
     <title lang="en">Top Chef VIP</title>
@@ -6686,21 +6612,33 @@
     <title lang="en">Juego de villanos</title>
     <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
   </programme>
-  <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Fútbol Serie A</title>
-    <desc lang="en">Acción de la jornada 13 de la Serie A 2026-27.</desc>
+  <programme start="20261130040000 -0300" stop="20261130050000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Juego de villanos</title>
+    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
   </programme>
-  <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Bundesliga</title>
-    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  <programme start="20261130050000 -0300" stop="20261130060000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Persiguiendo injusticias</title>
+    <desc lang="en">Casos de crímenes controversiales, entrevistas e información clave sobre evidencias.</desc>
   </programme>
-  <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Bundesliga</title>
-    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  <programme start="20261130060000 -0300" stop="20261130070000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">ARV: Archivo oculto</title>
+    <desc lang="en">Misterios reales captados en cámara, donde lo paranormal, lo alienígena y la fe desafían la lógica.</desc>
   </programme>
-  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Mundo PX sports</title>
-    <desc lang="en">Adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más.</desc>
+  <programme start="20261130070000 -0300" stop="20261130073000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">En casa con Telemundo</title>
+    <desc lang="en">Una mezcla de noticias del entretenimiento, exclusivas, presentaciones en vivo y más.</desc>
+  </programme>
+  <programme start="20261130073000 -0300" stop="20261130080000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Pica y se extiende</title>
+    <desc lang="en">Lo picante y controversial del entretenimiento y todos los realities de Telemundo.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130083000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">La mesa caliente</title>
+    <desc lang="en">Un equipo de mujeres audaces y empoderadas debate sobre los temas más controversiales.</desc>
+  </programme>
+  <programme start="20261130083000 -0300" stop="20261130090000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">La mesa caliente</title>
+    <desc lang="en">Un equipo de mujeres audaces y empoderadas debate sobre los temas más controversiales.</desc>
   </programme>
   <programme start="20261129090000 -0300" stop="20261129110000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Fútbol Mexicano Fuerzas Básicas</title>
@@ -6741,6 +6679,18 @@
   <programme start="20261130020000 -0300" stop="20261130040000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Fútbol Serie A</title>
     <desc lang="en">Jornada 13 de la Serie A de Italia temporada 2026-27.</desc>
+  </programme>
+  <programme start="20261130040000 -0300" stop="20261130060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  </programme>
+  <programme start="20261130060000 -0300" stop="20261130080000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la fecha 13 de la temporada 2026-27 de la Serie A.</desc>
+  </programme>
+  <programme start="20261130080000 -0300" stop="20261130100000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 13 de la Serie A 2026-27.</desc>
   </programme>
   <programme start="20261128193000 -0300" stop="20261128223000 -0300" channel="unimas-east">
     <title lang="es">We Bought a Zoo</title>
