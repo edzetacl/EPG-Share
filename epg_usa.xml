@@ -2079,4 +2079,1664 @@
     <title lang="es">Probando el barrio</title>
     <desc lang="es">Probando el Barrio | Capítulo 09 | </desc>
   </programme>
+  <channel id="nbc-news.eastCoast">
+    <display-name>NBC NEWS (EAST)</display-name>
+  </channel>
+  <channel id="nbc-sports-now.eastCoast">
+    <display-name>NBC SPORTS NOW (EAST)</display-name>
+  </channel>
+  <channel id="nbc.eastCoast">
+    <display-name>NBC (EAST)</display-name>
+  </channel>
+  <channel id="bravo.eastCoast">
+    <display-name>BRAVO (EAST)</display-name>
+  </channel>
+  <channel id="bravo.westCoast">
+    <display-name>BRAVO (WEST)</display-name>
+  </channel>
+  <channel id="bravo-vault.eastCoast">
+    <display-name>BRAVO VAULT (EAST)</display-name>
+  </channel>
+  <channel id="real-housewives-vault.eastCoast">
+    <display-name>REAL HOUSEWIVES VAULT (EAST)</display-name>
+  </channel>
+  <channel id="telemundo-al-dia.eastCoast">
+    <display-name>TELEMUNDO AL DIA (EAST)</display-name>
+  </channel>
+  <channel id="telemundo-deportes-ahora.eastCoast">
+    <display-name>TELEMUNDO DEPORTES AHORA (EAST)</display-name>
+  </channel>
+  <channel id="noticias-telemundo-ahora.eastCoast">
+    <display-name>NOTICIAS TELEMUNDO AHORA (EAST)</display-name>
+  </channel>
+  <channel id="nbc-universo.eastCoast">
+    <display-name>NBC UNIVERSO (EAST)</display-name>
+  </channel>
+  <channel id="nbc-universo.westCoast">
+    <display-name>NBC UNIVERSO (WEST)</display-name>
+  </channel>
+  <channel id="rsn-bay-area.eastCoast">
+    <display-name>RSN BAY AREA (EAST)</display-name>
+  </channel>
+  <channel id="rsn-boston.eastCoast">
+    <display-name>RSN BOSTON (EAST)</display-name>
+  </channel>
+  <channel id="rsn-california.eastCoast">
+    <display-name>RSN CALIFORNIA (EAST)</display-name>
+  </channel>
+  <channel id="rsn-philadelphia.eastCoast">
+    <display-name>RSN PHILADELPHIA (EAST)</display-name>
+  </channel>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A beloved former firefighter is found dead in his garage.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A mother of five is found dead in her bedroom.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A woman goes missing, leaving her young son behind.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A former marine may have let his desire to help go too far.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129090000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Criminals force a bank executive to rob his own bank.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129110000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A man trying to avoid his past hides out during a hurricane.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129130000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Investigation into a man&apos;s death takes a different turn.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Sunday Today With Willie Geist</title>
+    <desc lang="en">Sharp conversational coverage of the news, along with profiles of people shaping American culture.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129150000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Meet the Press</title>
+    <desc lang="en">Interviews with public figures and those making news and setting the political agenda.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129160000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Meet the Press</title>
+    <desc lang="en">Interviews with public figures and those making news and setting the political agenda.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A college senior is shot and killed in a public park.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129190000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline Saturday Night Mystery</title>
+    <desc lang="en">The award winning newsmagazine is classic story-telling at its best, covering an array of stories that range from mysteries and breaking news, to hidden-camera investigations and documentaries.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129210000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A young father is in a shootout in a car full of strangers.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129220000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">The investigation into a young woman&apos;s murder goes cold.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129230000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Investigator in the Steven Avery case Tom Fassbender.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130000000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Meet the Press</title>
+    <desc lang="en">Interviews with public figures and those making news and setting the political agenda.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130003000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">NBC Nightly News With Tom Llamas</title>
+    <desc lang="en">The latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
+  </programme>
+  <programme start="20261130003000 -0300" stop="20261130010000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">NBC Nightly News With Tom Llamas</title>
+    <desc lang="en">The latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
+  </programme>
+  <programme start="20261130010000 -0300" stop="20261130020000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A hard-charging boss in Arizona is shot to death.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130030000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A man shoots two teenagers who broke into his home.</desc>
+  </programme>
+  <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">The Kennel Club of Philadelphia&apos;s annual event.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">More than 2,000 dogs vie to be named Best in Show.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129100000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">More than 2,000 dogs vie to be named Best in Show.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129120000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">Eighteen hundred dogs vie to be named &quot;Best in Show.&quot;</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129140000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">The nation&apos;s top dogs vie to be named &quot;Best in Show.&quot;</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">Thousands of dogs compete for the Best in Show title.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129180000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">More than 3,000 canines vie to be Best in Show.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129200000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">More than 3,000 canines vie to be Best in Show.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">More than 3,000 canines vie to be Best in Show.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261130000000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">Thousands of dogs compete for the Best in Show title.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130020000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">The National Dog Show</title>
+    <desc lang="en">The nation&apos;s top dogs vie to be named &quot;Best in Show.&quot;</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130030000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261130023000 -0300" channel="nbc.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">A missing jet ski strap makes for a chaotic start.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">The crew&apos;s night off takes a tense turn when strangers confront them on the dock, leading to Chef Moe stepping in to defend the group. Matt’s bad mood boils over into a tense conversation with Alex, who calls him out for taking his frust... HD Version</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">The charter guests flirt with Matt Fitzpatrick-Buck.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">A change in the deck team leads to a night of worry.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Madison shocks the group with rumors about Olivia.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Craig faces the wrath of those he wronged at his party.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Salley and Austen attempt to define their situationship.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129110000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Madison hosts a gathering where Venita reveals a secret.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129120000 -0300" channel="bravo.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Allie cancels a date with Whitner; Patricia hosts a brunch.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129130000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Gizelle heads to her daughters&apos; restaurant opening.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">The ladies hear Monique&apos;s side of what happened.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129150000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Candiace considers legal action against Monique.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129160000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Wendy Osefo calls out Ashley Darby for appearing pleased.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Karen celebrates her return home with a party.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Robyn pushes Ashley and Gizelle to do better as Tia discovers that Gizelle hasn’t been as sensitive as she would expect. Stacey and Thiemo take a big step, but luxury event planner Courtney is not considered for hiring. Alexis&apos; birthday ... HD Version</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Gizelle heads to Capitol Hill to take the next step.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129200000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Ashley takes the ladies back to the Delaware shore.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129210000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Ashley checks out potential investment properties.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129220000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">The ladies wrap up their trip to Rehoboth with a drag show and a bang. Stacey is questioned about her past. Uncle Lump questions Ashley’s future with Josh. Wendy and Eddie prepare for their procedural court hearing, leaving the ladies wo... HD Version</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129233000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Stacey’s attempt to pull off the perfect surprise birthday for Wendy quickly spirals into chaos. The group&apos;s skepticism grows as they begin to question Stacey’s friendships. Ashley navigates her resurfaced past family trauma that’s still... HD Version</desc>
+  </programme>
+  <programme start="20261129233000 -0300" stop="20261130004500 -0300" channel="bravo.eastCoast">
+    <title lang="en">Married at First Sight</title>
+    <desc lang="en">As the sun sets in paradise, some couples need expert help.</desc>
+  </programme>
+  <programme start="20261130004500 -0300" stop="20261130014500 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Stacey’s attempt to pull off the perfect surprise birthday for Wendy quickly spirals into chaos. The group&apos;s skepticism grows as they begin to question Stacey’s friendships. Ashley navigates her resurfaced past family trauma that’s still... HD Version</desc>
+  </programme>
+  <programme start="20261130014500 -0300" stop="20261130024500 -0300" channel="bravo.eastCoast">
+    <title lang="en">Small Town Trouble: Texas</title>
+    <desc lang="en">Aaryn and Annari navigate their new relationship.</desc>
+  </programme>
+  <programme start="20261130024500 -0300" stop="20261130034500 -0300" channel="bravo.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Allie cancels a date with Whitner; Patricia hosts a brunch.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">Fraser Olender tours the yacht, meets the new crew members.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">A new crew faces power struggles and setbacks.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">Demanding guests with long preference sheets cause problems.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">A missing jet ski strap makes for a chaotic start.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">The crew&apos;s night off takes a tense turn when strangers confront them on the dock, leading to Chef Moe stepping in to defend the group. Matt’s bad mood boils over into a tense conversation with Alex, who calls him out for taking his frust... HD Version</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">The charter guests flirt with Matt Fitzpatrick-Buck.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="bravo.westCoast">
+    <title lang="en">Below Deck</title>
+    <desc lang="en">A change in the deck team leads to a night of worry.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129110000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Madison shocks the group with rumors about Olivia.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129120000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Craig faces the wrath of those he wronged at his party.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129130000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Salley and Austen attempt to define their situationship.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Madison hosts a gathering where Venita reveals a secret.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129150000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Allie cancels a date with Whitner; Patricia hosts a brunch.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129160000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Gizelle heads to her daughters&apos; restaurant opening.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">The ladies hear Monique&apos;s side of what happened.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Candiace considers legal action against Monique.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Wendy Osefo calls out Ashley Darby for appearing pleased.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129200000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Karen celebrates her return home with a party.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129210000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Robyn pushes Ashley and Gizelle to do better as Tia discovers that Gizelle hasn’t been as sensitive as she would expect. Stacey and Thiemo take a big step, but luxury event planner Courtney is not considered for hiring. Alexis&apos; birthday ... HD Version</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129220000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Gizelle heads to Capitol Hill to take the next step.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129230000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Ashley takes the ladies back to the Delaware shore.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130000000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Ashley checks out potential investment properties.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130010000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">The ladies wrap up their trip to Rehoboth with a drag show and a bang. Stacey is questioned about her past. Uncle Lump questions Ashley’s future with Josh. Wendy and Eddie prepare for their procedural court hearing, leaving the ladies wo... HD Version</desc>
+  </programme>
+  <programme start="20261130010000 -0300" stop="20261130023000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Potomac</title>
+    <desc lang="en">Stacey’s attempt to pull off the perfect surprise birthday for Wendy quickly spirals into chaos. The group&apos;s skepticism grows as they begin to question Stacey’s friendships. Ashley navigates her resurfaced past family trauma that’s still... HD Version</desc>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130034500 -0300" channel="bravo.westCoast">
+    <title lang="en">Married at First Sight</title>
+    <desc lang="en">As the sun sets in paradise, some couples need expert help.</desc>
+  </programme>
+  <programme start="20261129030100 -0300" stop="20261129035000 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Kathryn begs Thomas to cosign the lease on her house.</desc>
+  </programme>
+  <programme start="20261129035000 -0300" stop="20261129043900 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Kathryn experiences complications related to her pregnancy.</desc>
+  </programme>
+  <programme start="20261129043900 -0300" stop="20261129052800 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Craig continues to question why Kathryn is on the outs.</desc>
+  </programme>
+  <programme start="20261129052800 -0300" stop="20261129061700 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Landon heads to New York for an opportunity.</desc>
+  </programme>
+  <programme start="20261129061700 -0300" stop="20261129070600 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Secrets are revealed and friendships are tested.</desc>
+  </programme>
+  <programme start="20261129070600 -0300" stop="20261129075500 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Kathryn says the baby is coming ahead of schedule.</desc>
+  </programme>
+  <programme start="20261129075500 -0300" stop="20261129084400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Thomas and Kathryn prepare for the birth of their baby.</desc>
+  </programme>
+  <programme start="20261129084400 -0300" stop="20261129093300 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Fiery accusations are made during a celebratory dinner.</desc>
+  </programme>
+  <programme start="20261129093300 -0300" stop="20261129102200 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Patricia shows Landon how to make Shep swoon.</desc>
+  </programme>
+  <programme start="20261129102200 -0300" stop="20261129111100 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The gang gets together at the second annual Founder&apos;s Ball.</desc>
+  </programme>
+  <programme start="20261129111100 -0300" stop="20261129120000 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Thomas rises to the challenge of being a single father.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129124900 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep confronts Craig about the nature of his legal career.</desc>
+  </programme>
+  <programme start="20261129124900 -0300" stop="20261129133800 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep and Chelsea share a romantic evening.</desc>
+  </programme>
+  <programme start="20261129133800 -0300" stop="20261129142700 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Kathryn struggles to cope with supervised visitation.</desc>
+  </programme>
+  <programme start="20261129142700 -0300" stop="20261129151600 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Cameron turns to the supernatural to find her purpose.</desc>
+  </programme>
+  <programme start="20261129151600 -0300" stop="20261129160500 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep receives shocking news about his health.</desc>
+  </programme>
+  <programme start="20261129160500 -0300" stop="20261129165400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep plans a hunting getaway for the group.</desc>
+  </programme>
+  <programme start="20261129165400 -0300" stop="20261129174300 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Patricia hosts an Indian-themed dinner and invites a healer.</desc>
+  </programme>
+  <programme start="20261129174300 -0300" stop="20261129183200 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Cameran agrees to see if Kathryn has really changed.</desc>
+  </programme>
+  <programme start="20261129183200 -0300" stop="20261129192100 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Thomas and Kathryn celebrate their son&apos;s birthday.</desc>
+  </programme>
+  <programme start="20261129192100 -0300" stop="20261129201000 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Chelsea tells Austen about a late-night encounter with Shep.</desc>
+  </programme>
+  <programme start="20261129201000 -0300" stop="20261129211200 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The gang heads to Key West for Cam&apos;s birthday trip.</desc>
+  </programme>
+  <programme start="20261129211200 -0300" stop="20261129221400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Chelsea and Austen strive to define their relationship.</desc>
+  </programme>
+  <programme start="20261129221400 -0300" stop="20261129230300 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Cameron prepares for the birth of her baby.</desc>
+  </programme>
+  <programme start="20261129230300 -0300" stop="20261129235200 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep hosts an adult dinner party; Kathryn meets Ashley.</desc>
+  </programme>
+  <programme start="20261129235200 -0300" stop="20261130004100 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Patricia surprises Cameron by planning a retro baby shower.</desc>
+  </programme>
+  <programme start="20261130004100 -0300" stop="20261130013000 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">As Cameron&apos;s due date approaches, her anxieties subside.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130021900 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Patricia encourages Thomas to propose to Ashley.</desc>
+  </programme>
+  <programme start="20261130021900 -0300" stop="20261130030800 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Naomie prepares to open her family&apos;s new restaurant.</desc>
+  </programme>
+  <programme start="20261129025600 -0300" stop="20261129034600 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">The group goes to the Philippines; NeNe works on her role.</desc>
+  </programme>
+  <programme start="20261129034600 -0300" stop="20261129043500 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">The women visit a volcano in the Philippines.</desc>
+  </programme>
+  <programme start="20261129043500 -0300" stop="20261129052400 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Kenya shoots her TV pilot; Todd drops a bomb.</desc>
+  </programme>
+  <programme start="20261129052400 -0300" stop="20261129061300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Kandi makes an announcement; Kenya screens her TV pilot.</desc>
+  </programme>
+  <programme start="20261129061300 -0300" stop="20261129071500 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Dr. Jackie delivers exciting news to Kandi and Todd.</desc>
+  </programme>
+  <programme start="20261129071500 -0300" stop="20261129080400 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Kenya seeks Kim Fields&apos; advice regarding her TV pilot.</desc>
+  </programme>
+  <programme start="20261129080400 -0300" stop="20261129085300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Atlanta</title>
+    <desc lang="en">Kim Fields enjoys a night on the town; Kenya throws a party.</desc>
+  </programme>
+  <programme start="20261129085300 -0300" stop="20261129094200 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">Sonja plans to get Ramona and Kelly together.</desc>
+  </programme>
+  <programme start="20261129094200 -0300" stop="20261129103200 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">Jill returns from Australia; Sonja summons Cindy.</desc>
+  </programme>
+  <programme start="20261129103200 -0300" stop="20261129112300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">Sonja throws a masquerade ball.</desc>
+  </programme>
+  <programme start="20261129112300 -0300" stop="20261129121300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">LuAnn takes the ladies somewhere exotic.</desc>
+  </programme>
+  <programme start="20261129121300 -0300" stop="20261129130300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">The women are off to Morocco.</desc>
+  </programme>
+  <programme start="20261129130300 -0300" stop="20261129135300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">The women attend Brad&apos;s party and ride camels.</desc>
+  </programme>
+  <programme start="20261129135300 -0300" stop="20261129144200 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">The group tours an opulent palace in Morocco.</desc>
+  </programme>
+  <programme start="20261129144200 -0300" stop="20261129153300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">The women get ready to leave Morocco by making up.</desc>
+  </programme>
+  <programme start="20261129153300 -0300" stop="20261129162300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Teresa and Melissa get their girls together for a play date.</desc>
+  </programme>
+  <programme start="20261129162300 -0300" stop="20261129171300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Jacqueline&apos;s relationship with Ashley hangs in the balance.</desc>
+  </programme>
+  <programme start="20261129171300 -0300" stop="20261129180300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Caroline&apos;s sons announce their plans to get rich.</desc>
+  </programme>
+  <programme start="20261129180300 -0300" stop="20261129185300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Caroline receives a health diagnosis; Teresa and Joe fight.</desc>
+  </programme>
+  <programme start="20261129185300 -0300" stop="20261129194300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Teresa&apos;s attempt at an apology turns into a violent brawl.</desc>
+  </programme>
+  <programme start="20261129194300 -0300" stop="20261129203300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">It&apos;s a gossip filled cruise down the Jersey coast.</desc>
+  </programme>
+  <programme start="20261129203300 -0300" stop="20261129212300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Caroline celebrates her anniversary; Kathy hosts a party.</desc>
+  </programme>
+  <programme start="20261129212300 -0300" stop="20261129221300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Joe gives Teresa a shocking ultimatum; family field day.</desc>
+  </programme>
+  <programme start="20261129221300 -0300" stop="20261129230300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Lisa Vanderpump and Kyle deal with raw emotions.</desc>
+  </programme>
+  <programme start="20261129230300 -0300" stop="20261129235300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Lisa Rinna and Teddi argue about politics with Camille.</desc>
+  </programme>
+  <programme start="20261129235300 -0300" stop="20261130004300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Erika joins the others at a Culture Club concert.</desc>
+  </programme>
+  <programme start="20261130004300 -0300" stop="20261130013300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Lisa Vanderpump gives Dorit an ultimatum.</desc>
+  </programme>
+  <programme start="20261130013300 -0300" stop="20261130022300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">The ladies hit the road in Teddi&apos;s RV for a camping trip.</desc>
+  </programme>
+  <programme start="20261130022300 -0300" stop="20261130031300 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">A major mishap threatens to derail Erika&apos;s concert.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Juego de villanos</title>
+    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Juego de villanos</title>
+    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Persiguiendo injusticias</title>
+    <desc lang="en">Casos de crímenes controversiales, entrevistas e información clave sobre evidencias.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">ARV: Archivo oculto</title>
+    <desc lang="en">Misterios reales captados en cámara, donde lo paranormal, lo alienígena y la fe desafían la lógica.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129110000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129120000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129130000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129140000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129150000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129160000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129200000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129210000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129220000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Juego de villanos</title>
+    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129230000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Juego de villanos</title>
+    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130000000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Top Chef VIP</title>
+    <desc lang="en">Veinte celebridades se enfrentan para ganar el título de Top Chef VIP y 200 mil dólares.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130003000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Al rojo vivo</title>
+    <desc lang="en">La revista noticiosa que define la agenda de la televisión en español.</desc>
+  </programme>
+  <programme start="20261130003000 -0300" stop="20261130010000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Al rojo vivo</title>
+    <desc lang="en">La revista noticiosa que define la agenda de la televisión en español.</desc>
+  </programme>
+  <programme start="20261130010000 -0300" stop="20261130020000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">ARV: Archivo oculto</title>
+    <desc lang="en">Misterios reales captados en cámara, donde lo paranormal, lo alienígena y la fe desafían la lógica.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130030000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">ARV: Archivo oculto</title>
+    <desc lang="en">Misterios reales captados en cámara, donde lo paranormal, lo alienígena y la fe desafían la lógica.</desc>
+  </programme>
+  <programme start="20261129020000 -0300" stop="20261129040000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 13 de la Serie A 2026-27.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129090000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Mundo PX sports</title>
+    <desc lang="en">Adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129110000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Mexicano Fuerzas Básicas</title>
+    <desc lang="en">Partido de vuelta de los cuartos de final del Apertura 2026.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129130000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 13 de la Serie A 2026-27.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129150000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Mexicano Fuerzas Básicas</title>
+    <desc lang="en">Vuelta de los cuartos de final del Torneo Apertura 2026.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129170000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129190000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Jornada 13 de la Serie A de Italia temporada 2026-27.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129210000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la fecha 13 de la temporada 2026-27 de la Serie A.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129220000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Análisis e información de cara a los cuartos de final.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261130000000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 11 de la Bundesliga 2026-27.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130020000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la fecha 13 de la temporada 2026-27 de la Serie A.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130040000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Jornada 13 de la Serie A de Italia temporada 2026-27.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129033000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129033000 -0300" stop="20261129040000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129053000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129063000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129063000 -0300" stop="20261129070000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129093000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129093000 -0300" stop="20261129100000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129103000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129103000 -0300" stop="20261129110000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129113000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Las noticias de la semana AHORA</title>
+    <desc lang="en">Un resumen de las noticias más destacadas de la semana.</desc>
+  </programme>
+  <programme start="20261129113000 -0300" stop="20261129120000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Las noticias de la semana AHORA</title>
+    <desc lang="en">Un resumen de las noticias más destacadas de la semana.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129123000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Las noticias de la semana AHORA</title>
+    <desc lang="en">Un resumen de las noticias más destacadas de la semana.</desc>
+  </programme>
+  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Las noticias de la semana AHORA</title>
+    <desc lang="en">Un resumen de las noticias más destacadas de la semana.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129133000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129140000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129143000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261129143000 -0300" stop="20261129150000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129153000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261129153000 -0300" stop="20261129160000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129163000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias en positivo de la semana</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129163000 -0300" stop="20261129170000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias en positivo de la semana</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129173000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias en positivo de la semana</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129173000 -0300" stop="20261129180000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias en positivo de la semana</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129183000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias en positivo de la semana</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129183000 -0300" stop="20261129190000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias en positivo de la semana</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129193000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Tus noticias de salud AHORA</title>
+    <desc lang="en">Un resumen noticioso de los temas de salud más importantes.</desc>
+  </programme>
+  <programme start="20261129193000 -0300" stop="20261129200000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Tus noticias de salud AHORA</title>
+    <desc lang="en">Un resumen noticioso de los temas de salud más importantes.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129203000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Un día a la vez con Julio Vaqueiro</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129203000 -0300" stop="20261129210000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Tus noticias de salud AHORA</title>
+    <desc lang="en">Un resumen noticioso de los temas de salud más importantes.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129213000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129213000 -0300" stop="20261129220000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129223000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129223000 -0300" stop="20261129230000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261129233000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130003000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261130003000 -0300" stop="20261130010000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Un día a la vez con Julio Vaqueiro</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261130010000 -0300" stop="20261130013000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130020000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">AHORA Planeta Tierra</title>
+    <desc lang="en">Se abordan la emergencia climática, los problemas que afectan al planeta y cómo solucionarlos.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130023000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130030000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Juliana acusa a Nila de pegarle gonorrea a una comuna.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129050000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Los concursantes se visten de su equipo de fútbol favorito.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Alejandra exige que duerman al pitbull de su esposo.</desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129085500 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261129085500 -0300" stop="20261129110000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol Premier League</title>
+    <desc lang="en">Jornada 12 de la temporada 2026-27 de la Premier League.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129130000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol Premier League</title>
+    <desc lang="en">Jornada 12 de la temporada 2026-27 de la Premier League.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129135500 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261129135500 -0300" stop="20261129160000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 13 de la Serie A 2026-27.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Le disparó al perro de su vecina en defensa propia.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Acércate a Rocío</title>
+    <desc lang="en">Por amor le ofreció todo. Ella le arrebata la tienda.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129200000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Acércate a Rocío al límite</title>
+    <desc lang="en">Su hija perdió un bebé de su hermano Héctor.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Entre Compadres Te Veas</title>
+    <desc lang="en">Un hombre y sus dos hijos se hacen pasar por compadres.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129222000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Sunday Night Football en Universo</title>
+    <desc lang="en">Cada touchdown, cada victoria y toda la adrenalina del fútbol americano y en español.</desc>
+  </programme>
+  <programme start="20261129222000 -0300" stop="20261130013000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol Americano NFL</title>
+    <desc lang="en">Semana 12 de la temporada regular 2026 de la NFL.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130020000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Gabriela busca la custodia de su hijo con autismo.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130030000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Niños hacen las tareas del hogar y tienen accidentes.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129050000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Por tu maldito amor</title>
+    <desc lang="en">Un aventurero se encuentra en una encrucijada de amor.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Una niña elimina su lengua natal de su vocabulario.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129070000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Juliana acusa a Nila de pegarle gonorrea a una comuna.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129080000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Alejandra exige que duerman al pitbull de su esposo.</desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129085500 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261129085500 -0300" stop="20261129110000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Premier League</title>
+    <desc lang="en">Jornada 12 de la temporada 2026-27 de la Premier League.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129130000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Premier League</title>
+    <desc lang="en">Jornada 12 de la temporada 2026-27 de la Premier League.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129135500 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261129135500 -0300" stop="20261129160000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 13 de la Serie A 2026-27.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129190000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Los concursantes se visten de su equipo de fútbol favorito.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129200000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Acércate a Rocío</title>
+    <desc lang="en">Por amor le ofreció todo. Ella le arrebata la tienda.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129220000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Acércate a Rocío al límite</title>
+    <desc lang="en">Su hija perdió un bebé de su hermano Héctor.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129222000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Sunday Night Football en Universo</title>
+    <desc lang="en">Cada touchdown, cada victoria y toda la adrenalina del fútbol americano y en español.</desc>
+  </programme>
+  <programme start="20261129222000 -0300" stop="20261130013000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Americano NFL</title>
+    <desc lang="en">Semana 12 de la temporada regular 2026 de la NFL.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130023000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Le disparó al perro de su vecina en defensa propia.</desc>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130043000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Entre Compadres Te Veas</title>
+    <desc lang="en">Un hombre y sus dos hijos se hacen pasar por compadres.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129033000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Game Plan</title>
+    <desc lang="en">Matt Maiocco holds his exclusive weekly one-on-one interview with 49ers coach Kyle Shanahan.</desc>
+  </programme>
+  <programme start="20261129033000 -0300" stop="20261129040000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Game Plan</title>
+    <desc lang="en">Matt Maiocco holds his exclusive weekly one-on-one interview with 49ers coach Kyle Shanahan.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129070000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">NBA G League Basketball</title>
+    <desc lang="en">From Kaiser Permanente Arena in Santa Cruz, Calif.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">The Aging Brain</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Men&apos;s Health - All-Natural Secret for Prostate Health</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129100000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Poker Night in America</title>
+    <desc lang="en">Stories behind the players, injecting lifestyle and reality aspects to the game.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129103000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Men&apos;s Health - All-Natural Secret for Prostate Health</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129103000 -0300" stop="20261129110000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129120000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129123000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">The Aging Brain</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129133000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Game Plan</title>
+    <desc lang="en">Matt Maiocco holds his exclusive weekly one-on-one interview with 49ers coach Kyle Shanahan.</desc>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129140000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Game Plan</title>
+    <desc lang="en">Matt Maiocco holds his exclusive weekly one-on-one interview with 49ers coach Kyle Shanahan.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129143000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129143000 -0300" stop="20261129150000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129153000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129153000 -0300" stop="20261129160000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129163000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129163000 -0300" stop="20261129170000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">The Aging Brain</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Pregame Live</title>
+    <desc lang="en">Kylen Mills, Matt Maiocco and Rod Brooks host the Official Pregame Show of the San Francisco 49ers.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129183000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Destination Golf</title>
+    <desc lang="en">Visiting some of the most beautiful golf courses in the world.</desc>
+  </programme>
+  <programme start="20261129183000 -0300" stop="20261129190000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">This Is Golf</title>
+    <desc lang="en">An inside look at various golf courses around the world.</desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129193000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">18 Holes</title>
+    <desc lang="en">Visit the nations&apos;s top golf courses and resorts with Natalie Gulbis and Jimmy Hanlin.</desc>
+  </programme>
+  <programme start="20261129193000 -0300" stop="20261129200000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">The Swing Clinic</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129203000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129203000 -0300" stop="20261129210000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Cal Football Postgame Live</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129213000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Dubs Talk</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129213000 -0300" stop="20261129223000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Warriors Pregame Live</title>
+    <desc lang="en">Pregame analysis of the Warriors and their opponents.</desc>
+  </programme>
+  <programme start="20261129223000 -0300" stop="20261130010000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">NBA Basketball</title>
+    <desc lang="en">From Chase Center in San Francisco.</desc>
+  </programme>
+  <programme start="20261130010000 -0300" stop="20261130020000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Warriors Postgame Live</title>
+    <desc lang="en">Postgame analysis and highlights from Warriors games.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130023000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Dubs Talk Live</title>
+    <desc lang="en">In-depth analysis, breaking news coverage and exclusive interviews.</desc>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130033000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Postgame Live</title>
+    <desc lang="en">Kylen Mills, Matt Maiocco and Rod Brooks host the official postgame show of the San Francisco 49ers.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129040000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129053000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129063000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261129063000 -0300" stop="20261129070000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Quick Slants</title>
+    <desc lang="en">Tom E. Curran uses his insider status to weave through the latest Patriot storylines.</desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Next Pats Podcast</title>
+    <desc lang="en">Phil analyzes what is happening with the Patriots and around the league with guest insights.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129093000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Quick Snap Podcast</title>
+    <desc lang="en">Insights from former New England Patriots captain David Andrews and veteran quarterback Brian Hoyer.</desc>
+  </programme>
+  <programme start="20261129093000 -0300" stop="20261129100000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pro Football Weekly</title>
+    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129103000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Quick Slants</title>
+    <desc lang="en">Tom E. Curran uses his insider status to weave through the latest Patriot storylines.</desc>
+  </programme>
+  <programme start="20261129103000 -0300" stop="20261129110000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Next Pats Podcast</title>
+    <desc lang="en">Phil analyzes what is happening with the Patriots and around the league with guest insights.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129113000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Quick Snap Podcast</title>
+    <desc lang="en">Insights from former New England Patriots captain David Andrews and veteran quarterback Brian Hoyer.</desc>
+  </programme>
+  <programme start="20261129113000 -0300" stop="20261129120000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pro Football Weekly</title>
+    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129123000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Quick Slants</title>
+    <desc lang="en">Tom E. Curran uses his insider status to weave through the latest Patriot storylines.</desc>
+  </programme>
+  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Quick Snap Podcast</title>
+    <desc lang="en">Insights from former New England Patriots captain David Andrews and veteran quarterback Brian Hoyer.</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129133000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pro Football Weekly</title>
+    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129140000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Next Pats Podcast</title>
+    <desc lang="en">Phil analyzes what is happening with the Patriots and around the league with guest insights.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129143000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Bathroom Makeover</title>
+    <desc lang="en">Transform your bath affordably in just one day!</desc>
+  </programme>
+  <programme start="20261129143000 -0300" stop="20261129150000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129153000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261129153000 -0300" stop="20261129160000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Quick Snap Podcast</title>
+    <desc lang="en">Insights from former New England Patriots captain David Andrews and veteran quarterback Brian Hoyer.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129170000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Pregame Live</title>
+    <desc lang="en">Preview the upcoming Patriots game.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Celtics Pregame Live</title>
+    <desc lang="en">A preview of the upcoming Celtics game.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129203000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">NBA Basketball</title>
+    <desc lang="en">From Frost Bank Center in San Antonio.</desc>
+  </programme>
+  <programme start="20261129203000 -0300" stop="20261129210000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Celtics Postgame Live</title>
+    <desc lang="en">Celtics coach Joe Mazzulla and key players react following the Celtics game.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129213000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Celtics Postgame Plus</title>
+    <desc lang="en">Postgame highlights and analysis.</desc>
+  </programme>
+  <programme start="20261129213000 -0300" stop="20261129223000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Postgame Live</title>
+    <desc lang="en">Reports from the field, locker room and the press conferences.</desc>
+  </programme>
+  <programme start="20261129223000 -0300" stop="20261129230000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Postgame Live Plus</title>
+    <desc lang="en">Extra Patriots&apos; locker room reaction and press conferences from today&apos;s game.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261129233000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Cardillo&apos;s World</title>
+    <desc lang="en">Legendary coach John DiBiaso to discuss leadership.</desc>
+  </programme>
+  <programme start="20261129233000 -0300" stop="20261130000000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">New England Fishing</title>
+    <desc lang="en">New England&apos;s fishing scene from freshwater rivers and lakes to coastal and offshore waters.</desc>
+  </programme>
+  <programme start="20261130000000 -0300" stop="20261130003000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Explore New England</title>
+    <desc lang="en">Highlights the nature of the New England region through a variety of family-friendly activities.</desc>
+  </programme>
+  <programme start="20261130003000 -0300" stop="20261130010000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Iconic</title>
+    <desc lang="en">A collection of the stories behind iconic moments, events, teams and players.</desc>
+  </programme>
+  <programme start="20261130010000 -0300" stop="20261130013000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Invincible</title>
+    <desc lang="en">An exploration of periods of unrivaled domination in sport.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130020000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Immortals</title>
+    <desc lang="en">A celebration of the sporting careers of some of the greatest athletes in their fields.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130023000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">She&apos;s in the Game</title>
+    <desc lang="en">Highlighting the next generation of superstar female athletes.</desc>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130030000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">On Her Mark</title>
+    <desc lang="en">Hannah Donnelly sits down with female athletes, fitness professionals and women in sports.</desc>
+  </programme>
+  <programme start="20261129030000 -0300" stop="20261129050000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">World Class Championship Boxing</title>
+    <desc lang="en">Boxing action.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129053000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">The Card Life</title>
+    <desc lang="en">This month, our focus is on kids and collecting.</desc>
+  </programme>
+  <programme start="20261129053000 -0300" stop="20261129060000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Hobby House</title>
+    <desc lang="en">Following the daily life of a local card shop based in Lancaster, Pa.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129080000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">NHL Hockey</title>
+    <desc lang="en">From Ball Arena in Denver.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Sharks Postgame</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Pro Football Weekly</title>
+    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129093000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Florida Adventure Quest</title>
+    <desc lang="en">Jason South joins Gerry Brousseau for some more incredible largemouth bass action.</desc>
+  </programme>
+  <programme start="20261129093000 -0300" stop="20261129100000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Charlie Moore: No Offense</title>
+    <desc lang="en">Charlie Moore travels to a lot of cool places all around the world and introduces his audience.</desc>
+  </programme>
+  <programme start="20261129100000 -0300" stop="20261129103000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Sail Kings</title>
+    <desc lang="en">Exploring the saltwater lifestyle, from the Florida Keys to the blue waters of Costa Rica.</desc>
+  </programme>
+  <programme start="20261129103000 -0300" stop="20261129110000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Spanish Fly</title>
+    <desc lang="en">Jose Wejebe hosts saltwater sportfishing adventures from the Florida Keys to other exotic locations.</desc>
+  </programme>
+  <programme start="20261129110000 -0300" stop="20261129113000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129113000 -0300" stop="20261129120000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Never Scrub Your Floors Again</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129123000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Rare Diamond Silver</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129133000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129140000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Tired of Aging? Super Pill&apos;s Secret to Lasting Youth &amp; Vitality!</title>
+    <desc lang="en">The Smarter Way to Support Healthy Aging.</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129160000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">NHL Hockey</title>
+    <desc lang="en">From Ball Arena in Denver.</desc>
+  </programme>
+  <programme start="20261129160000 -0300" stop="20261129163000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129163000 -0300" stop="20261129170000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129173000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Tired of Aging? Super Pill&apos;s Secret to Lasting Youth &amp; Vitality!</title>
+    <desc lang="en">The Smarter Way to Support Healthy Aging.</desc>
+  </programme>
+  <programme start="20261129173000 -0300" stop="20261129180000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129183000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Secret to More Energy, Better Focus &amp; Restful Sleep</title>
+    <desc lang="en">Calm Your Mind, Fuel Your Body, Feel Better Daily.</desc>
+  </programme>
+  <programme start="20261129183000 -0300" stop="20261129190000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">1776 Silver Rarities</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129190000 -0300" stop="20261129193000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129193000 -0300" stop="20261129200000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Tired of Aging? Super Pill&apos;s Secret to Lasting Youth &amp; Vitality!</title>
+    <desc lang="en">The Smarter Way to Support Healthy Aging.</desc>
+  </programme>
+  <programme start="20261129200000 -0300" stop="20261129210000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Major League Table Tennis</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129213000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Dog Tales</title>
+    <desc lang="en">Dog training, health, nutrition, behavior and grooming.</desc>
+  </programme>
+  <programme start="20261129213000 -0300" stop="20261129220000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129223000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Kings Central</title>
+    <desc lang="en">Kings news, analysis and insider reports.</desc>
+  </programme>
+  <programme start="20261129223000 -0300" stop="20261129230000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Kings Pregame Live</title>
+    <desc lang="en">A preview of the Kings upcoming game.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130013000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">NBA Basketball</title>
+    <desc lang="en">From Golden 1 Center in Sacramento, Calif.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130020000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Kings Postgame Live</title>
+    <desc lang="en">A recap of the Kings&apos; recent game, featuring highlights and interviews.</desc>
+  </programme>
+  <programme start="20261130020000 -0300" stop="20261130030000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Major League Table Tennis</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129013000 -0300" stop="20261129033000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">College Basketball</title>
+    <desc lang="en">Men&apos;s college basketball action.</desc>
+  </programme>
+  <programme start="20261129033000 -0300" stop="20261129040000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129040000 -0300" stop="20261129043000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129043000 -0300" stop="20261129050000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129050000 -0300" stop="20261129060000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129060000 -0300" stop="20261129063000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129063000 -0300" stop="20261129070000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Pain Relief Revealed</title>
+    <desc lang="en">Discover the hidden story of OmegaXL with John Walsh.</desc>
+  </programme>
+  <programme start="20261129070000 -0300" stop="20261129073000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129073000 -0300" stop="20261129080000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Inside Golf</title>
+    <desc lang="en">Philadelphia&apos;s premier golf show for over 25 years.</desc>
+  </programme>
+  <programme start="20261129080000 -0300" stop="20261129083000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129083000 -0300" stop="20261129090000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
+  </programme>
+  <programme start="20261129090000 -0300" stop="20261129113000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">NBA Basketball</title>
+    <desc lang="en"></desc>
+  </programme>
+  <programme start="20261129113000 -0300" stop="20261129120000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
+  </programme>
+  <programme start="20261129120000 -0300" stop="20261129123000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Inside Golf</title>
+    <desc lang="en">Philadelphia&apos;s premier golf show for over 25 years.</desc>
+  </programme>
+  <programme start="20261129123000 -0300" stop="20261129130000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129130000 -0300" stop="20261129133000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">H2O X5 - Super Powerful 5-In-1 Multi-Use Steam Cleaner</title>
+    <desc lang="en">H2O X5 - Super Powerful 5-In-1 Multi-Use Steam Cleaner.</desc>
+  </programme>
+  <programme start="20261129133000 -0300" stop="20261129140000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261129140000 -0300" stop="20261129143000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Dog Tales</title>
+    <desc lang="en">Dog training, health, nutrition, behavior and grooming.</desc>
+  </programme>
+  <programme start="20261129143000 -0300" stop="20261129150000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">FIBA World Basketball</title>
+    <desc lang="en">Weekly wrap-up of basketball action from around the world including CBA, Europe and NBA.</desc>
+  </programme>
+  <programme start="20261129150000 -0300" stop="20261129170000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Women&apos;s College Basketball</title>
+    <desc lang="en">Women&apos;s college basketball coverage.</desc>
+  </programme>
+  <programme start="20261129170000 -0300" stop="20261129180000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">World Chase Tag</title>
+    <desc lang="en">Sixteen teams from the U.S. battle it out on the Quad for a cash prize.</desc>
+  </programme>
+  <programme start="20261129180000 -0300" stop="20261129203000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">College Hockey</title>
+    <desc lang="en">From Hobey Baker Rink in Princeton, N.J.</desc>
+  </programme>
+  <programme start="20261129203000 -0300" stop="20261129210000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
+  </programme>
+  <programme start="20261129210000 -0300" stop="20261129213000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">What&apos;s Brewing</title>
+    <desc lang="en">Host Glen Macnow and guests talk about Pennsylvania&apos;s quickly evolving craft beer scene.</desc>
+  </programme>
+  <programme start="20261129213000 -0300" stop="20261129220000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Inside Golf</title>
+    <desc lang="en">Philadelphia&apos;s premier golf show for over 25 years.</desc>
+  </programme>
+  <programme start="20261129220000 -0300" stop="20261129230000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">United Fight Alliance</title>
+    <desc lang="en">United Fight Alliance features top-ranked fighters, up-and-coming fighters, footage and more.</desc>
+  </programme>
+  <programme start="20261129230000 -0300" stop="20261130013000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">College Hockey</title>
+    <desc lang="en">From Hobey Baker Rink in Princeton, N.J.</desc>
+  </programme>
+  <programme start="20261130013000 -0300" stop="20261130023000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Poker Night in America</title>
+    <desc lang="en">Stories behind the players, injecting lifestyle and reality aspects to the game.</desc>
+  </programme>
+  <programme start="20261130023000 -0300" stop="20261130033000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
+  </programme>
 </tv>
