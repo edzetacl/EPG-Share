@@ -219,6 +219,12 @@
   <channel id="LCH7108.cl">
     <display-name>TOP LATINO</display-name>
   </channel>
+  <channel id="LCH7216.cl">
+    <display-name>L1MAX</display-name>
+  </channel>
+  <channel id="LCH7217.cl">
+    <display-name>L1</display-name>
+  </channel>
   <channel id="LCH2570.cl">
     <display-name>AXN</display-name>
   </channel>
@@ -750,6 +756,10 @@
   <programme channel="LCH1227.cl" start="20261204014500 -0300" stop="20261204023000 -0300">
     <title>24 horas al cierre</title>
     <desc>La síntesis informativa de lo ocurrido en la jornada, con un enfoque en las noticias policiales de la noche.</desc>
+  </programme>
+  <programme channel="LCH1227.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Hora 24</title>
+    <desc>Las noticias de actualidad y la mejor información.</desc>
   </programme>
   <programme channel="LCH1227.cl" start="20261202024500 -0300" stop="20261202031500 -0300">
     <title>Sucupira</title>
@@ -1547,6 +1557,10 @@
     <title>Steven Universe</title>
     <desc>Steven Universe está destinado a formar parte de un grupo de mágicos guardianes de la humanidad: las Gemas de Cristal.</desc>
   </programme>
+  <programme channel="LCH1279.cl" start="20261204043800 -0300" stop="20261204044900 -0300">
+    <title>Steven Universe</title>
+    <desc>Steven Universe está destinado a formar parte de un grupo de mágicos guardianes de la humanidad: las Gemas de Cristal.</desc>
+  </programme>
   <programme channel="LCH1279.cl" start="20261203103600 -0300" stop="20261203104900 -0300">
     <title>Escandalosos : El centro comercial</title>
     <desc>Los osos visitan el centro comercial y se encuentran con humanos iguales a ellos.</desc>
@@ -1599,11 +1613,19 @@
     <title>Los jóvenes titanes en acción : Mocos y lágrimas</title>
     <desc>Robin le dice a los Titanes que dejen de ser adolescentes imprudentes.</desc>
   </programme>
+  <programme channel="LCH1279.cl" start="20261204050200 -0300" stop="20261204051400 -0300">
+    <title>Steven Universe: Futuro : Azulejo</title>
+    <desc>Steven se pregunta cuál es el propósito de una misteriosa fusión que aparece en su casa.</desc>
+  </programme>
   <programme channel="LCH1279.cl" start="20261202143100 -0300" stop="20261202144500 -0300">
     <title>Clarence : Lizard Day Afternoon</title>
     <desc>Clarence y Sumo persiguen a una lagartija y reciben una recompensa inesperada. Jeff persuade a Belson para poder participar en su sistema de juego.</desc>
   </programme>
   <programme channel="LCH1279.cl" start="20261203054400 -0300" stop="20261203055600 -0300">
+    <title>Steven Universe: Futuro</title>
+    <desc>Tras salvar al mundo, Steven debe seguir ocupándose de los problemas ajenos. Sin embargo, pronto descubre que tendrá que ocuparse de los suyos.</desc>
+  </programme>
+  <programme channel="LCH1279.cl" start="20261204044900 -0300" stop="20261204050200 -0300">
     <title>Steven Universe: Futuro</title>
     <desc>Tras salvar al mundo, Steven debe seguir ocupándose de los problemas ajenos. Sin embargo, pronto descubre que tendrá que ocuparse de los suyos.</desc>
   </programme>
@@ -2047,6 +2069,10 @@
     <title>Boys Toys : Recorriendo la tecnología</title>
     <desc>Una visita a la exhibición CES, donde se presentan las últimas tecnologías que en un futuro darán vida al transporte autónomo y eléctrico.</desc>
   </programme>
+  <programme channel="LCH1747.cl" start="20261204045500 -0300" stop="20261204052000 -0300">
+    <title>Boys Toys : Dos, tres, cuatro ruedas</title>
+    <desc>Se prueba el nuevo Ford Mustang RTR, se conoce el laboratorio que creó las Chopper eléctricas y se examina un simulador único.</desc>
+  </programme>
   <programme channel="LCH1747.cl" start="20261204004500 -0300" stop="20261204014000 -0300">
     <title>Inventos de la antigüedad : La ciencia de lo oculto</title>
     <desc>Los exploradores utilizan un antiguo código maya para buscar para un hampa oculta en México.</desc>
@@ -2310,6 +2336,10 @@
   <programme channel="LCH1755.cl" start="20261202150500 -0300" stop="20261202164000 -0300">
     <title>Lo que la noche esconde</title>
     <desc>Un joven con autismo, que trabaja como recepcionista nocturno de un hotel, graba en secreto todo lo que sucede en las habitaciones. Un día, una mujer aparece asesinada durante su turno y él se convierte en el principal sospechoso.</desc>
+  </programme>
+  <programme channel="LCH1755.cl" start="20261204045000 -0300" stop="20261204063500 -0300">
+    <title>Teana: 10000 años después</title>
+    <desc>Zhuma ha sido escogida por una diosa para salvar a la humanidad. Con ayuda de su perro, debe reunir un grupo de aliados de las tribus sobrevivientes para luchar contra el malvado Wushen.</desc>
   </programme>
   <programme channel="LCH1755.cl" start="20261203133000 -0300" stop="20261203152500 -0300">
     <title>Yo antes de ti</title>
@@ -3211,6 +3241,10 @@
     <title>Hora 24</title>
     <desc>Las noticias de actualidad y la mejor información.</desc>
   </programme>
+  <programme channel="LCH2180.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Hora 24</title>
+    <desc>Las noticias de actualidad y la mejor información.</desc>
+  </programme>
   <programme channel="LCH2180.cl" start="20261202080000 -0300" stop="20261202083000 -0300">
     <title>Reporte agrícola</title>
     <desc>Un programa que explora cómo el sector agrícola chileno enfrenta los desafíos climáticos.</desc>
@@ -3388,6 +3422,10 @@
     <desc>El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
   </programme>
   <programme channel="LCH2182.cl" start="20261204040000 -0300" stop="20261204050000 -0300">
+    <title>SportsCenter</title>
+    <desc>El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
+  </programme>
+  <programme channel="LCH2182.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>SportsCenter</title>
     <desc>El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
   </programme>
@@ -3660,6 +3698,10 @@
     <desc>El análisis sobre todos los sucesos actuales de política, clima, negocios, entre otros y los últimos acontecimientos del día haciendo un resumen sobre los hechos más importantes.</desc>
   </programme>
   <programme channel="LCH2488.cl" start="20261204000000 -0300" stop="20261204004500 -0300">
+    <title>Agenda Económica</title>
+    <desc>Noticias acerca de la política macroeconómica y los mercados bursátiles de Chile y el mundo.</desc>
+  </programme>
+  <programme channel="LCH2488.cl" start="20261204044500 -0300" stop="20261204053000 -0300">
     <title>Agenda Económica</title>
     <desc>Noticias acerca de la política macroeconómica y los mercados bursátiles de Chile y el mundo.</desc>
   </programme>
@@ -4171,6 +4213,10 @@
     <title>Lista X</title>
     <desc>Lo mejor del pop y el rock mundial. Los nuevos artistas, los nuevos videoclips y las nuevas tendencias, solo aquí.</desc>
   </programme>
+  <programme channel="LCH4098.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Video clips</title>
+    <desc>Los mejores videoclips del momento y los clásicos de siempre.</desc>
+  </programme>
   <programme channel="LCH4099.cl" start="20261202013000 -0300" stop="20261202023000 -0300">
     <title>Encantadas</title>
     <desc>Espacio de espectáculos nacionales e internacionales: realeza, Hollywood, glamour, tendencias y belleza.</desc>
@@ -4311,6 +4357,10 @@
     <title>Encantadas</title>
     <desc>Espacio de espectáculos nacionales e internacionales: realeza, Hollywood, glamour, tendencias y belleza.</desc>
   </programme>
+  <programme channel="LCH4099.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Encantadas</title>
+    <desc>Espacio de espectáculos nacionales e internacionales: realeza, Hollywood, glamour, tendencias y belleza.</desc>
+  </programme>
   <programme channel="LCH4099.cl" start="20261203213000 -0300" stop="20261203233000 -0300">
     <title>Zona de estrellas</title>
     <desc>Lo mejor de la contingencia de la farándula nacional, comentada por el mejor panel.</desc>
@@ -4447,6 +4497,10 @@
     <title>Sportia</title>
     <desc>Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas.</desc>
   </programme>
+  <programme channel="LCH4114.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Sportia</title>
+    <desc>Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas.</desc>
+  </programme>
   <programme channel="LCH4114.cl" start="20261203210000 -0300" stop="20261203220000 -0300">
     <title>Líbero</title>
     <desc>La mirada de los analistas más destacados en un espacio que combina información, debate, actualidad y los informes más originales.</desc>
@@ -4574,6 +4628,10 @@
   <programme channel="LCH512.cl" start="20261202234200 -0300" stop="20261203013100 -0300">
     <title>Easter Parade</title>
     <desc>Un bailarín transforma a una corista en estrella cuando su pareja obtiene el papel principal en una obra de Ziegfeld.</desc>
+  </programme>
+  <programme channel="LCH512.cl" start="20261204050400 -0300" stop="20261204053900 -0300">
+    <title>Hollywood One on One</title>
+    <desc>Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos.</desc>
   </programme>
   <programme channel="LCH512.cl" start="20261204030200 -0300" stop="20261204050400 -0300">
     <title>Cautivos del mal</title>
@@ -4772,6 +4830,10 @@
     <desc>Programa que muestra diversos productos para la venta.</desc>
   </programme>
   <programme channel="LCH528.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Programa pagado</title>
+    <desc>Programa que muestra diversos productos para la venta.</desc>
+  </programme>
+  <programme channel="LCH528.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
     <title>Programa pagado</title>
     <desc>Programa que muestra diversos productos para la venta.</desc>
   </programme>
@@ -5096,6 +5158,10 @@
     <desc>Bill Carlton y el equipo de Ekstensive Metal Works de Houston, especializados en diseños personalizados, se ocupan de clientes difíciles, proyectos desafiantes y plazos ajustados, construyendo desde vehículos poderosos hasta camionetas gigantes.</desc>
   </programme>
   <programme channel="LCH5545.cl" start="20261204005700 -0300" stop="20261204014400 -0300">
+    <title>Texas Metal</title>
+    <desc>Bill Carlton y el equipo de Ekstensive Metal Works de Houston, especializados en diseños personalizados, se ocupan de clientes difíciles, proyectos desafiantes y plazos ajustados, construyendo desde vehículos poderosos hasta camionetas gigantes.</desc>
+  </programme>
+  <programme channel="LCH5545.cl" start="20261204045200 -0300" stop="20261204053900 -0300">
     <title>Texas Metal</title>
     <desc>Bill Carlton y el equipo de Ekstensive Metal Works de Houston, especializados en diseños personalizados, se ocupan de clientes difíciles, proyectos desafiantes y plazos ajustados, construyendo desde vehículos poderosos hasta camionetas gigantes.</desc>
   </programme>
@@ -5948,6 +6014,10 @@
     <desc>Una chica debe vivir con su novio de la escuela secundaria después de que su casa es destruida por un terremoto.</desc>
   </programme>
   <programme channel="LCH5564.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>¿Eres humano también?</title>
+    <desc>Un joven queda en coma y su madre crea un robot con inteligencia artificial idéntico a él para que asuma su identidad hasta que recobre la consciencia.</desc>
+  </programme>
+  <programme channel="LCH5564.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
     <title>¿Eres humano también?</title>
     <desc>Un joven queda en coma y su madre crea un robot con inteligencia artificial idéntico a él para que asuma su identidad hasta que recobre la consciencia.</desc>
   </programme>
@@ -7495,6 +7565,14 @@
     <title>ThunderCats</title>
     <desc>Las aventuras de un grupo de alienígenas felinos que huyen de su planeta moribundo, Thundera. En su nuevo planeta deben luchar contra Mumm-Ra para defender su nuevo hogar.</desc>
   </programme>
+  <programme channel="LCH595.cl" start="20261204044000 -0300" stop="20261204050200 -0300">
+    <title>ThunderCats</title>
+    <desc>Las aventuras de un grupo de alienígenas felinos que huyen de su planeta moribundo, Thundera. En su nuevo planeta deben luchar contra Mumm-Ra para defender su nuevo hogar.</desc>
+  </programme>
+  <programme channel="LCH595.cl" start="20261204050200 -0300" stop="20261204052400 -0300">
+    <title>ThunderCats</title>
+    <desc>Las aventuras de un grupo de alienígenas felinos que huyen de su planeta moribundo, Thundera. En su nuevo planeta deben luchar contra Mumm-Ra para defender su nuevo hogar.</desc>
+  </programme>
   <programme channel="LCH599.cl" start="20261202090000 -0300" stop="20261202103000 -0300">
     <title>Mañanísima</title>
     <desc>El programa presenta las principales noticias de actualidad con la dosis justa de humor, con entrevistas a los principales invitados y todo lo que pasa en redes sociales.</desc>
@@ -7671,6 +7749,10 @@
     <title>Noche y día</title>
     <desc>La brigada 24 está formada por policías que cometieron algún delito. Allí se conocen Victorio y Paula, dos oficiales que son erróneamente condenados a pasar un tiempo en ella.</desc>
   </programme>
+  <programme channel="LCH599.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Noche y día</title>
+    <desc>La brigada 24 está formada por policías que cometieron algún delito. Allí se conocen Victorio y Paula, dos oficiales que son erróneamente condenados a pasar un tiempo en ella.</desc>
+  </programme>
   <programme channel="LCH599.cl" start="20261203211500 -0300" stop="20261203223000 -0300">
     <title>Argentina, tierra de amor y venganza</title>
     <desc>Atravesados por el dolor y el rencor, los personajes de esta historia deben sortear una serie de obstáculos, traiciones y desilusiones en una difícil lucha por encontrar la verdad y el amor.</desc>
@@ -7823,6 +7905,10 @@
     <title>Teletrece noche</title>
     <desc>Noticias de actualidad nacionales e internacionales.</desc>
   </programme>
+  <programme channel="LCH603.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Infórmate en un 3x3</title>
+    <desc>Programa informativo que presenta las noticias al instante con lo último sobre deportes, política, finanzas, tecnología, clima y fama.</desc>
+  </programme>
   <programme channel="LCH603.cl" start="20261204040000 -0300" stop="20261204050000 -0300">
     <title>Tu día</title>
     <desc>Un programa informativo, que diariamente entrega información útil, cercana y ciudadana.</desc>
@@ -7972,6 +8058,10 @@
     <desc>Programa para los amantes de la navegación en yate, con todas las últimas noticias y cobertura de los eventos claves.</desc>
   </programme>
   <programme channel="LCH604.cl" start="20261204020000 -0300" stop="20261204030000 -0300">
+    <title>Equitación : Gran Premio Haras Abril</title>
+    <desc>Acción del Gran Premio Ruiz Díaz 2026, concurso internacional de salto CSI 1 y remate. Desde el predio del Haras Abril, en Buenos Aires, Argentina.</desc>
+  </programme>
+  <programme channel="LCH604.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>Equitación : Gran Premio Haras Abril</title>
     <desc>Acción del Gran Premio Ruiz Díaz 2026, concurso internacional de salto CSI 1 y remate. Desde el predio del Haras Abril, en Buenos Aires, Argentina.</desc>
   </programme>
@@ -8179,6 +8269,10 @@
     <title>Robo en las alturas</title>
     <desc>El gerente de un condominio de lujo une fuerzas con un criminal para quitarle el dinero del retiro que les robó a él y a sus compañeros de trabajo un estafador de Wall Street.</desc>
   </programme>
+  <programme channel="LCH615.cl" start="20261204043700 -0300" stop="20261204063400 -0300">
+    <title>Spider-Man: Un nuevo universo</title>
+    <desc>Luego de ser mordido por una araña radioactiva, el joven Miles Morales desarrolla misteriosos poderes que lo transforman en el Hombre Araña. Ahora deberá usar sus nuevas habilidades ante el malvado y demente Kingpin.</desc>
+  </programme>
   <programme channel="LCH615.cl" start="20261203230000 -0300" stop="20261204010600 -0300">
     <title>Megalodón 2: El gran abismo</title>
     <desc>Jonás Taylor lidera un equipo de investigación en las profundidades del océano. Acorralados por colosales tiburones prehistóricos y despiadados bandidos, los científicos intentan sobrevivir a toda costa.</desc>
@@ -8228,6 +8322,10 @@
     <desc>Momentos destacados, entrevistas y toda la información de la jornada semanal de la UEFA Champions League.</desc>
   </programme>
   <programme channel="LCH618.cl" start="20261203230000 -0300" stop="20261204000000 -0300">
+    <title>El Show de la F1</title>
+    <desc>Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio.</desc>
+  </programme>
+  <programme channel="LCH618.cl" start="20261204050000 -0300" stop="20261204055500 -0300">
     <title>El Show de la F1</title>
     <desc>Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio.</desc>
   </programme>
@@ -8468,6 +8566,10 @@
     <desc>Programa con análisis, contingencia al día e interacción con periodistas en terreno que estarán en los principales clubes chilenos y cubriendo los diferentes focos del fútbol nacional.</desc>
   </programme>
   <programme channel="LCH619.cl" start="20261203234500 -0300" stop="20261204004500 -0300">
+    <title>No es para tanto</title>
+    <desc>Espacio conducido por Gonza Fouillioux, Vero Bianchi, Arturo Millán y Jorge Pizarro para conversar sobre fútbol y otras cosas también. Información, móvil en la calle, risas y mucho más.</desc>
+  </programme>
+  <programme channel="LCH619.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>No es para tanto</title>
     <desc>Espacio conducido por Gonza Fouillioux, Vero Bianchi, Arturo Millán y Jorge Pizarro para conversar sobre fútbol y otras cosas también. Información, móvil en la calle, risas y mucho más.</desc>
   </programme>
@@ -8915,6 +9017,10 @@
     <title>SailGP Racing : Dubái</title>
     <desc>Los momentos más destacados de la ronda 12 del SailGP 2026. Desde Mina Rashid, en Dubái, Emiratos Árabes Unidos. Disputado del 21 al 22 de noviembre de 2026.</desc>
   </programme>
+  <programme channel="LCH642.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>World Champions Cup 2026 : Día 1</title>
+    <desc>Cobertura del torneo anual con golfistas del PGA Tour Champions. Desde el Feather Sound Country Club, en Clearwater, Florida.</desc>
+  </programme>
   <programme channel="LCH642.cl" start="20261202130000 -0300" stop="20261202135800 -0300">
     <title>ESPN Compact : MotoGP: Valencia</title>
     <desc>Los momentos más destacados de la carrera principal de la ronda 22 del MotoGP 2026 con el Gran Premio de Valencia. Desde el Circuito Ricardo Tormo, en Valencia, España. Disputado el 29 de noviembre de 2026.</desc>
@@ -9355,6 +9461,10 @@
     <title>Pachamama, madre Tierra</title>
     <desc>Un especial dedicado a la celebración de la Pachamama, con todas las actividades realizadas en Laguna Blanca en Villa Vil, Catamarca.</desc>
   </programme>
+  <programme channel="LCH650.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Pachamama, madre Tierra</title>
+    <desc>Un especial dedicado a la celebración de la Pachamama, con todas las actividades realizadas en Laguna Blanca en Villa Vil, Catamarca.</desc>
+  </programme>
   <programme channel="LCH6525.cl" start="20261201234000 -0300" stop="20261202004000 -0300">
     <title>Micrófono abierto</title>
     <desc>Detalle de todo lo mejor del acontecer nacional e internacional deportivo, con entrevistas a destacados personajes de todo ámbito.</desc>
@@ -9466,6 +9576,10 @@
   <programme channel="LCH6525.cl" start="20261204020000 -0300" stop="20261204030000 -0300">
     <title>Teletrece noche</title>
     <desc>Noticias de actualidad nacionales e internacionales.</desc>
+  </programme>
+  <programme channel="LCH6525.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Infórmate en un 3x3</title>
+    <desc>Programa informativo que presenta las noticias al instante con lo último sobre deportes, política, finanzas, tecnología, clima y fama.</desc>
   </programme>
   <programme channel="LCH6525.cl" start="20261202123000 -0300" stop="20261202130000 -0300">
     <title>Entretiempo</title>
@@ -10207,6 +10321,10 @@
     <title>La trampa del amor</title>
     <desc>Volkan le teme a los fantasmas y propone volver a la ciudad. Kerem amenaza a Samed y su equipo del taller.</desc>
   </programme>
+  <programme channel="LCH7157.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>La trampa del amor</title>
+    <desc>Volkan le teme a los fantasmas y propone volver a la ciudad. Kerem amenaza a Samed y su equipo del taller.</desc>
+  </programme>
   <programme channel="LCH7157.cl" start="20261202040000 -0300" stop="20261202050000 -0300">
     <title>Al sur del corazón</title>
     <desc>Trini se enoja cuando Gracia no quiere seguirla a Buenos Aires. Nace el hijo de Felipe y Valentina. Judith sospecha que puede estar embarazada.</desc>
@@ -10855,6 +10973,10 @@
     <title>Megaimpacto</title>
     <desc>Espacio de noticias.</desc>
   </programme>
+  <programme channel="LCH7158.cl" start="20261204044000 -0300" stop="20261204050000 -0300">
+    <title>Ciencia hecha en Chile</title>
+    <desc>Espacio dedicado a la investigación científica de Chile.</desc>
+  </programme>
   <programme channel="LCH7158.cl" start="20261203221000 -0300" stop="20261203230000 -0300">
     <title>La ruta del agua</title>
     <desc>Un espacio en el que se muestra un recorrido por Chile, de norte a sur, para descubrir asombrosos lugares donde brota, fluye y reina el agua.</desc>
@@ -10892,6 +11014,10 @@
     <desc>Cápsulas con noticias.</desc>
   </programme>
   <programme channel="LCH7158.cl" start="20261204040000 -0300" stop="20261204041000 -0300">
+    <title>Megatiempo a la hora</title>
+    <desc>Cápsulas con noticias.</desc>
+  </programme>
+  <programme channel="LCH7158.cl" start="20261204050000 -0300" stop="20261204051000 -0300">
     <title>Megatiempo a la hora</title>
     <desc>Cápsulas con noticias.</desc>
   </programme>
@@ -11123,6 +11249,10 @@
     <title>Meganoticias ahora noche</title>
     <desc/>
   </programme>
+  <programme channel="LCH7159.cl" start="20261204050000 -0300" stop="20261204051500 -0300">
+    <title>Meganoticias ahora noche</title>
+    <desc/>
+  </programme>
   <programme channel="LCH7159.cl" start="20261203233000 -0300" stop="20261204003000 -0300">
     <title>Meganoticias hora cero</title>
     <desc>Los noticias más relevantes del día.</desc>
@@ -11302,6 +11432,10 @@
   <programme channel="LCH7160.cl" start="20261203210000 -0300" stop="20261203230000 -0300">
     <title>¿Volverías con tu ex? 2: Lo mejor</title>
     <desc>Diez parejas convivirán en un entorno extremo para enfrentar historias pendientes y antiguos conflictos.</desc>
+  </programme>
+  <programme channel="LCH7160.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Las sorprendentes picadas de Koke</title>
+    <desc>Koke explora picadas y visita restaurantes chilenos para celebrar la diversidad cultural y la gastronomía local.</desc>
   </programme>
   <programme channel="LCH7160.cl" start="20261204010000 -0300" stop="20261204020000 -0300">
     <title>Nuestras fiestas</title>
@@ -12087,6 +12221,10 @@
     <title>Trapos sucios</title>
     <desc>La vida de las sirvientas de tres de las familias más ricas y poderosas de Estambul. Todas ellas están expuestas a los secretos, misterios y crímenes que se esconden tras las puertas cerradas de estas casas. Y, a veces, pasan a formar parte de ellos.</desc>
   </programme>
+  <programme channel="LCH2201.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Trapos sucios</title>
+    <desc>La vida de las sirvientas de tres de las familias más ricas y poderosas de Estambul. Todas ellas están expuestas a los secretos, misterios y crímenes que se esconden tras las puertas cerradas de estas casas. Y, a veces, pasan a formar parte de ellos.</desc>
+  </programme>
   <programme channel="LCH2201.cl" start="20261202020000 -0300" stop="20261202023000 -0300">
     <title>Espacio alquilado (Problemas y soluciones)</title>
     <desc/>
@@ -12771,6 +12909,10 @@
     <title>TV Perú sur</title>
     <desc/>
   </programme>
+  <programme channel="LCH2204.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>TV Perú Centro</title>
+    <desc/>
+  </programme>
   <programme channel="LCH2204.cl" start="20261204000000 -0300" stop="20261204010000 -0300">
     <title>El Congreso Informa</title>
     <desc>Información sobre debates, plenos y otras actividades del Congreso del Perú.</desc>
@@ -13259,6 +13401,10 @@
     <title>Geoherbal</title>
     <desc/>
   </programme>
+  <programme channel="LCH2218.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Geoherbal</title>
+    <desc/>
+  </programme>
   <programme channel="LCH2218.cl" start="20261202102000 -0300" stop="20261202104000 -0300">
     <title>Handy Manny</title>
     <desc>Manny García y sus herramientas parlantes trabajan juntos para resolver problemas y enseñar palabras básicas a los niños.</desc>
@@ -13635,6 +13781,10 @@
     <title>Cuentas claras</title>
     <desc>Un espacio para el análisis profundo de la coyuntura política y económica del país.</desc>
   </programme>
+  <programme channel="LCH2318.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Cuentas claras</title>
+    <desc>Un espacio para el análisis profundo de la coyuntura política y económica del país.</desc>
+  </programme>
   <programme channel="LCH2318.cl" start="20261204020000 -0300" stop="20261204040000 -0300">
     <title>N Directo</title>
     <desc>Todo el acontecer nacional e internacional con el mejor equipo de periodistas.</desc>
@@ -13812,6 +13962,10 @@
     <desc>Rescatando y valorando la identidad de la comida chilena, descubriendo los productos esenciales y conociendo diferentes localidades para saber sobre los procesos de extracción y cosecha de insumos tradicionales.</desc>
   </programme>
   <programme channel="LCH2377.cl" start="20261203234500 -0300" stop="20261204013000 -0300">
+    <title>Lleve de lo bueno</title>
+    <desc>Rescatando y valorando la identidad de la comida chilena, descubriendo los productos esenciales y conociendo diferentes localidades para saber sobre los procesos de extracción y cosecha de insumos tradicionales.</desc>
+  </programme>
+  <programme channel="LCH2377.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>Lleve de lo bueno</title>
     <desc>Rescatando y valorando la identidad de la comida chilena, descubriendo los productos esenciales y conociendo diferentes localidades para saber sobre los procesos de extracción y cosecha de insumos tradicionales.</desc>
   </programme>
@@ -14023,6 +14177,10 @@
     <title>Las noticias</title>
     <desc>Programa de noticias con Maritza Sáenz.</desc>
   </programme>
+  <programme channel="LCH2459.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>Ampliación de noticias</title>
+    <desc>Un espacio para dar a conocer los hechos en el Perú y en el mundo más importantes de la semana, con el análisis de la noticia y entrevistas a sus protagonistas.</desc>
+  </programme>
   <programme channel="LCH2459.cl" start="20261204000000 -0300" stop="20261204010000 -0300">
     <title>Vamos al VAR</title>
     <desc>Se analizan los temas más relevantes del fútbol peruano y sudamericano.</desc>
@@ -14050,6 +14208,10 @@
   <programme channel="LCH3298.cl" start="20261203183000 -0300" stop="20261203190000 -0300">
     <title>Perú surf</title>
     <desc>Un programa producido y dirigido íntegramente por tablistas y bodyboarders peruanos para seguir a los surfistas en su persecución de las mejores olas del Perú y del mundo, así como a las estrellas internacionales de la tabla.</desc>
+  </programme>
+  <programme channel="LCH3298.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Full ruedas</title>
+    <desc>Un programa dedicado exclusivamente a deportes extremos sobre ruedas, con información sobre los riders y las competencias más impresionantes, duras y adrenalínicas del mundo.</desc>
   </programme>
   <programme channel="LCH3298.cl" start="20261202010000 -0300" stop="20261202020000 -0300">
     <title>Zona mixta</title>
@@ -14419,6 +14581,10 @@
     <title>Geoherbal</title>
     <desc/>
   </programme>
+  <programme channel="LCH3451.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Geoherbal</title>
+    <desc/>
+  </programme>
   <programme channel="LCH3451.cl" start="20261202170000 -0300" stop="20261202180000 -0300">
     <title>Fe de erratas con Juan Carlos Gambini</title>
     <desc/>
@@ -14676,6 +14842,10 @@
     <desc>Un espacio con la información más importante de la agenda pública.</desc>
   </programme>
   <programme channel="LCH5619.cl" start="20261204040000 -0300" stop="20261204043000 -0300">
+    <title>Enterarse</title>
+    <desc>Un espacio con la información más importante de la agenda pública.</desc>
+  </programme>
+  <programme channel="LCH5619.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
     <title>Enterarse</title>
     <desc>Un espacio con la información más importante de la agenda pública.</desc>
   </programme>
@@ -15703,6 +15873,10 @@
     <title>Geoherbal</title>
     <desc/>
   </programme>
+  <programme channel="LCH6309.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Geoherbal</title>
+    <desc/>
+  </programme>
   <programme channel="LCH6309.cl" start="20261202153000 -0300" stop="20261202160000 -0300">
     <title>Tom y Jerry</title>
     <desc>El clásico infantil que comenzó sus aventuras allá por el año 1940, y que cuenta las peripecias de un gato y de su mejor enemigo, un ratón. A pesar de sus diferencias, Tom y Jerry no pueden vivir el uno sin el otro.</desc>
@@ -16019,6 +16193,302 @@
     <title>Solo conciertos</title>
     <desc>Los mejores conciertos reunidos en un solo lugar.</desc>
   </programme>
+  <programme channel="LCH7216.cl" start="20261202000000 -0300" stop="20261202010000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202083000 -0300" stop="20261202093000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202110000 -0300" stop="20261202120000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203000000 -0300" stop="20261203010000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203083000 -0300" stop="20261203093000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203110000 -0300" stop="20261203120000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261204000000 -0300" stop="20261204010000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202060000 -0300" stop="20261202083000 -0300">
+    <title>Fútbol Peruano Primera División : Alianza Lima vs. FC Cajamarca</title>
+    <desc>Jornada 17 del Torneo Clausura 2026 de la Liga 1. Alianza Lima enfrenta a FC Cajamarca. Desde el Estadio Alejandro Villanueva.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203190000 -0300" stop="20261203213000 -0300">
+    <title>Fútbol Peruano Primera División : Alianza Lima vs. FC Cajamarca</title>
+    <desc>Jornada 17 del Torneo Clausura 2026 de la Liga 1. Alianza Lima enfrenta a FC Cajamarca. Desde el Estadio Alejandro Villanueva.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261204033000 -0300" stop="20261204060000 -0300">
+    <title>Fútbol Peruano Primera División : Alianza Lima vs. FC Cajamarca</title>
+    <desc>Jornada 17 del Torneo Clausura 2026 de la Liga 1. Alianza Lima enfrenta a FC Cajamarca. Desde el Estadio Alejandro Villanueva.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202233000 -0300" stop="20261203000000 -0300">
+    <title>Match gol : Fecha 17 Clausura</title>
+    <desc>Segunda parte de la recopilación de los mejores goles de la fecha 17 del Torneo Clausura 2026 de la Liga 1.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202183000 -0300" stop="20261202184500 -0300">
+    <title>Fillers L1 : Show de goles: Liga 1: Torneo Clausura, fecha 17</title>
+    <desc>Recopilación de los mejores goles de la fecha 17 del Torneo Clausura 2026 de la Liga 1.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203060000 -0300" stop="20261203061500 -0300">
+    <title>Fillers L1 : Show de goles: Liga 1: Torneo Clausura, fecha 17</title>
+    <desc>Recopilación de los mejores goles de la fecha 17 del Torneo Clausura 2026 de la Liga 1.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202184500 -0300" stop="20261202211500 -0300">
+    <title>Fútbol Peruano Primera División : Sport Huancayo vs. Universitario</title>
+    <desc>Ronda de semifinales, juego de ida en el Torneo Clausura 2026. Desde el Estadio Huancayo, en Huancayo.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203033000 -0300" stop="20261203060000 -0300">
+    <title>Fútbol Peruano Primera División : Sport Huancayo vs. Universitario</title>
+    <desc>Ronda de semifinales, juego de ida en el Torneo Clausura 2026. Desde el Estadio Huancayo, en Huancayo.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202160000 -0300" stop="20261202170000 -0300">
+    <title>La palabra en juego : Édgar Ospina</title>
+    <desc>Édgar Ospina narra la historia detrás de Cienciano en la conquista de la CONMEBOL Sudamericana y la Recopa.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203213000 -0300" stop="20261203223000 -0300">
+    <title>La palabra en juego : Édgar Ospina</title>
+    <desc>Édgar Ospina narra la historia detrás de Cienciano en la conquista de la CONMEBOL Sudamericana y la Recopa.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203061500 -0300" stop="20261203083000 -0300">
+    <title>Fútbol Brasileirao : Remo vs. Corinthians</title>
+    <desc>Remo recibe a Corinthians en el Estádio Olímpico do Pará de Belem para el cierre del Brasileirão Serie A 2026. Remo busca cerrar el torneo en casa tras quedar en la zona de descenso, Corinthians luchará por un cupo de Copa Sudamericana.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203160000 -0300" stop="20261203170000 -0300">
+    <title>La palabra en juego : Gustavo Peralta</title>
+    <desc>Una charla con el periodista deportivo Gustavo Peralta Coello.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202033000 -0300" stop="20261202060000 -0300">
+    <title>Fútbol Peruano Primera División : Alianza Atlético vs. Melgar</title>
+    <desc>Jornada 17 del Torneo Clausura 2026 de la Liga 1. Alianza Atlético enfrenta a Melgar. Desde el Campeones del 36.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202010000 -0300" stop="20261202033000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202120000 -0300" stop="20261202143000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203010000 -0300" stop="20261203033000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203120000 -0300" stop="20261203143000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261204010000 -0300" stop="20261204033000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203183000 -0300" stop="20261203190000 -0300">
+    <title>Match gol : Sport Huancayo: Ganador del Torneo Clausura 2026</title>
+    <desc>El camino de Sport Huancayo a la conquista del Torneo Clausura 2026 de la Liga 1, en el cual se consagró tras vencer 4-1 a Universitario de Deportes en la última jornada.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202211500 -0300" stop="20261202233000 -0300">
+    <title>Fútbol Brasileirao : Grêmio vs. Mirassol</title>
+    <desc>Jornada 38 del Brasileirão Serie A 2026. Gremio (18.º) busca sumar puntos en el cierre del torneo. Mirassol (15.º) quiere una segunda victoria. Desde la Arena do Gremio, en Porto Alegre, Río Grande del Sur.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261201223000 -0300" stop="20261202000000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202093000 -0300" stop="20261202110000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202143000 -0300" stop="20261202160000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261202170000 -0300" stop="20261202183000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203093000 -0300" stop="20261203110000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203143000 -0300" stop="20261203160000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203170000 -0300" stop="20261203183000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7216.cl" start="20261203223000 -0300" stop="20261204000000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202000000 -0300" stop="20261202010000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202033000 -0300" stop="20261202043000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202093000 -0300" stop="20261202103000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202120000 -0300" stop="20261202130000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203000000 -0300" stop="20261203010000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203033000 -0300" stop="20261203043000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203093000 -0300" stop="20261203103000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203120000 -0300" stop="20261203130000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261204000000 -0300" stop="20261204010000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261204033000 -0300" stop="20261204043000 -0300">
+    <title>Liga 1 Radio</title>
+    <desc>Cobertura de la Liga 1 de Perú con reconocidos periodistas que aportan sus análisis y comentarios del fútbol.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203130000 -0300" stop="20261203143000 -0300">
+    <title>Al límite</title>
+    <desc>Una emisión que nos brinda toda la información, el análisis y los comentarios de la Liga 1 de Perú.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202200000 -0300" stop="20261202201500 -0300">
+    <title>Fillers L1 : Show de goles: Liga 1: Torneo Clausura, fecha 17</title>
+    <desc>Recopilación de los mejores goles de la fecha 17 del Torneo Clausura 2026 de la Liga 1.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202043000 -0300" stop="20261202060000 -0300">
+    <title>Fútbol Peruano Primera División : Sport Huancayo vs. Universitario</title>
+    <desc>Ronda de semifinales, juego de ida en el Torneo Clausura 2026. Desde el Estadio Huancayo, en Huancayo.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202060000 -0300" stop="20261202070000 -0300">
+    <title>Fútbol Peruano Primera División : Sport Huancayo vs. Universitario</title>
+    <desc>Ronda de semifinales, juego de ida en el Torneo Clausura 2026. Desde el Estadio Huancayo, en Huancayo.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203200000 -0300" stop="20261203223000 -0300">
+    <title>Fútbol Peruano Primera División : Sport Huancayo vs. Universitario</title>
+    <desc>Ronda de semifinales, juego de ida en el Torneo Clausura 2026. Desde el Estadio Huancayo, en Huancayo.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261204043000 -0300" stop="20261204060000 -0300">
+    <title>Fútbol Peruano Primera División : Sport Huancayo vs. Universitario</title>
+    <desc>Ronda de semifinales, juego de ida en el Torneo Clausura 2026. Desde el Estadio Huancayo, en Huancayo.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202201500 -0300" stop="20261202211500 -0300">
+    <title>La palabra en juego : Édgar Ospina</title>
+    <desc>Édgar Ospina narra la historia detrás de Cienciano en la conquista de la CONMEBOL Sudamericana y la Recopa.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203230000 -0300" stop="20261204000000 -0300">
+    <title>La palabra en juego : Gustavo Peralta</title>
+    <desc>Una charla con el periodista deportivo Gustavo Peralta Coello.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203043000 -0300" stop="20261203060000 -0300">
+    <title>Fútbol Peruano Primera División : Sporting Cristal vs. Cienciano</title>
+    <desc>Jornada 17 del Torneo Clausura 2026 de la Liga 1. Sporting Cristal enfrenta a Cienciano. Desde el Estadio Alberto Gallardo.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203060000 -0300" stop="20261203070000 -0300">
+    <title>Fútbol Peruano Primera División : Sporting Cristal vs. Cienciano</title>
+    <desc>Jornada 17 del Torneo Clausura 2026 de la Liga 1. Sporting Cristal enfrenta a Cienciano. Desde el Estadio Alberto Gallardo.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202010000 -0300" stop="20261202033000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202070000 -0300" stop="20261202093000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202160000 -0300" stop="20261202183000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203010000 -0300" stop="20261203033000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203070000 -0300" stop="20261203093000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203160000 -0300" stop="20261203183000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261204010000 -0300" stop="20261204033000 -0300">
+    <title>El Chiringuito</title>
+    <desc>Programación deportiva que abarca toda la información reciente acerca de los equipos de fútbol español.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202130000 -0300" stop="20261202133000 -0300">
+    <title>Match gol : Sport Huancayo: Ganador del Torneo Clausura 2026</title>
+    <desc>El camino de Sport Huancayo a la conquista del Torneo Clausura 2026 de la Liga 1, en el cual se consagró tras vencer 4-1 a Universitario de Deportes en la última jornada.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202233000 -0300" stop="20261203000000 -0300">
+    <title>Match gol : Sport Huancayo: Ganador del Torneo Clausura 2026</title>
+    <desc>El camino de Sport Huancayo a la conquista del Torneo Clausura 2026 de la Liga 1, en el cual se consagró tras vencer 4-1 a Universitario de Deportes en la última jornada.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203223000 -0300" stop="20261203230000 -0300">
+    <title>Match gol : Sport Huancayo: Ganador del Torneo Clausura 2026</title>
+    <desc>El camino de Sport Huancayo a la conquista del Torneo Clausura 2026 de la Liga 1, en el cual se consagró tras vencer 4-1 a Universitario de Deportes en la última jornada.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202103000 -0300" stop="20261202120000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202143000 -0300" stop="20261202160000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202183000 -0300" stop="20261202200000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203103000 -0300" stop="20261203120000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203143000 -0300" stop="20261203160000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261203183000 -0300" stop="20261203200000 -0300">
+    <title>Hablemos de Max</title>
+    <desc>La información más relevante de la Liga 1 con noticias, exclusivas y figuras del fútbol nacional.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261201230000 -0300" stop="20261202000000 -0300">
+    <title>La palabra en juego : Gustavo Peralta</title>
+    <desc>Una charla con el periodista deportivo Gustavo Peralta Coello.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202133000 -0300" stop="20261202143000 -0300">
+    <title>La palabra en juego : Gustavo Peralta</title>
+    <desc>Una charla con el periodista deportivo Gustavo Peralta Coello.</desc>
+  </programme>
+  <programme channel="LCH7217.cl" start="20261202211500 -0300" stop="20261202233000 -0300">
+    <title>Fútbol Brasileirao : Remo vs. Corinthians</title>
+    <desc>Remo recibe a Corinthians en el Estádio Olímpico do Pará de Belem para el cierre del Brasileirão Serie A 2026. Remo busca cerrar el torneo en casa tras quedar en la zona de descenso, Corinthians luchará por un cupo de Copa Sudamericana.</desc>
+  </programme>
   <programme channel="LCH2570.cl" start="20261203080000 -0300" stop="20261203090000 -0300">
     <title>NCIS: Los Angeles : Come Together</title>
     <desc>El equipo continúa buscando a Callen, pero, en el proceso, se dan cuenta de que están siendo engañados por múltiples deepfakes. Kensi y Deeks escuchan noticias emocionantes sobre la adopción.</desc>
@@ -16236,6 +16706,10 @@
     <desc>Un grupo de ecoterroristas violentos secuestra al hijo adolescente de un ejecutivo de una compañía energética. El equipo debe desentrañar los retorcidos motivos de los secuestradores antes de llevar a cabo una misión de rescate de alto riesgo.</desc>
   </programme>
   <programme channel="LCH2570.cl" start="20261203230000 -0300" stop="20261203235000 -0300">
+    <title>Hudson y Rex : The Cook, The Chief, The Cop and His Lover</title>
+    <desc>Charlie y Rex rastrean a los sospechosos cuando el superintendente en jefe del departamento de policía muere en un restaurante popular y todos los indicios apuntan a un envenenamiento.</desc>
+  </programme>
+  <programme channel="LCH2570.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>Hudson y Rex : The Cook, The Chief, The Cop and His Lover</title>
     <desc>Charlie y Rex rastrean a los sospechosos cuando el superintendente en jefe del departamento de policía muere en un restaurante popular y todos los indicios apuntan a un envenenamiento.</desc>
   </programme>
@@ -16458,6 +16932,10 @@
   <programme channel="LCH2625.cl" start="20261204013500 -0300" stop="20261204050500 -0300">
     <title>Milagros Inesperados</title>
     <desc>John Coffey es un gentil reo gigante con poderes sobrenaturales, los cuales cambiarán la vida de sus compañeros de prisión.</desc>
+  </programme>
+  <programme channel="LCH2625.cl" start="20261204050500 -0300" stop="20261204053500 -0300">
+    <title>Vecinos : La hija de Jorjáis</title>
+    <desc>Una mujer le pregunta a Germán sobre el paradero de Jorjáis, y él se sorprende al descubrir que ella es su hija. Vanessa cree que tiene la maldición de la soltería.</desc>
   </programme>
   <programme channel="LCH2629.cl" start="20261202085000 -0300" stop="20261202094000 -0300">
     <title>Chicago Med</title>
@@ -16715,6 +17193,10 @@
     <title>Chicago Fire : Regreso a lo grande</title>
     <desc>Stella Kidd regresa a Firehouse 51. El equipo debe trabajar en conjunto para apagar un incendio de potasio en un túnel. Después de ese incidente, Ritter comienza a preocuparse por un joven policía que presenció la muerte en llamas de un camionero.</desc>
   </programme>
+  <programme channel="LCH2629.cl" start="20261204050000 -0300" stop="20261204054500 -0300">
+    <title>Chicago P.D. : Volver a estar a mano</title>
+    <desc>Voight queda involucrado en un asunto de drogas cuando su tarjeta aparece en la cartera de un miembro de una banda. Además, se hace evidente la verdadera razón de la visita del hermano de Halstead.</desc>
+  </programme>
   <programme channel="LCH2637.cl" start="20261202115300 -0300" stop="20261202125400 -0300">
     <title>Alerta Aeropuerto: Madrid : Reincidentes</title>
     <desc>La policía nacional detecta a pasajeros sospechosos y debe revisarlos hasta confirmar o descartar sus dudas. El grupo de Extranjería investiga la verdadera identidad de una pasajera que dice ser colombiana.</desc>
@@ -16934,6 +17416,10 @@
   <programme channel="LCH2637.cl" start="20261204041600 -0300" stop="20261204050000 -0300">
     <title>Alerta Aeropuerto: Madrid : Reincidentes</title>
     <desc>La policía nacional detecta a pasajeros sospechosos y debe revisarlos hasta confirmar o descartar sus dudas. El grupo de Extranjería investiga la verdadera identidad de una pasajera que dice ser colombiana.</desc>
+  </programme>
+  <programme channel="LCH2637.cl" start="20261204050000 -0300" stop="20261204054500 -0300">
+    <title>Alerta aeropuerto 3: Perú : Pequeñas víctimas</title>
+    <desc>Una mujer es detenida con sus dos pequeños hijos al intentar llevar droga al exterior, una joven entra en crisis de llanto, y un joven que estuvo preso por narcotráfico es revisado minuciosamente por los oficiales.</desc>
   </programme>
   <programme channel="LCH2637.cl" start="20261202062100 -0300" stop="20261202070000 -0300">
     <title>Hacia lo desconocido : Vivir otro día</title>
@@ -17184,6 +17670,10 @@
     <desc>Un espacio en el que el periodismo serio, responsable y honesto, presenta debates sobre los temas más importantes del país y del mundo desde diferentes puntos de vista, así el televidente podrá sacar sus propias conclusiones.</desc>
   </programme>
   <programme channel="LCH2679.cl" start="20261204020000 -0300" stop="20261204030000 -0300">
+    <title>El informativo</title>
+    <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
+  </programme>
+  <programme channel="LCH2679.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>El informativo</title>
     <desc>Las noticias de América Latina y el mundo, con los puntos de vista de expertos, analistas y corresponsales.</desc>
   </programme>
@@ -17851,6 +18341,10 @@
     <title>SportsCenter</title>
     <desc>El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
   </programme>
+  <programme channel="LCH2722.cl" start="20261204050000 -0300" stop="20261204055700 -0300">
+    <title>SportsCenter</title>
+    <desc>El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
+  </programme>
   <programme channel="LCH2722.cl" start="20261203140000 -0300" stop="20261203160000 -0300">
     <title>SportsCenter</title>
     <desc>El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos.</desc>
@@ -18199,6 +18693,10 @@
     <title>Fútbol Colombiano Primera División : Atlético Nacional vs. Independiente Santa Fe</title>
     <desc>Fecha 4 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo A entre Atlético Nacional e Independiente Santa Fe. Desde el estadio Atanasio Girardot, en Medellín, Colombia.</desc>
   </programme>
+  <programme channel="LCH2761.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>Fútbol Colombiano Primera División : Atlético Nacional vs. Independiente Santa Fe</title>
+    <desc>Fecha 4 de los cuadrangulares semifinales del Torneo Finalización 2026 de la Categoría Primera A. Duelo del Grupo A entre Atlético Nacional e Independiente Santa Fe. Desde el estadio Atanasio Girardot, en Medellín, Colombia.</desc>
+  </programme>
   <programme channel="LCH3772.cl" start="20261202202800 -0300" stop="20261203000000 -0300">
     <title>¿Conoces a Joe Black?</title>
     <desc>William Parrish es un poderoso y meticuloso magnate cuya vida se ve alterada por la llegada de un enigmático joven llamado Joe Black que se enamora de su hija. Joe es, en realidad, la personificación de la muerte, que tiene una misión que cumplir.</desc>
@@ -18366,6 +18864,10 @@
   <programme channel="LCH3972.cl" start="20261203190000 -0300" stop="20261203210000 -0300">
     <title>Medio tiempo</title>
     <desc>Todo el análisis e información de la primera mitad del partido y lo que se espera en el segundo tiempo.</desc>
+  </programme>
+  <programme channel="LCH3972.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>Fútbol Colombiano Primera División : Liga II 2025: América de Cali vs. Junior</title>
+    <desc>Clásico de la Liga Dimayor 2025-II. América de Cali se enfrenta a Junior por la fecha 2. Disputado el 23 de noviembre de 2025, en el Estadio Olímpico Pascual Guerrero.</desc>
   </programme>
   <programme channel="LCH3972.cl" start="20261203003000 -0300" stop="20261203020000 -0300">
     <title>Mucho + Fútbol</title>
@@ -19175,6 +19677,10 @@
     <title>¿Quién da má$? : Toda fiesta necesita un aguafiestas</title>
     <desc>Laura está sola en Moreno Valley, y no es nada discreta en cuanto a los motivos. Brandi consigue un buen margen de ganancia. El armario de muñecas de René esconde un par de sorpresas, mientras que Ivy se adentra un poco en lo sobrenatural.</desc>
   </programme>
+  <programme channel="LCH3122.cl" start="20261204050000 -0300" stop="20261204054500 -0300">
+    <title>Secretos De Hells Angels : Agentes del infierno</title>
+    <desc>Jay Dobyns, agente de la ATF, se infiltra en los Hells Angels, respaldado por la agente, Jenna Maguire, que desempeña el papel de su "anciana", pero el sueño de convertirse en un Hells Angel lo lleva a Jay al punto de la destrucción.</desc>
+  </programme>
   <programme channel="LCH3122.cl" start="20261204015000 -0300" stop="20261204024000 -0300">
     <title>Secretos De Hells Angels : Club de motociclistas asesinos</title>
     <desc>Un exmiembro de Hells Angels cuenta cómo demostró su lealtad al club de motociclistas liderando una masacre de sus enemigos, pero luego de ver mujeres y niños víctimas de la violencia, luchó por salirse de eso.</desc>
@@ -19503,6 +20009,10 @@
     <title>World Champions Cup 2026 : Día 1</title>
     <desc>Cobertura del torneo anual con golfistas del PGA Tour Champions. Desde el Feather Sound Country Club, en Clearwater, Florida.</desc>
   </programme>
+  <programme channel="LCH3124.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>World Champions Cup 2026 : Día 1</title>
+    <desc>Cobertura del torneo anual con golfistas del PGA Tour Champions. Desde el Feather Sound Country Club, en Clearwater, Florida.</desc>
+  </programme>
   <programme channel="LCH3124.cl" start="20261203040000 -0300" stop="20261203060000 -0300">
     <title>Fútbol Premier League : Brentford vs. Arsenal</title>
     <desc>Jornada 13 de la temporada 2026-27 de la Premier League. Brentford se enfrenta a Arsenal. Desde el estadio Gtech Community.</desc>
@@ -19636,6 +20146,10 @@
     <desc>Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio.</desc>
   </programme>
   <programme channel="LCH3125.cl" start="20261204020000 -0300" stop="20261204030000 -0300">
+    <title>El Show de la F1</title>
+    <desc>Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio.</desc>
+  </programme>
+  <programme channel="LCH3125.cl" start="20261204050000 -0300" stop="20261204055500 -0300">
     <title>El Show de la F1</title>
     <desc>Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio.</desc>
   </programme>
@@ -20239,6 +20753,14 @@
     <title>Two and a Half Men : I Merely Slept With a Commie</title>
     <desc>Evelyn se asegura de que Charlie y Alan se arrepientan de haber dicho que ella no tendrá ningún doliente en su funeral.</desc>
   </programme>
+  <programme channel="LCH3173.cl" start="20261204043800 -0300" stop="20261204050000 -0300">
+    <title>Two and a Half Men : Smooth as a Ken Doll</title>
+    <desc>Alan está muy contento porque su exmujer Judith se casará con Herb, de modo que va a poder dejar de pasarle la manutención. Mientras, Charlie y la hermana de Herb, Myra, conectan por un mismo problema: el odio hacia Judith.</desc>
+  </programme>
+  <programme channel="LCH3173.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>All American : Connection</title>
+    <desc>Después de un viaje espontáneo a la cabaña que deja al Vortex sin Internet, Olivia decide pasar su tiempo ayudando a Spencer con sus últimos estudios de caso sobre relaciones. Jordan hace un descubrimiento inesperado sobre Layla.</desc>
+  </programme>
   <programme channel="LCH3173.cl" start="20261204033000 -0300" stop="20261204035300 -0300">
     <title>Two and a Half Men : Young People Have Phlegm Too</title>
     <desc>Una mujer más madura ayuda a Charlie a reconstruir su ego después de que se sienta inseguro por su edad, tras cumplir 40.</desc>
@@ -20414,6 +20936,10 @@
   <programme channel="LCH3175.cl" start="20261203090000 -0300" stop="20261203110000 -0300">
     <title>Buen día ESPN</title>
     <desc>Cobertura de la actualidad deportiva con entrevistas, protagonistas y la mejor onda.</desc>
+  </programme>
+  <programme channel="LCH3175.cl" start="20261204050000 -0300" stop="20261204053000 -0300">
+    <title>F Táctico</title>
+    <desc>Análisis detallados de jugadores profesionales, equipos, entrenadores y su trayectoria deportiva en el fútbol.</desc>
   </programme>
   <programme channel="LCH3176.cl" start="20261202200500 -0300" stop="20261202210000 -0300">
     <title>Los abducidos</title>
@@ -21111,6 +21637,10 @@
     <title>El Justiciero: Capítulo final</title>
     <desc>El exagente McCall vive ahora retirado en el sur de Italia. No tarda en descubrir que la mafia está extorsionando a sus nuevos amigos, por lo que regresa a la acción para protegerlos.</desc>
   </programme>
+  <programme channel="LCH3178.cl" start="20261204050500 -0300" stop="20261204060000 -0300">
+    <title>Betty's Call : Gefunden</title>
+    <desc>Betty y el Dr. Stern intentan reconciliarse tras sus conflictos. Betty se concentra en el trabajo para no pensar en su discusión con Stern. Al regresar de Múnich, Stern se pregunta por qué Betty rechazó la oferta de trabajo.</desc>
+  </programme>
   <programme channel="LCH3178.cl" start="20261204001000 -0300" stop="20261204025500 -0300">
     <title>Skyfall</title>
     <desc>La identidad de los agentes encubiertos de todo el mundo ha quedado expuesta y el MI6 está siendo atacado. En el peor momento que ha vivido el servicio de inteligencia británico, M acude al único hombre en quien puede confiar: James Bond.</desc>
@@ -21414,6 +21944,10 @@
   <programme channel="LCH3280.cl" start="20261204040000 -0300" stop="20261204050000 -0300">
     <title>Marketing registrado</title>
     <desc>La plataforma de deportes y negocios de América Latina.</desc>
+  </programme>
+  <programme channel="LCH3280.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>La vuelta</title>
+    <desc>Cobertura relajada y divertida de lo que sucede en el mundo del deporte.</desc>
   </programme>
   <programme channel="LCH3280.cl" start="20261204010000 -0300" stop="20261204030000 -0300">
     <title>Fútbol UEFA Champions League : Lille OSC vs. Galatasaray</title>
@@ -21748,6 +22282,10 @@
     <desc>Cobertura del Torneo Rookie Cup y el GT3 de la Simracer League 2026.</desc>
   </programme>
   <programme channel="LCH3308.cl" start="20261203050000 -0300" stop="20261203070000 -0300">
+    <title>eSports : Simracer League: Rookies Cup y GT3</title>
+    <desc>Cobertura del Torneo Rookie Cup y el GT3 de la Simracer League 2026.</desc>
+  </programme>
+  <programme channel="LCH3308.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
     <title>eSports : Simracer League: Rookies Cup y GT3</title>
     <desc>Cobertura del Torneo Rookie Cup y el GT3 de la Simracer League 2026.</desc>
   </programme>
@@ -22255,6 +22793,10 @@
     <title>Hot in Cleveland : La dieta mágica de caramelos</title>
     <desc>La madre de Joy conoce a los nuevos miembros de su familia en el bautizo de Wilbur; Joy obliga a Owen a fingir ser otra persona; Elka retoca un fresco; Victoria molesta a Melanie con su charla sobre Emmet.</desc>
   </programme>
+  <programme channel="LCH3310.cl" start="20261204044000 -0300" stop="20261204050000 -0300">
+    <title>Key and Peele</title>
+    <desc>Un programa cómico donde se examina la vida a través de una combinación de bocetos filmados o segmentos en vivo a cargo de los comediantes Keegan-Michael Key y Jordan Peele.</desc>
+  </programme>
   <programme channel="LCH3310.cl" start="20261204024500 -0300" stop="20261204030500 -0300">
     <title>Reno 911!</title>
     <desc>Una mirada irreverente a lo que sucede detrás de escena en el Departamento del Sheriff de Reno, Nevada, donde sus integrantes están listos para hacer lo que sea necesario para salvaguardar su ciudad.</desc>
@@ -22298,6 +22840,10 @@
   <programme channel="LCH3310.cl" start="20261204002000 -0300" stop="20261204004500 -0300">
     <title>South Park : Desfile de bicis</title>
     <desc>La oportunidad de ganar de los muchachos está en peligro cuando Kenny se resiste al mercantilismo en solidaridad con los trabajadores importantes de Amazon Fulfillment Center.</desc>
+  </programme>
+  <programme channel="LCH3310.cl" start="20261204050000 -0300" stop="20261204052000 -0300">
+    <title>Key y Peele : Killer Concept Album</title>
+    <desc>Un político niega enviar fotos lascivas; un detective interroga a un rapero; Cedric y Levi encuentran un rayo en una botella; dos caballeros del sur halagan a mujeres; Jordan se encuentra con un viejo amigo; un policía toma las cosas literalmente.</desc>
   </programme>
   <programme channel="LCH3310.cl" start="20261204011000 -0300" stop="20261204013000 -0300">
     <title>South Park : Guasón mexicano</title>
@@ -22835,6 +23381,10 @@
     <title>CT Drive</title>
     <desc/>
   </programme>
+  <programme channel="LCH3320.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>WTT Grand Smash : China: Finales individuales femenina y masculina</title>
+    <desc>Cobertura de las finales individuales femenina y masculina del China Smash 2026. Desde el Shougang Park, en Pekín, China.</desc>
+  </programme>
   <programme channel="LCH3320.cl" start="20261202103000 -0300" stop="20261202113000 -0300">
     <title>Los elegidos</title>
     <desc>Entrevistas íntimas con los que hacen grande al deporte.</desc>
@@ -23210,6 +23760,10 @@
   <programme channel="LCH3322.cl" start="20261204024700 -0300" stop="20261204033200 -0300">
     <title>Secreto en los océanos : Apocalipsis y huracanes</title>
     <desc>Cómo los huracanes dieron forma al pasado de Estados Unidos y cómo podrían afectar su futuro. Desde los primeros intentos de colonización hasta cientos de vagones sumergidos del metro de Nueva York.</desc>
+  </programme>
+  <programme channel="LCH3322.cl" start="20261204050000 -0300" stop="20261204054500 -0300">
+    <title>Alerta aeropuerto 3: Perú : Pequeñas víctimas</title>
+    <desc>Una mujer es detenida con sus dos pequeños hijos al intentar llevar droga al exterior, una joven entra en crisis de llanto, y un joven que estuvo preso por narcotráfico es revisado minuciosamente por los oficiales.</desc>
   </programme>
   <programme channel="LCH3322.cl" start="20261203210000 -0300" stop="20261203220100 -0300">
     <title>Tucci en Italia : Abruzos</title>
@@ -23699,6 +24253,10 @@
     <title>Puppy Dog Pals : Search and Rescue; Over the Dog Park Wall</title>
     <desc>Bingo y Rolly se convierten en cachorros honorarios de la Guardia Costera para mantener a salvo a todas las mascotas. El disco volador de Zeus vuela hasta el patio de un perro guardián muy protector.</desc>
   </programme>
+  <programme channel="LCH3329.cl" start="20261204044700 -0300" stop="20261204051000 -0300">
+    <title>Disney Junior Ariel : El delfín cantante; Palmaditas felices</title>
+    <desc>Ariel hace un nuevo amigo. Ariel compite en un evento divertido.</desc>
+  </programme>
   <programme channel="LCH3329.cl" start="20261203223000 -0300" stop="20261203230000 -0300">
     <title>Equipo de rescate</title>
     <desc>Smush lucha por hacer de Aimee el mejor regalo de cumpleaños. Los Firebuds le enseñan a Castor a cuidar una mascota.</desc>
@@ -24015,6 +24573,10 @@
     <title>TN de noche</title>
     <desc>Repaso de las noticias que hicieron impacto en el día, comentarios para destacar los hechos más importantes.</desc>
   </programme>
+  <programme channel="LCH3338.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Tránsito, tiempo y noticias</title>
+    <desc>Un espacio para informarse sobre el acontecer nacional e internacional del momento.</desc>
+  </programme>
   <programme channel="LCH3349.cl" start="20261202120000 -0300" stop="20261202140000 -0300">
     <title>Pelota parada</title>
     <desc>Informes, entrevistas, móviles y corresponsales para toda la información futbolística.</desc>
@@ -24254,6 +24816,10 @@
   <programme channel="LCH3351.cl" start="20261204011600 -0300" stop="20261204031900 -0300">
     <title>El justiciero 2</title>
     <desc>El misterioso pasado de Robert McCall resurge cuando unos matones asesinan a Susan Plummer, su mejor amiga y excolega. Sediento de venganza, McCall debe enfrentarse a un grupo de asesinos expertos que no se detendrán hasta acabar con él.</desc>
+  </programme>
+  <programme channel="LCH3351.cl" start="20261204050600 -0300" stop="20261204060000 -0300">
+    <title>Hollywood One on One</title>
+    <desc/>
   </programme>
   <programme channel="LCH3351.cl" start="20261204031900 -0300" stop="20261204050600 -0300">
     <title>La carretera</title>
@@ -24538,6 +25104,10 @@
   <programme channel="LCH3352.cl" start="20261204034100 -0300" stop="20261204042400 -0300">
     <title>CSI : Iced</title>
     <desc>Dos estudiantes son hallados muertos en una bolsa de dormir, Sara y Greg se encargan de investigar y determinar por qué fueron asesinados los jóvenes.</desc>
+  </programme>
+  <programme channel="LCH3352.cl" start="20261204050700 -0300" stop="20261204054800 -0300">
+    <title>CSI : Grave Danger</title>
+    <desc>Los equipos de CSI se unen para salvar a uno de los suyos cuando descubren que un miembro del equipo ha sido secuestrado y enterrado vivo.</desc>
   </programme>
   <programme channel="LCH3352.cl" start="20261203230500 -0300" stop="20261203235500 -0300">
     <title>CSI : Forever</title>
@@ -25571,6 +26141,10 @@
     <title>Batwheels</title>
     <desc>Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.</desc>
   </programme>
+  <programme channel="LCH3353.cl" start="20261204050500 -0300" stop="20261204051600 -0300">
+    <title>Batwheels</title>
+    <desc>Bam, Redbird, Bibi, Batwing y Buff aprenden lecciones importantes sobre el trabajo en equipo y la amistad mientras ayudan a Batman, Robin y Batichica a defender Ciudad Gótica.</desc>
+  </programme>
   <programme channel="LCH3353.cl" start="20261203181500 -0300" stop="20261203182200 -0300">
     <title>Grizzy y los Lemmings : Star of the Day</title>
     <desc>Mientras sube de vuelta a la cabaña cargado de deliciosas bayas, Grizzly tropieza y cae de espaldas. Realiza una serie de acrobacias.</desc>
@@ -25587,7 +26161,15 @@
     <title>Bugs y sus amigos a la obra</title>
     <desc>La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.</desc>
   </programme>
+  <programme channel="LCH3353.cl" start="20261204045400 -0300" stop="20261204050500 -0300">
+    <title>Batwheels : Bats in Show</title>
+    <desc>La exposición canina anual de Gotham es esta noche, y Harley planea competir por la cinta de premio "Mejor de la exposición". Presintiendo que no se trae nada bueno entre manos, Robin inscribe a Ace.</desc>
+  </programme>
   <programme channel="LCH3353.cl" start="20261203164500 -0300" stop="20261203165700 -0300">
+    <title>Bugs y sus amigos a la obra</title>
+    <desc>Los Looney Builders son contratados para construir un cine al aire libre en el parque. Lola está enferma, pero no quiere admitirlo y perderse toda la diversión.</desc>
+  </programme>
+  <programme channel="LCH3353.cl" start="20261204044200 -0300" stop="20261204045400 -0300">
     <title>Bugs y sus amigos a la obra</title>
     <desc>Los Looney Builders son contratados para construir un cine al aire libre en el parque. Lola está enferma, pero no quiere admitirlo y perderse toda la diversión.</desc>
   </programme>
@@ -26052,6 +26634,10 @@
     <desc>Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas.</desc>
   </programme>
   <programme channel="LCH3356.cl" start="20261204040000 -0300" stop="20261204050000 -0300">
+    <title>Sportia</title>
+    <desc>Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas.</desc>
+  </programme>
+  <programme channel="LCH3356.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
     <title>Sportia</title>
     <desc>Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas.</desc>
   </programme>
@@ -26818,6 +27404,10 @@
   <programme channel="LCH3369.cl" start="20261204000000 -0300" stop="20261204003000 -0300">
     <title>Interés mutuo</title>
     <desc>Un programa informativo moderno, dinámico y flexible. Con novedades necesarias para el día a día.</desc>
+  </programme>
+  <programme channel="LCH3369.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>La reina del flow</title>
+    <desc>Yeimy Montoya paga una injusta condena en Nueva York tras haber sido engañada por el hombre que amaba. Por lo tanto, hace un pacto con las autoridades judiciales para capturar al hombre que asesinó a su familia.</desc>
   </programme>
   <programme channel="LCH3369.cl" start="20261203223700 -0300" stop="20261203233500 -0300">
     <title>Tierra de pasiones</title>
@@ -28207,6 +28797,10 @@
     <title>Historias animales</title>
     <desc>Un viaje para descubrir los secretos y orígenes de los majestuosos felinos.</desc>
   </programme>
+  <programme channel="LCH3893.cl" start="20261204044400 -0300" stop="20261204053600 -0300">
+    <title>Guardianes de Texas : Enfrentamiento en el lago</title>
+    <desc>Un hombre borracho causa problemas en el lago Sam Rayburn y los oficiales de conservación Randy Sovall y Sean Reneau deben lidiar con las secuelas causadas. El oficial Mike Boone busca a los responsables de crear un basurero ilegal.</desc>
+  </programme>
   <programme channel="LCH3893.cl" start="20261203215900 -0300" stop="20261203224300 -0300">
     <title>Wild Frank: Ante los Ojos del León</title>
     <desc>Frank y Darran caminan por la sabana en busca de animales. Frank ve a varios rinocerontes y se le ocurre acercarse a ellos, pero vive una situación de peligro extremo que le causa un miedo atroz.</desc>
@@ -29547,6 +30141,10 @@
     <title>Buying Alaska : Hombre de Alaska</title>
     <desc>Dan Miotke busca una propiedad barata en Alaska que puede convertir en su propia cabaña de hombre para almacenar todos sus artículos de caza y de pesca.</desc>
   </programme>
+  <programme channel="LCH3978.cl" start="20261204044800 -0300" stop="20261204053600 -0300">
+    <title>Casas rodantes increíbles : Featherlite Luxury Coach, Thor Toy y Duba's Horse Trailer</title>
+    <desc>Una loca autocaravana de $2.000.000 en Virginia; un épico juguete de transportista con garaje y patio de portón trasero; un tráiler de una estrella de rodeo.</desc>
+  </programme>
   <programme channel="LCH3978.cl" start="20261204013600 -0300" stop="20261204020000 -0300">
     <title>Tocinolandia : Barbacoa en frasco</title>
     <desc>Todd encuentra brochetas de tocino en Baltimore; un manjar clásico con un toque de tocino; fanático del tocino.</desc>
@@ -29839,6 +30437,10 @@
     <title>Moonshiners : Foraging for a Long Winter Ahead</title>
     <desc>En Tennessee, Mike tiene muchas expectativas puestas en una tirada de licor especial, pero se enfrenta con un obstáculo terrible; en la última tirada de la temporada, Sondra toma el control.</desc>
   </programme>
+  <programme channel="LCH3980.cl" start="20261204044800 -0300" stop="20261204053600 -0300">
+    <title>Moonshiners : Foraging for a Long Winter Ahead</title>
+    <desc>En Tennessee, Mike tiene muchas expectativas puestas en una tirada de licor especial, pero se enfrenta con un obstáculo terrible; en la última tirada de la temporada, Sondra toma el control.</desc>
+  </programme>
   <programme channel="LCH3984.cl" start="20261202111000 -0300" stop="20261202130000 -0300">
     <title>El expreso polar</title>
     <desc>Es Navidad cuando un niño intenta oír el tintineo de las campanas del trineo de Papá Noel. A solo cinco minutos de la medianoche, un ruido sobresalta al muchacho: un reluciente tren negro frena frente a su casa para llevarlo al Polo Norte.</desc>
@@ -29954,6 +30556,10 @@
   <programme channel="LCH3984.cl" start="20261203124000 -0300" stop="20261203151500 -0300">
     <title>Realmente amor</title>
     <desc>Las vidas de varias parejas se entrecruzan en Londres, poco antes de la Navidad, con resultados románticos, divertidos y agridulces.</desc>
+  </programme>
+  <programme channel="LCH3984.cl" start="20261204045500 -0300" stop="20261204064000 -0300">
+    <title>Krampus: El terror de la Navidad</title>
+    <desc>Los miembros de una familia disfuncional enfrentan la ira de Krampus, un antiguo demonio del folclore europeo, quien castiga a los chicos necios durante la Navidad.</desc>
   </programme>
   <programme channel="LCH3984.cl" start="20261204031500 -0300" stop="20261204045500 -0300">
     <title>Navidad en Aspen</title>
@@ -30214,6 +30820,10 @@
   <programme channel="LCH3988.cl" start="20261203022400 -0300" stop="20261203031200 -0300">
     <title>Expedición: Pie grande : Anomalía paranormal</title>
     <desc>Después de registrar una posible desaparición de Pie Grande a través de un río, el equipo vuelve a visitar el sitio. Esperan encontrar algunas pistas y se sorprenden cuando encuentran más de las que esperaban.</desc>
+  </programme>
+  <programme channel="LCH3988.cl" start="20261204044800 -0300" stop="20261204053600 -0300">
+    <title>La peligrosa ruta del café : Madagascar</title>
+    <desc>Madagascar cuenta con algunas de las plantas y animales más singulares del planeta, se rumorea que es una fuente de robusta de alta calidad, una variedad de café de grado utilitario muy evitada por los aficionados al café.</desc>
   </programme>
   <programme channel="LCH3988.cl" start="20261203213600 -0300" stop="20261203222400 -0300">
     <title>La peligrosa ruta del café : México</title>
@@ -30831,6 +31441,10 @@
     <title>La clase</title>
     <desc>Los grandes artistas son grandes maestros. Este ciclo muestra cómo los artistas consagrados dan una clase magistral a sus mejores alumnos.</desc>
   </programme>
+  <programme channel="LCH6601.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Nuevo cine argentino</title>
+    <desc>Programa que ahonda sobre producciones del cine argentino a partir de entrevistas a los directores y actores.</desc>
+  </programme>
   <programme channel="LCH6601.cl" start="20261203213000 -0300" stop="20261203230000 -0300">
     <title>Para alquilar balcones</title>
     <desc>Un programa diario de actualidad, con humor inteligente e ironía mordaz, que no les escapa a los temas más espinosos que atraviesan la sociedad.</desc>
@@ -31004,6 +31618,10 @@
     <desc>Mini programa com os principais destaques da programação da SporTV.</desc>
   </programme>
   <programme channel="LCH1210.cl" start="20261204030000 -0300" stop="20261204050000 -0300">
+    <title>VT de Evento</title>
+    <desc>Mini programa com os principais destaques da programação da SporTV.</desc>
+  </programme>
+  <programme channel="LCH1210.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
     <title>VT de Evento</title>
     <desc>Mini programa com os principais destaques da programação da SporTV.</desc>
   </programme>
@@ -31550,6 +32168,10 @@
   <programme channel="LCH144.cl" start="20261204030000 -0300" stop="20261204050000 -0300">
     <title>Tottenham Hotspur vs. Fulham - Premier League : Tottenham Hotspur vs. Fulham</title>
     <desc>Todas as emoções da Premier League, a divisão de elite do futebol masculino de clubes na Inglaterra. Disputada por 20 clubes, a competição é uma das principais ligas do futebol mundial, reunindo grandes atletas e técnicos.</desc>
+  </programme>
+  <programme channel="LCH144.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>Copa do Rei</title>
+    <desc>Os melhores momentos das partidas do principal torneio mata-mata de futebol masculino da Espanha.</desc>
   </programme>
   <programme channel="LCH144.cl" start="20261204010000 -0300" stop="20261204030000 -0300">
     <title>Newcastle United vs. Manchester United - Premier League : Newcastle United vs. Manchester United</title>
@@ -32767,6 +33389,10 @@
     <title>Cagliari x Milan - Campeonato Italiano : Cagliari x Milan</title>
     <desc>Todas as emoções da Serie A, primeira divisão de futebol masculino entre clubes da Itália.</desc>
   </programme>
+  <programme channel="LCH3545.cl" start="20261204050000 -0300" stop="20261204073000 -0300">
+    <title>Philadelphia Flyers x New York Islanders - NHL : Philadelphia Flyers x New York Islanders</title>
+    <desc>Acompanhe as partidas da principal liga de hóquei no gelo do mundo, com equipes dos EUA e do Canadá.</desc>
+  </programme>
   <programme channel="LCH3545.cl" start="20261204030000 -0300" stop="20261204050000 -0300">
     <title>30 for 30 : Give Me the Ball</title>
     <desc>Documentários revisitam momentos e personagens históricos de diversos esportes ao redor do planeta.</desc>
@@ -33046,6 +33672,10 @@
   <programme channel="LCH49.cl" start="20261202110000 -0300" stop="20261202133000 -0300">
     <title>New Jersey Devils x San Jose Sharks - NHL : New Jersey Devils x San Jose Sharks</title>
     <desc>Acompanhe as partidas da principal liga de hóquei no gelo do mundo, com equipes dos EUA e do Canadá.</desc>
+  </programme>
+  <programme channel="LCH49.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
+    <title>Bola de Prata 2025</title>
+    <desc>Edição 2025 da tradicional cerimônia que premia destaques do futebol brasileiro masculino e feminino no ano, com destaque para a Bola de Ouro, que consagra o grande nome da temporada em cada naipe.</desc>
   </programme>
   <programme channel="LCH49.cl" start="20261203230000 -0300" stop="20261204010000 -0300">
     <title>Vanderbilt x Notre Dame - Basquete Universitário Feminino : Vanderbilt x Notre Dame</title>
@@ -33479,10 +34109,6 @@
     <title>Os Donos da Bola : Neymar</title>
     <desc>A atração debate sobre o mundo do futebol da forma mais bem-humorada da televisão.</desc>
   </programme>
-  <programme channel="LCH7182.cl" start="20261202053600 -0300" stop="20261202070000 -0300">
-    <title>Programação GETV</title>
-    <desc>Acompanhe a programação do canal.</desc>
-  </programme>
   <programme channel="LCH7182.cl" start="20261203070000 -0300" stop="20261203150000 -0300">
     <title>Programação GETV</title>
     <desc>Acompanhe a programação do canal.</desc>
@@ -33499,7 +34125,7 @@
     <title>Programação GETV</title>
     <desc>Acompanhe a programação do canal.</desc>
   </programme>
-  <programme channel="LCH7182.cl" start="20261202070000 -0300" stop="20261202090000 -0300">
+  <programme channel="LCH7182.cl" start="20261202071300 -0300" stop="20261202090000 -0300">
     <title>Praia Clube x Osasco - Superliga Feminina de Vôlei : Praia Clube x Osasco</title>
     <desc>De Uberlândia, MG.</desc>
   </programme>
@@ -33511,7 +34137,7 @@
     <title>Buffalo Bills x Kansas City Chiefs - NFL : Buffalo Bills x Kansas City Chiefs</title>
     <desc>Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA.</desc>
   </programme>
-  <programme channel="LCH7182.cl" start="20261202051500 -0300" stop="20261202053600 -0300">
+  <programme channel="LCH7182.cl" start="20261202051500 -0300" stop="20261202070400 -0300">
     <title>Giro da Rodada : Brasileirão - 35ª Rodada</title>
     <desc>Os gols e melhores momentos da 35ª rodada do Brasileirão 2026.</desc>
   </programme>
@@ -33531,7 +34157,7 @@
     <title>São Paulo x Fluminense - Campeonato Brasileiro : São Paulo x Fluminense</title>
     <desc>Vinte equipes disputam, em pontos corridos e 38 rodadas, a Série A do futebol masculino brasileiro.</desc>
   </programme>
-  <programme channel="LCH7182.cl" start="20261202150000 -0300" stop="20261202160000 -0300">
+  <programme channel="LCH7182.cl" start="20261202070400 -0300" stop="20261202071300 -0300">
     <title>Giro da Rodada : Brasileirão - 35ª Rodada</title>
     <desc>Os gols e melhores momentos da 35ª rodada do Brasileirão 2026.</desc>
   </programme>
@@ -33570,6 +34196,10 @@
   <programme channel="LCH7182.cl" start="20261202200000 -0300" stop="20261202213000 -0300">
     <title>Pré-Jogo : Santos x Botafogo</title>
     <desc>A programação da TNT Brasil apresenta a transmissão dos jogos da UEFA Champions League. A atração acompanha a exibição de partidas do futebol internacional, com análises de confrontos e informações sobre as equipes envolvidas.</desc>
+  </programme>
+  <programme channel="LCH7182.cl" start="20261202150000 -0300" stop="20261202160000 -0300">
+    <title>Giro da Rodada : Brasileirão - 35ª Rodada</title>
+    <desc>Os gols e melhores momentos da 35ª rodada do Brasileirão 2026.</desc>
   </programme>
   <programme channel="LCH81.cl" start="20261202012600 -0300" stop="20261202015700 -0300">
     <title>Depois Daquele Álbum : Vitor Kley</title>
@@ -33786,6 +34416,10 @@
   <programme channel="LCH81.cl" start="20261203225600 -0300" stop="20261203235800 -0300">
     <title>Kiss Rocks Vegas</title>
     <desc>Acompanhe a apresentação da banda Kiss no Hard Rock Hotel and Casino, em Las Vegas.</desc>
+  </programme>
+  <programme channel="LCH81.cl" start="20261204044400 -0300" stop="20261204054200 -0300">
+    <title>Black Eyed Peas: Live From Sydney to Vegas</title>
+    <desc>Curta show do grupo de hip hop Black Eyed Peas gravado no final de 2005 em Sydney, Austrália. O setlist contém sucessos dos álbuns "Elephunk" e "Monkey Business", como "Where's the Love?", "Don't Lie" e "Pump It".</desc>
   </programme>
   <programme channel="LCH81.cl" start="20261204024700 -0300" stop="20261204031800 -0300">
     <title>Afrofluxo - O Som da Música Preta : Samba Romântico de São Paulo</title>
@@ -34259,6 +34893,10 @@
     <title>Boas Práticas Escolares</title>
     <desc>Histórias de cidadania, inclusão e educação a partir de iniciativas transformadoras, dentro e fora do ambiente escolar, que geram impacto positivo na vida dos alunos por meio do esporte, sustentabilidade, dança, literatura e muito mais.</desc>
   </programme>
+  <programme channel="LCH930.cl" start="20261204050000 -0300" stop="20261204060000 -0300">
+    <title>Jornal da Cultura</title>
+    <desc>As principais notícias do Brasil e do mundo, sempre com comentários de especialistas.</desc>
+  </programme>
   <programme channel="LCH930.cl" start="20261202040000 -0300" stop="20261202060000 -0300">
     <title>Inglês com Música : Losing my Religion - R.E.M.</title>
     <desc>Aprendendo com a música "Losing my Religion", sucesso da banda de rock americana R.E.M.</desc>
@@ -34664,6 +35302,10 @@
     <desc>O programa apresenta reportagens exclusivas, denúncias e prestação de serviços.</desc>
   </programme>
   <programme channel="LCH95.cl" start="20261203070500 -0300" stop="20261203073000 -0300">
+    <title>Balanço Geral Manhã</title>
+    <desc>O programa apresenta reportagens exclusivas, denúncias e prestação de serviços.</desc>
+  </programme>
+  <programme channel="LCH95.cl" start="20261204050000 -0300" stop="20261204070000 -0300">
     <title>Balanço Geral Manhã</title>
     <desc>O programa apresenta reportagens exclusivas, denúncias e prestação de serviços.</desc>
   </programme>
