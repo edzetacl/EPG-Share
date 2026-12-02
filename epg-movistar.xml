@@ -1543,6 +1543,10 @@
     <title>Steven Universe</title>
     <desc>Steven Universe está destinado a formar parte de un grupo de mágicos guardianes de la humanidad: las Gemas de Cristal.</desc>
   </programme>
+  <programme channel="LCH1279.cl" start="20261204042600 -0300" stop="20261204043800 -0300">
+    <title>Steven Universe</title>
+    <desc>Steven Universe está destinado a formar parte de un grupo de mágicos guardianes de la humanidad: las Gemas de Cristal.</desc>
+  </programme>
   <programme channel="LCH1279.cl" start="20261203103600 -0300" stop="20261203104900 -0300">
     <title>Escandalosos : El centro comercial</title>
     <desc>Los osos visitan el centro comercial y se encuentran con humanos iguales a ellos.</desc>
@@ -2039,6 +2043,10 @@
     <title>El peregrino : Ibiza: Espiritualidad new age</title>
     <desc>Un recorrido por Ibiza, España, lugar en el que nacieron expresiones que buscan conectarse con una conciencia espiritual.</desc>
   </programme>
+  <programme channel="LCH1747.cl" start="20261204043000 -0300" stop="20261204045500 -0300">
+    <title>Boys Toys : Recorriendo la tecnología</title>
+    <desc>Una visita a la exhibición CES, donde se presentan las últimas tecnologías que en un futuro darán vida al transporte autónomo y eléctrico.</desc>
+  </programme>
   <programme channel="LCH1747.cl" start="20261204004500 -0300" stop="20261204014000 -0300">
     <title>Inventos de la antigüedad : La ciencia de lo oculto</title>
     <desc>Los exploradores utilizan un antiguo código maya para buscar para un hampa oculta en México.</desc>
@@ -2266,6 +2274,10 @@
   <programme channel="LCH1754.cl" start="20261204034700 -0300" stop="20261204043300 -0300">
     <title>CSI : Weeping Willows</title>
     <desc>Un hombre con quien Catherine coqueteó en un bar reaparece en su vida como el sospechoso en la investigación de un asesinato.</desc>
+  </programme>
+  <programme channel="LCH1754.cl" start="20261204043300 -0300" stop="20261204051900 -0300">
+    <title>CSI : Iced</title>
+    <desc>Dos estudiantes son hallados muertos en una bolsa de dormir, Sara y Greg se encargan de investigar y determinar por qué fueron asesinados los jóvenes.</desc>
   </programme>
   <programme channel="LCH1754.cl" start="20261203212300 -0300" stop="20261203221200 -0300">
     <title>CSI : Precious Metal</title>
@@ -3108,6 +3120,10 @@
     <desc>Un programa con la mejor información deportiva.</desc>
   </programme>
   <programme channel="LCH2180.cl" start="20261203200000 -0300" stop="20261203210000 -0300">
+    <title>24 horas deportes</title>
+    <desc>Un programa con la mejor información deportiva.</desc>
+  </programme>
+  <programme channel="LCH2180.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
     <title>24 horas deportes</title>
     <desc>Un programa con la mejor información deportiva.</desc>
   </programme>
@@ -4303,6 +4319,10 @@
     <title>Zona de estrellas</title>
     <desc>Lo mejor de la contingencia de la farándula nacional, comentada por el mejor panel.</desc>
   </programme>
+  <programme channel="LCH4099.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Videos musicales</title>
+    <desc>Los mejores videos de la música urbana.</desc>
+  </programme>
   <programme channel="LCH4114.cl" start="20261201230000 -0300" stop="20261202000000 -0300">
     <title>Sportia</title>
     <desc>Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas.</desc>
@@ -4748,6 +4768,10 @@
     <desc>Programa musical con presentaciones en distintas partes de Colombia.</desc>
   </programme>
   <programme channel="LCH528.cl" start="20261204040000 -0300" stop="20261204043000 -0300">
+    <title>Programa pagado</title>
+    <desc>Programa que muestra diversos productos para la venta.</desc>
+  </programme>
+  <programme channel="LCH528.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
     <title>Programa pagado</title>
     <desc>Programa que muestra diversos productos para la venta.</desc>
   </programme>
@@ -5535,6 +5559,10 @@
     <title>El enigma de Medusa</title>
     <desc>El capitán Guillaume Le Guen y su hermano, el también policía Damien, investigan la desaparición del yerno de Guillaume, un submarinista que, el día antes, había encontrado una estatua de oro que representaba a Medusa en un pecio.</desc>
   </programme>
+  <programme channel="LCH5560.cl" start="20261204043000 -0300" stop="20261204060000 -0300">
+    <title>Boleto ganador</title>
+    <desc>Una pareja gana la lotería, pero decide guardarlo en secreto, lo que resulta ser más difícil de lo que creyeron.</desc>
+  </programme>
   <programme channel="LCH5560.cl" start="20261204030000 -0300" stop="20261204043000 -0300">
     <title>El cirujano</title>
     <desc>El Dr. Stefan Stefanov, un cirujano respetado y querido, se ve envuelto en un escándalo tras la sospechosa muerte de un paciente. Una periodista emprende una investigación para averiguar qué ocurrió en realidad.</desc>
@@ -5919,6 +5947,10 @@
     <title>Itazura na Kiss</title>
     <desc>Una chica debe vivir con su novio de la escuela secundaria después de que su casa es destruida por un terremoto.</desc>
   </programme>
+  <programme channel="LCH5564.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>¿Eres humano también?</title>
+    <desc>Un joven queda en coma y su madre crea un robot con inteligencia artificial idéntico a él para que asuma su identidad hasta que recobre la consciencia.</desc>
+  </programme>
   <programme channel="LCH5564.cl" start="20261203233000 -0300" stop="20261204000000 -0300">
     <title>Jujutsu Kaisen</title>
     <desc>Después de que Yuji Itadori se traga un talismán maldito, un dedo, él mismo se convierte en una maldición. Entonces se inscribe en una escuela de chamanes para encontrar los dedos restantes y eliminar la maldición.</desc>
@@ -6230,6 +6262,10 @@
   <programme channel="LCH568.cl" start="20261204012000 -0300" stop="20261204025000 -0300">
     <title>TNT Data Sports</title>
     <desc>Todo el análisis del mundo deportivo, con imágenes al instante de lo más destacado.</desc>
+  </programme>
+  <programme channel="LCH568.cl" start="20261204043000 -0300" stop="20261204060000 -0300">
+    <title>Pelota parada</title>
+    <desc>Programa con análisis, contingencia al día e interacción con periodistas en terreno que estarán en los principales clubes chilenos y cubriendo los diferentes focos del fútbol nacional.</desc>
   </programme>
   <programme channel="LCH568.cl" start="20261202040000 -0300" stop="20261202043000 -0300">
     <title>Replay : Campeonato Chileno 2024: Fecha 29</title>
@@ -7100,6 +7136,10 @@
     <desc>Once extravagantes corredores de carreras compiten en sus coloridos vehículos por el título mundial de los Autos Locos.</desc>
   </programme>
   <programme channel="LCH595.cl" start="20261204041900 -0300" stop="20261204042900 -0300">
+    <title>Los autos locos</title>
+    <desc>Once extravagantes corredores de carreras compiten en sus coloridos vehículos por el título mundial de los Autos Locos.</desc>
+  </programme>
+  <programme channel="LCH595.cl" start="20261204042900 -0300" stop="20261204044000 -0300">
     <title>Los autos locos</title>
     <desc>Once extravagantes corredores de carreras compiten en sus coloridos vehículos por el título mundial de los Autos Locos.</desc>
   </programme>
@@ -8054,6 +8094,10 @@
   <programme channel="LCH611.cl" start="20261204022600 -0300" stop="20261204043200 -0300">
     <title>The Kid</title>
     <desc>Un muchacho que ha huido de su hogar, acompañado por su hermana, presencia el histórico enfrentamiento del legendario bandido Billy el Niño y el alguacil Pat Garrett. El chico se verá inmerso en la contienda de los dos temibles pistoleros.</desc>
+  </programme>
+  <programme channel="LCH611.cl" start="20261204043200 -0300" stop="20261204061300 -0300">
+    <title>Huracán</title>
+    <desc/>
   </programme>
   <programme channel="LCH611.cl" start="20261203211900 -0300" stop="20261204000000 -0300">
     <title>Los ojos de Tammy Faye</title>
@@ -9751,6 +9795,10 @@
     <title>Juega o muere</title>
     <desc>En Salem, unos adolescentes encuentran un cuchillo maldito que libera a un demonio que los obliga a participar en un juego macabro que replica los juegos de su infancia, pero, en esta ocasión, el que pierde, muere.</desc>
   </programme>
+  <programme channel="LCH6612.cl" start="20261204043400 -0300" stop="20261204060000 -0300">
+    <title>Una periodista romántica</title>
+    <desc>Cansada de salir con chicos de su edad, una estudiante de último año de la universidad se da por vencida con el amor para salir con un hombre mayor a cambio de regalos.</desc>
+  </programme>
   <programme channel="LCH6612.cl" start="20261202220000 -0300" stop="20261202234200 -0300">
     <title>Tierras perdidas</title>
     <desc>La bruja Gray Alys y el pistolero Boyce cruzan un desierto mortal para atrapar al Hombre Lobo, enfrentando bandidos, demonios y su inevitable destino.</desc>
@@ -11087,6 +11135,10 @@
     <title>Megatiempo</title>
     <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
   </programme>
+  <programme channel="LCH7159.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Megatiempo</title>
+    <desc>Espacio dedicado al cambio climático, meteorología y fenómenos naturales.</desc>
+  </programme>
   <programme channel="LCH7159.cl" start="20261203224500 -0300" stop="20261203231500 -0300">
     <title>La entrevista prime</title>
     <desc>Un espacio de entrevistas para combatir la desinformación.</desc>
@@ -12019,6 +12071,10 @@
     <title>Génesis</title>
     <desc>Adaptación de uno de los libros más reconocidos de la Biblia, que aborda la historia del origen de la humanidad, invitando a entender el presente, volviendo al principio de todo. La caída de Lucifer, la vida de Adán y Eva, Noé y el diluvio, y otros.</desc>
   </programme>
+  <programme channel="LCH2201.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Dos esposas</title>
+    <desc>Víctor Guevara se divorcia de su esposa, Yvonne Aguiluz, para comenzar de nuevo con la madre soltera, Janine Argüello, con quien había tenido una aventura. Víctor sufre un accidente automovilístico y se despierta sin recordar a Janine.</desc>
+  </programme>
   <programme channel="LCH2201.cl" start="20261204012000 -0300" stop="20261204020000 -0300">
     <title>Juan Carlos: La caída del rey</title>
     <desc>La vida personal del ex rey Juan Carlos I y las acusaciones de corrupción y abuso de poder que condujeron a su dimisión en 2014.</desc>
@@ -12328,6 +12384,10 @@
     <desc>Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.</desc>
   </programme>
   <programme channel="LCH2202.cl" start="20261204041000 -0300" stop="20261204043000 -0300">
+    <title>América espectáculos</title>
+    <desc>Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.</desc>
+  </programme>
+  <programme channel="LCH2202.cl" start="20261204043000 -0300" stop="20261204053000 -0300">
     <title>América espectáculos</title>
     <desc>Lo último en información del mundo del espectáculo nacional e internacional, con entrevistas y música en vivo.</desc>
   </programme>
@@ -13192,6 +13252,10 @@
     <desc/>
   </programme>
   <programme channel="LCH2218.cl" start="20261204040000 -0300" stop="20261204043000 -0300">
+    <title>Geoherbal</title>
+    <desc/>
+  </programme>
+  <programme channel="LCH2218.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
     <title>Geoherbal</title>
     <desc/>
   </programme>
@@ -14351,6 +14415,10 @@
     <title>Geoherbal</title>
     <desc/>
   </programme>
+  <programme channel="LCH3451.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Geoherbal</title>
+    <desc/>
+  </programme>
   <programme channel="LCH3451.cl" start="20261202170000 -0300" stop="20261202180000 -0300">
     <title>Fe de erratas con Juan Carlos Gambini</title>
     <desc/>
@@ -14668,6 +14736,10 @@
     <desc>Lo último en ciencias médicas para el bienestar individual y para alcanzar una vida plena.</desc>
   </programme>
   <programme channel="LCH5619.cl" start="20261203190000 -0300" stop="20261203193000 -0300">
+    <title>Vivir mejor</title>
+    <desc>Lo último en ciencias médicas para el bienestar individual y para alcanzar una vida plena.</desc>
+  </programme>
+  <programme channel="LCH5619.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
     <title>Vivir mejor</title>
     <desc>Lo último en ciencias médicas para el bienestar individual y para alcanzar una vida plena.</desc>
   </programme>
@@ -15418,6 +15490,10 @@
   <programme channel="LCH6299.cl" start="20261203224200 -0300" stop="20261203231300 -0300">
     <title>L'actu</title>
     <desc>Se presentan las últimas noticias sobre temas sociales, políticos, culturales y económicos de todo el mundo.</desc>
+  </programme>
+  <programme channel="LCH6299.cl" start="20261204043000 -0300" stop="20261204080200 -0300">
+    <title>Édition spéciale - visite du pape léon xiv</title>
+    <desc/>
   </programme>
   <programme channel="LCH6299.cl" start="20261204005600 -0300" stop="20261204014600 -0300">
     <title>Détectives... ou presque</title>
@@ -17994,6 +18070,10 @@
   <programme channel="LCH2738.cl" start="20261204030000 -0300" stop="20261204043000 -0300">
     <title>Las noches de Luciana</title>
     <desc>Joaquín Morales es un humilde pescador de una isla paradisíaca que se enamora de una exitosa presentadora llamada Luciana Rivas después de que ve su programa en televisión.</desc>
+  </programme>
+  <programme channel="LCH2738.cl" start="20261204043000 -0300" stop="20261204053000 -0300">
+    <title>Noticias RCN</title>
+    <desc>Un espacio para encontrar contenidos de opinión, análisis y debate. Toda la información originada desde el lugar de la noticia.</desc>
   </programme>
   <programme channel="LCH2761.cl" start="20261202193000 -0300" stop="20261202200000 -0300">
     <title>Fútbol: Previa</title>
@@ -20575,6 +20655,10 @@
     <title>Misterios inexplorados con Danny Trejo</title>
     <desc>Algunos hallazgos desafían toda explicación: vómito fosilizado de la era jurásica, una masa viscosa de las alcantarillas con pulso e incluso un juguete perdido hace mucho tiempo que se encontró dentro del pulmón de un hombre.</desc>
   </programme>
+  <programme channel="LCH3176.cl" start="20261204042800 -0300" stop="20261204051200 -0300">
+    <title>Alienígenas ancestrales : El reino perdido</title>
+    <desc>Según las tradiciones tibetanas más antiguas, Shambhala, el reino de los dioses, está escondido en lo alto de las montañas del Himalaya. ¿Es factible?</desc>
+  </programme>
   <programme channel="LCH3176.cl" start="20261204034500 -0300" stop="20261204042800 -0300">
     <title>Alienígenas ancestrales : El número divino</title>
     <desc>En muchas tradiciones sagradas, el número 12 posee un significado divino. Esta cifra se encuentra en vestigios arquitectónicos de la Antigüedad, grupos de 12 sabios e, incluso, en hallazgos científicos recientes.</desc>
@@ -21155,6 +21239,10 @@
     <title>Los Simpson : Historia americana excelente</title>
     <desc>Smithers queda a cargo de la planta nuclear luego de que el Sr. Burns es enviado a prisión. Sin embargo, los empleados de la planta se unen para liberarlo porque Smithers demuestra ser un déspota tirano.</desc>
   </programme>
+  <programme channel="LCH3268.cl" start="20261204043000 -0300" stop="20261204051400 -0300">
+    <title>Castle : Dame una pista</title>
+    <desc>Mientras Castle y Beckett investigan el asesinato ritualista de una joven mujer, encuentran símbolos extraños en el departamento de la víctima; Castle lucha con la decisión de Alexis de mudarse con Pi.</desc>
+  </programme>
   <programme channel="LCH3268.cl" start="20261204020900 -0300" stop="20261204034700 -0300">
     <title>Crimen a contrarreloj</title>
     <desc>El detective de la policía Jack Radcliff recibe la llamada de Ashley, su sobrina, recientemente fallecida. Asombrado, ambos se dan cuenta de que algo turbio está sucediendo y deben desentrañarlo antes de que sea demasiado tarde.</desc>
@@ -21626,6 +21714,10 @@
   <programme channel="LCH3308.cl" start="20261203130000 -0300" stop="20261203140000 -0300">
     <title>Lady Fierro</title>
     <desc>Lady Fierros, apuntado a la industria automotriz y conceptos de mecánica y otros menesteres, desde otro lugar.</desc>
+  </programme>
+  <programme channel="LCH3308.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Fairy Flight</title>
+    <desc>El francés Valentín Delluc se lanza desde los icónicos globos aerostáticos de la mágica Capadocia en Turquía para una aventura de Speedflying llena de acción.</desc>
   </programme>
   <programme channel="LCH3308.cl" start="20261203200000 -0300" stop="20261203210000 -0300">
     <title>Shaping Jordy</title>
@@ -22678,6 +22770,10 @@
   <programme channel="LCH3320.cl" start="20261203230000 -0300" stop="20261204000000 -0300">
     <title>Rugby Time</title>
     <desc>Toda la información del mundo del rugby.</desc>
+  </programme>
+  <programme channel="LCH3320.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Leyendas del Rugby</title>
+    <desc>Programa producido por DeporTV que recorre las más emotivas historias de esta disciplina.</desc>
   </programme>
   <programme channel="LCH3320.cl" start="20261202123000 -0300" stop="20261202143000 -0300">
     <title>3dt</title>
@@ -25487,6 +25583,10 @@
     <title>Bugs y sus amigos a la obra</title>
     <desc>La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.</desc>
   </programme>
+  <programme channel="LCH3353.cl" start="20261204043000 -0300" stop="20261204044200 -0300">
+    <title>Bugs y sus amigos a la obra</title>
+    <desc>La pandilla utiliza sus increíbles vehículos para enfrentarse a las construcciones más locas mientras aprenden lecciones valiosas. Ellos nunca se darán por vencidos.</desc>
+  </programme>
   <programme channel="LCH3353.cl" start="20261203164500 -0300" stop="20261203165700 -0300">
     <title>Bugs y sus amigos a la obra</title>
     <desc>Los Looney Builders son contratados para construir un cine al aire libre en el parque. Lola está enferma, pero no quiere admitirlo y perderse toda la diversión.</desc>
@@ -26223,6 +26323,10 @@
     <title>The Rookie : Contraataque</title>
     <desc>Un ataque mortal pone a Nolan y al equipo tras la pista de un francotirador, solo para descubrir un plan más elaborado cuyo objetivo es su propio departamento.</desc>
   </programme>
+  <programme channel="LCH3358.cl" start="20261204043000 -0300" stop="20261204051500 -0300">
+    <title>The Rookie : Contraataque</title>
+    <desc>Un ataque mortal pone a Nolan y al equipo tras la pista de un francotirador, solo para descubrir un plan más elaborado cuyo objetivo es su propio departamento.</desc>
+  </programme>
   <programme channel="LCH3358.cl" start="20261204020000 -0300" stop="20261204025000 -0300">
     <title>Hannibal : Asado</title>
     <desc>El equipo BAU busca al Dr. Gideon, quien escapa de la custodia e intenta matar a los psiquiatras que lo analizaron; Hannibal engaña al equipo con el fin de poner en el mismo cuarto a Will y Gideon; Jack cuestiona a Dr. Chilton sobre fuga de Gideon.</desc>
@@ -26727,6 +26831,10 @@
     <title>Chicas de la ciudad</title>
     <desc>Forzada por las circunstancias, una despreocupada mujer se vuelve la niñera de la hija de un ejecutivo neoyorquino.</desc>
   </programme>
+  <programme channel="LCH3369.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Cucinare</title>
+    <desc>Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina.</desc>
+  </programme>
   <programme channel="LCH3369.cl" start="20261204010000 -0300" stop="20261204013000 -0300">
     <title>Construyendo Sueños TV</title>
     <desc>Toda la información sobre las Viviendas Tecnohouse para cumplir el sueño de tener la casa propia.</desc>
@@ -26880,6 +26988,10 @@
     <desc>Detectives de Nueva York viajan a Chicago para ayudar a desmantelar una red criminal de pedofilia. Por otro lado, Platt muestra su respeto por la policía.</desc>
   </programme>
   <programme channel="LCH3802.cl" start="20261203075000 -0300" stop="20261203084000 -0300">
+    <title>Chicago Med : Todos sabemos lo que dicen de las suposiciones</title>
+    <desc>Goodwin, Maggie y Crocket ayudan a las víctimas de un accidente automovilístico en el que el conductor se dio a la fuga. A Will se le dificulta diagnosticar a un paciente con convulsiones. Hannah y Archer chocan con Jack Dayton.</desc>
+  </programme>
+  <programme channel="LCH3802.cl" start="20261204043000 -0300" stop="20261204051500 -0300">
     <title>Chicago Med : Todos sabemos lo que dicen de las suposiciones</title>
     <desc>Goodwin, Maggie y Crocket ayudan a las víctimas de un accidente automovilístico en el que el conductor se dio a la fuga. A Will se le dificulta diagnosticar a un paciente con convulsiones. Hannah y Archer chocan con Jack Dayton.</desc>
   </programme>
@@ -27194,6 +27306,10 @@
   <programme channel="LCH3869.cl" start="20261202145000 -0300" stop="20261202160000 -0300">
     <title>La Pandilla Inolvidable</title>
     <desc>Un niño rico participa ocasionalmente en una pandilla, pero sus padres se oponen a que conviva con gente pobre.</desc>
+  </programme>
+  <programme channel="LCH3869.cl" start="20261204043500 -0300" stop="20261204060000 -0300">
+    <title>Vino para robar</title>
+    <desc>Dos ladrones se conocen al tratar robar la misma obra de arte de un museo y, en consecuencia, se unen para sustraer una botella de uno de los mejores vinos del mundo de la cámara de seguridad de un banco, pero descubren que nada es lo que parece ser.</desc>
   </programme>
   <programme channel="LCH3869.cl" start="20261204000000 -0300" stop="20261204014500 -0300">
     <title>Lluvia</title>
@@ -27692,6 +27808,10 @@
     <desc>Recopilación con los mejores momentos de la temporada, en la que aparecen una serie de estrellas, entre ellas Dwayne Johnson, Emily Blunt, Matthew McConaughey, Taylor Swift, Cillian Murphy, Greta Lee, Domhnall Gleeson y Jodie Turner-Smith.</desc>
   </programme>
   <programme channel="LCH3890.cl" start="20261203210000 -0300" stop="20261203220000 -0300">
+    <title>Patience : La chica del montón de papeles</title>
+    <desc>La detective Bea Metcalf queda intrigada cuando Patience relaciona un supuesto suicidio con otros casos. Patience está deseosa de ayudar, pero le esconde un secreto a Bea.</desc>
+  </programme>
+  <programme channel="LCH3890.cl" start="20261204043500 -0300" stop="20261204052500 -0300">
     <title>Patience : La chica del montón de papeles</title>
     <desc>La detective Bea Metcalf queda intrigada cuando Patience relaciona un supuesto suicidio con otros casos. Patience está deseosa de ayudar, pero le esconde un secreto a Bea.</desc>
   </programme>
@@ -28272,6 +28392,10 @@
     <desc>Jeffrey Franklin, un chico sordo de 16 años, aparece muerto. Los detectives usan videos y audios originales para descubrir qué sucedió. Mientras se desarrolla la investigación, los datos de GPS le dan a Jeffrey la justicia que se merece.</desc>
   </programme>
   <programme channel="LCH3896.cl" start="20261203213400 -0300" stop="20261203222000 -0300">
+    <title>Cintas del crimen : De cabeza</title>
+    <desc>Las calles de Kalamazoo están llenas de rumores sobre William Gray, de 69 años. Sin embargo, ante un caso de personas desaparecidas, los investigadores se encuentran con secretismo y silencio.</desc>
+  </programme>
+  <programme channel="LCH3896.cl" start="20261204042800 -0300" stop="20261204051400 -0300">
     <title>Cintas del crimen : De cabeza</title>
     <desc>Las calles de Kalamazoo están llenas de rumores sobre William Gray, de 69 años. Sin embargo, ante un caso de personas desaparecidas, los investigadores se encuentran con secretismo y silencio.</desc>
   </programme>
@@ -30331,6 +30455,10 @@
     <title>Caso cerrado : El maltratado; Paco y los calzoncillos</title>
     <desc>Claribel quiere la custodia de su hermano con daño cerebral, porque su cuñada abusa de él por venganza. Carlos pierde un testículo por la picada de un guacamayo y responsabiliza a su esposa.</desc>
   </programme>
+  <programme channel="LCH3993.cl" start="20261204043000 -0300" stop="20261204052500 -0300">
+    <title>La Doña : Madre insensible</title>
+    <desc>Regina le pide a Altagracia que reciba a Yesenia porque tiene algo muy importante que decirle sobre su hija.</desc>
+  </programme>
   <programme channel="LCH3993.cl" start="20261204014500 -0300" stop="20261204024000 -0300">
     <title>Enemigo íntimo : A cualquier precio</title>
     <desc>Roxana está dispuesta a pagar lo que sea a cambio de la mercancía que necesita. Martín trata de negociar, pero hay un problema, no se trata de dinero. Los colombianos miden el riesgo.</desc>
@@ -32007,6 +32135,10 @@
     <title>Japão x Brasil - Amistoso Internacional de Futebol Feminino : Japão x Brasil</title>
     <desc>Seleções femininas de futebol se enfrentam em amistosos internacionais pelo mundo.</desc>
   </programme>
+  <programme channel="LCH216.cl" start="20261204043000 -0300" stop="20261204053000 -0300">
+    <title>Japão x Brasil - Amistoso Internacional de Futebol Feminino : Japão x Brasil</title>
+    <desc>Seleções femininas de futebol se enfrentam em amistosos internacionais pelo mundo.</desc>
+  </programme>
   <programme channel="LCH216.cl" start="20261203175500 -0300" stop="20261203180000 -0300">
     <title>Pílula Futebol Feminino : Olha Nelas</title>
     <desc>Destaques do futebol feminino e entrevistas com as principais jogadoras da atualidade.</desc>
@@ -32264,6 +32396,10 @@
     <desc>Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras.</desc>
   </programme>
   <programme channel="LCH217.cl" start="20261203203000 -0300" stop="20261203230000 -0300">
+    <title>Montes Claros x Guarulhos - Superliga Masculina de Vôlei : Montes Claros x Guarulhos</title>
+    <desc>Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras.</desc>
+  </programme>
+  <programme channel="LCH217.cl" start="20261204043000 -0300" stop="20261204063000 -0300">
     <title>Montes Claros x Guarulhos - Superliga Masculina de Vôlei : Montes Claros x Guarulhos</title>
     <desc>Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras.</desc>
   </programme>
@@ -33071,6 +33207,10 @@
     <title>Jornal da Band</title>
     <desc>Os principais fatos do Brasil e do mundo relatados com imparcialidade e profundidade.</desc>
   </programme>
+  <programme channel="LCH5685.cl" start="20261204043000 -0300" stop="20261204053000 -0300">
+    <title>Jornal da Band</title>
+    <desc>Os principais fatos do Brasil e do mundo relatados com imparcialidade e profundidade.</desc>
+  </programme>
   <programme channel="LCH5685.cl" start="20261202222000 -0300" stop="20261202223000 -0300">
     <title>Dossiê Celebridades : A Prévia</title>
     <desc>Reúne histórias inéditas sobre grandes nomes do entretenimento nacional. Leo Dias se aprofunda na investigação dos fatos para desvendar aspectos da fama que poucos conhecem.</desc>
@@ -33274,6 +33414,10 @@
   <programme channel="LCH7180.cl" start="20261202040000 -0300" stop="20261202043000 -0300">
     <title>Gearing Up</title>
     <desc>Tudo sobre as competições mais eletrizantes do universo dos esportes a motor.</desc>
+  </programme>
+  <programme channel="LCH7180.cl" start="20261204043000 -0300" stop="20261204060000 -0300">
+    <title>Novo Desporto Universitário</title>
+    <desc>Liga que reúne equipes universitárias do estado de São Paulo em disputas de várias modalidades.</desc>
   </programme>
   <programme channel="LCH7180.cl" start="20261202100000 -0300" stop="20261202104500 -0300">
     <title>Mundo PBR</title>
@@ -34458,6 +34602,10 @@
   <programme channel="LCH95.cl" start="20261203004500 -0300" stop="20261203020000 -0300">
     <title>Fala que Eu te Escuto</title>
     <desc>Pastores e bispos da Igreja Universal do Reino de Deus debatem diariamente os temas mais relevantes da atualidade a partir de uma perspectiva cristã. Os telespectadores participam do programa dando testemunhos impressionantes do poder da fé.</desc>
+  </programme>
+  <programme channel="LCH95.cl" start="20261204043000 -0300" stop="20261204050000 -0300">
+    <title>Prosperidade com Deus</title>
+    <desc>Atração produzida pela Igreja Universal do Reino de Deus, com notícias e testemunhos de fiéis.</desc>
   </programme>
   <programme channel="LCH95.cl" start="20261204023000 -0300" stop="20261204033000 -0300">
     <title>Palavra Amiga</title>
