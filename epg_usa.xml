@@ -93,231 +93,199 @@
   <channel id="rsn-philadelphia.eastCoast">
     <display-name>RSN PHILADELPHIA (EAST)</display-name>
   </channel>
-  <programme start="20261212084216 -0300" stop="20261212094150 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 31 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
+  <programme start="20261212204106 -0300" stop="20261212213527 -0300" channel="1786.13go">
+    <title lang="es">Río Oscuro</title>
+    <desc lang="es">Río Oscuro | Capítulo 34 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261212094151 -0300" stop="20261212104218 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 32 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
+  <programme start="20261212213527 -0300" stop="20261212223422 -0300" channel="1786.13go">
+    <title lang="es">Río Oscuro</title>
+    <desc lang="es">Río Oscuro | Capítulo 35 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261212104218 -0300" stop="20261212114617 -0300" channel="1786.13go">
-    <title lang="es">FEROZ</title>
-    <desc lang="es">FEROZ - CAPÍTULO 46 | </desc>
+  <programme start="20261212223422 -0300" stop="20261212233316 -0300" channel="1786.13go">
+    <title lang="es">Río Oscuro</title>
+    <desc lang="es">Río Oscuro | Capítulo 36 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261212114618 -0300" stop="20261212123231 -0300" channel="1786.13go">
-    <title lang="es">La Reina de Franklin</title>
-    <desc lang="es">La Reina de Franklin | Capítulo 56 | </desc>
-  </programme>
-  <programme start="20261212123231 -0300" stop="20261212134250 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 31 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261212134250 -0300" stop="20261212144629 -0300" channel="1786.13go">
-    <title lang="es">FEROZ</title>
-    <desc lang="es">FEROZ - CAPÍTULO 50 | </desc>
-  </programme>
-  <programme start="20261212144629 -0300" stop="20261212153229 -0300" channel="1786.13go">
-    <title lang="es">La Reina de Franklin</title>
-    <desc lang="es">La Reina de Franklin | Capítulo 56 | </desc>
-  </programme>
-  <programme start="20261212153229 -0300" stop="20261212164314 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 32 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261212164314 -0300" stop="20261212173227 -0300" channel="1786.13go">
-    <title lang="es">La Reina de Franklin</title>
-    <desc lang="es">La Reina de Franklin | Capítulo 56 | </desc>
-  </programme>
-  <programme start="20261212173227 -0300" stop="20261212184314 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 32 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261212184314 -0300" stop="20261212194644 -0300" channel="1786.13go">
-    <title lang="es">FEROZ</title>
-    <desc lang="es">FEROZ - CAPÍTULO 51 | </desc>
-  </programme>
-  <programme start="20261212194644 -0300" stop="20261212204315 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 32 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261212204315 -0300" stop="20261212213534 -0300" channel="1786.13go">
+  <programme start="20261212233316 -0300" stop="20261213003323 -0300" channel="1786.13go">
     <title lang="es">Río Oscuro</title>
     <desc lang="es">Río Oscuro | Capítulo 37 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261212213534 -0300" stop="20261212223600 -0300" channel="1786.13go">
+  <programme start="20261213003324 -0300" stop="20261213013535 -0300" channel="1786.13go">
     <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 38 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
+    <desc lang="es">Río Oscuro | Capítulo 34 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261212223600 -0300" stop="20261212233508 -0300" channel="1786.13go">
-    <title lang="es">La torre de Mabel</title>
-    <desc lang="es">La Torre de Mabel | Capítulo 98 | </desc>
-  </programme>
-  <programme start="20261212233508 -0300" stop="20261213003558 -0300" channel="1786.13go">
+  <programme start="20261213013536 -0300" stop="20261213023433 -0300" channel="1786.13go">
     <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 38 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
+    <desc lang="es">Río Oscuro | Capítulo 35 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261213003558 -0300" stop="20261213013509 -0300" channel="1786.13go">
-    <title lang="es">La torre de Mabel</title>
-    <desc lang="es">La Torre de Mabel | Capítulo 98 | </desc>
-  </programme>
-  <programme start="20261213013509 -0300" stop="20261213023559 -0300" channel="1786.13go">
+  <programme start="20261213023433 -0300" stop="20261213033325 -0300" channel="1786.13go">
     <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 38 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
+    <desc lang="es">Río Oscuro | Capítulo 36 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261213023559 -0300" stop="20261213033509 -0300" channel="1786.13go">
-    <title lang="es">La torre de Mabel</title>
-    <desc lang="es">La Torre de Mabel | Capítulo 98 | </desc>
-  </programme>
-  <programme start="20261213033509 -0300" stop="20261213043600 -0300" channel="1786.13go">
+  <programme start="20261213033325 -0300" stop="20261213043328 -0300" channel="1786.13go">
     <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 38 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
+    <desc lang="es">Río Oscuro | Capítulo 37 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261213043600 -0300" stop="20261213053505 -0300" channel="1786.13go">
-    <title lang="es">La torre de Mabel</title>
-    <desc lang="es">La Torre de Mabel | Capítulo 98 | </desc>
+  <programme start="20261213043329 -0300" stop="20261213053544 -0300" channel="1786.13go">
+    <title lang="es">Río Oscuro</title>
+    <desc lang="es">Río Oscuro | Capítulo 34 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261213053505 -0300" stop="20261213064235 -0300" channel="1786.13go">
+  <programme start="20261213053544 -0300" stop="20261213064512 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 46 | </desc>
+  </programme>
+  <programme start="20261213064513 -0300" stop="20261213074511 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 47 | </desc>
+  </programme>
+  <programme start="20261213074512 -0300" stop="20261213084443 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 48 | </desc>
+  </programme>
+  <programme start="20261213084444 -0300" stop="20261213094422 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 49 | </desc>
+  </programme>
+  <programme start="20261213094423 -0300" stop="20261213104436 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 50 | </desc>
+  </programme>
+  <programme start="20261213104436 -0300" stop="20261213114041 -0300" channel="1786.13go">
     <title lang="es">Brujas</title>
     <desc lang="es">BRUJAS - CAPÍTULO 28 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261213064235 -0300" stop="20261213074256 -0300" channel="1786.13go">
+  <programme start="20261213114041 -0300" stop="20261213124525 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 47 | </desc>
+  </programme>
+  <programme start="20261213124525 -0300" stop="20261213134450 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 48 | </desc>
+  </programme>
+  <programme start="20261213134450 -0300" stop="20261213144429 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 49 | </desc>
+  </programme>
+  <programme start="20261213144429 -0300" stop="20261213154443 -0300" channel="1786.13go">
+    <title lang="es">FEROZ</title>
+    <desc lang="es">FEROZ - CAPÍTULO 50 | </desc>
+  </programme>
+  <programme start="20261213154443 -0300" stop="20261213164047 -0300" channel="1786.13go">
+    <title lang="es">Brujas</title>
+    <desc lang="es">BRUJAS - CAPÍTULO 28 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
+  </programme>
+  <programme start="20261213164047 -0300" stop="20261213174110 -0300" channel="1786.13go">
     <title lang="es">Brujas</title>
     <desc lang="es">BRUJAS - CAPÍTULO 29 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261213074256 -0300" stop="20261213084237 -0300" channel="1786.13go">
+  <programme start="20261213174110 -0300" stop="20261213184044 -0300" channel="1786.13go">
     <title lang="es">Brujas</title>
     <desc lang="es">BRUJAS - CAPÍTULO 30 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261212080103 -0300" stop="20261212085617 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 07 | Barrio Brasil | </desc>
+  <programme start="20261213184044 -0300" stop="20261213194103 -0300" channel="1786.13go">
+    <title lang="es">Brujas</title>
+    <desc lang="es">BRUJAS - CAPÍTULO 31 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261212085617 -0300" stop="20261212095159 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
+  <programme start="20261213194103 -0300" stop="20261213204128 -0300" channel="1786.13go">
+    <title lang="es">Brujas</title>
+    <desc lang="es">BRUJAS - CAPÍTULO 32 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261212095200 -0300" stop="20261212105404 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 05 | Tobalaba | </desc>
-  </programme>
-  <programme start="20261212105404 -0300" stop="20261212115401 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 6 | Guanaqueros | </desc>
-  </programme>
-  <programme start="20261212115401 -0300" stop="20261212125607 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
-  </programme>
-  <programme start="20261212125607 -0300" stop="20261212135351 -0300" channel="1793.13go">
-    <title lang="es">City Tour On Tour: Inglaterra</title>
-    <desc lang="es">City Tour On Tour: Inglaterra | Londres (Parte 3) | </desc>
-  </programme>
-  <programme start="20261212135351 -0300" stop="20261212145431 -0300" channel="1793.13go">
-    <title lang="es">City Tour On Tour: España</title>
-    <desc lang="es">City Tour On Tour: España | Santillana del Mar, Potes y San Sebastián | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
-  </programme>
-  <programme start="20261212145431 -0300" stop="20261212155607 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
-  </programme>
-  <programme start="20261212155607 -0300" stop="20261212171325 -0300" channel="1793.13go">
-    <title lang="es">La Ruta de la Patagonia</title>
-    <desc lang="es">La Ruta de la Patagonia | Capítulo 10 | </desc>
-  </programme>
-  <programme start="20261212171325 -0300" stop="20261212185431 -0300" channel="1793.13go">
-    <title lang="es">City Tour On Tour: España</title>
-    <desc lang="es">City Tour On Tour: España | Santillana del Mar, Potes y San Sebastián | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
-  </programme>
-  <programme start="20261212185431 -0300" stop="20261212195821 -0300" channel="1793.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que hablan | Valle de Aconcagua | </desc>
-  </programme>
-  <programme start="20261212195821 -0300" stop="20261212205607 -0300" channel="1793.13go">
-    <title lang="es">Probando el barrio</title>
-    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
-  </programme>
-  <programme start="20261212205607 -0300" stop="20261212215431 -0300" channel="1793.13go">
-    <title lang="es">City Tour On Tour: España</title>
-    <desc lang="es">City Tour On Tour: España | Santillana del Mar, Potes y San Sebastián | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
-  </programme>
-  <programme start="20261212215431 -0300" stop="20261212225515 -0300" channel="1793.13go">
-    <title lang="es">Recomiendo Chile</title>
-    <desc lang="es">Recomiendo Chile | T14 | Capítulo 09 | Chanco | </desc>
-  </programme>
-  <programme start="20261212225515 -0300" stop="20261212235821 -0300" channel="1793.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que hablan | Valle de Aconcagua | </desc>
-  </programme>
-  <programme start="20261212235821 -0300" stop="20261213005736 -0300" channel="1793.13go">
-    <title lang="es">Recomiendo Chile</title>
-    <desc lang="es">Recomiendo Chile | T14 | Capítulo 05 | Río Hurtado | </desc>
-  </programme>
-  <programme start="20261213005736 -0300" stop="20261213015709 -0300" channel="1793.13go">
-    <title lang="es">Recomiendo Chile</title>
-    <desc lang="es">Recomiendo Chile | T14 | Capítulo 06 | Diaguitas | </desc>
-  </programme>
-  <programme start="20261213015709 -0300" stop="20261213025604 -0300" channel="1793.13go">
+  <programme start="20261212205331 -0300" stop="20261212215119 -0300" channel="1793.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 07 | Limarí | </desc>
   </programme>
-  <programme start="20261213025604 -0300" stop="20261213035752 -0300" channel="1793.13go">
+  <programme start="20261212215120 -0300" stop="20261212225310 -0300" channel="1793.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 08 | Lanco | </desc>
   </programme>
-  <programme start="20261213035752 -0300" stop="20261213045515 -0300" channel="1793.13go">
+  <programme start="20261212225311 -0300" stop="20261212235035 -0300" channel="1793.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 09 | Chanco | </desc>
   </programme>
-  <programme start="20261213045515 -0300" stop="20261213055857 -0300" channel="1793.13go">
+  <programme start="20261212235036 -0300" stop="20261213005420 -0300" channel="1793.13go">
     <title lang="es">Probando el barrio</title>
     <desc lang="es">Probando el Barrio | T2 | Capítulo 04 | Renca | </desc>
   </programme>
-  <programme start="20261213055857 -0300" stop="20261213065809 -0300" channel="1793.13go">
+  <programme start="20261213005421 -0300" stop="20261213015335 -0300" channel="1793.13go">
     <title lang="es">Probando el barrio</title>
     <desc lang="es">Probando el Barrio | T2 | Capítulo 05 | Tobalaba | </desc>
   </programme>
-  <programme start="20261213065809 -0300" stop="20261213075803 -0300" channel="1793.13go">
+  <programme start="20261213015335 -0300" stop="20261213025331 -0300" channel="1793.13go">
     <title lang="es">Probando el barrio</title>
     <desc lang="es">Probando el Barrio | T2 | Capítulo 6 | Guanaqueros | </desc>
   </programme>
-  <programme start="20261212073308 -0300" stop="20261212090115 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 04 | </desc>
+  <programme start="20261213025332 -0300" stop="20261213035558 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 07 | Barrio Brasil | </desc>
   </programme>
-  <programme start="20261212090115 -0300" stop="20261212102721 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 05 | </desc>
+  <programme start="20261213035558 -0300" stop="20261213045140 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
   </programme>
-  <programme start="20261212102721 -0300" stop="20261212115526 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 06 | </desc>
+  <programme start="20261213045141 -0300" stop="20261213055312 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 05 | Río Hurtado | </desc>
   </programme>
-  <programme start="20261212115527 -0300" stop="20261212131645 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 07 | </desc>
+  <programme start="20261213055313 -0300" stop="20261213065248 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 06 | Diaguitas | </desc>
   </programme>
-  <programme start="20261212131646 -0300" stop="20261212153133 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 03 | </desc>
+  <programme start="20261213065248 -0300" stop="20261213075144 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 07 | Limarí | </desc>
   </programme>
-  <programme start="20261212153134 -0300" stop="20261212170121 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 04 | </desc>
+  <programme start="20261213075145 -0300" stop="20261213085335 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 08 | Lanco | </desc>
   </programme>
-  <programme start="20261212170121 -0300" stop="20261212182727 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 05 | </desc>
+  <programme start="20261213085336 -0300" stop="20261213095101 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 09 | Chanco | </desc>
   </programme>
-  <programme start="20261212182727 -0300" stop="20261212195532 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 06 | </desc>
+  <programme start="20261213095102 -0300" stop="20261213105325 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 05 | Río Hurtado | </desc>
   </programme>
-  <programme start="20261212195533 -0300" stop="20261212203541 -0300" channel="1814.13go">
-    <title lang="es">Vecinos en conflicto</title>
-    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 11 | </desc>
+  <programme start="20261213105326 -0300" stop="20261213115301 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 06 | Diaguitas | </desc>
   </programme>
-  <programme start="20261212203542 -0300" stop="20261212223941 -0300" channel="1814.13go">
+  <programme start="20261213115301 -0300" stop="20261213130120 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 07 | Barrio Brasil | </desc>
+  </programme>
+  <programme start="20261213130120 -0300" stop="20261213135700 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
+  </programme>
+  <programme start="20261213135700 -0300" stop="20261213145950 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 04 | Renca | </desc>
+  </programme>
+  <programme start="20261213145950 -0300" stop="20261213155902 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 05 | Tobalaba | </desc>
+  </programme>
+  <programme start="20261213155902 -0300" stop="20261213165856 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 6 | Guanaqueros | </desc>
+  </programme>
+  <programme start="20261213165856 -0300" stop="20261213180120 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 07 | Barrio Brasil | </desc>
+  </programme>
+  <programme start="20261213180120 -0300" stop="20261213185700 -0300" channel="1793.13go">
+    <title lang="es">Probando el barrio</title>
+    <desc lang="es">Probando el Barrio | T2 | Capítulo 08 | Concón | </desc>
+  </programme>
+  <programme start="20261213185700 -0300" stop="20261213195829 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 05 | Río Hurtado | </desc>
+  </programme>
+  <programme start="20261213195829 -0300" stop="20261213205802 -0300" channel="1793.13go">
+    <title lang="es">Recomiendo Chile</title>
+    <desc lang="es">Recomiendo Chile | T14 | Capítulo 06 | Diaguitas | </desc>
+  </programme>
+  <programme start="20261212204830 -0300" stop="20261212223941 -0300" channel="1814.13go">
     <title lang="es">Mundos Opuestos</title>
     <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 116 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
   </programme>
@@ -341,33 +309,41 @@
     <title lang="es">Contra Viento y Marea</title>
     <desc lang="es">Contra viento y marea | Capítulo 03 | </desc>
   </programme>
-  <programme start="20261212082039 -0300" stop="20261212095841 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 01 | Ultimo Lugar de la Carretera Austral | </desc>
+  <programme start="20261213074146 -0300" stop="20261213091133 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 04 | </desc>
   </programme>
-  <programme start="20261212095841 -0300" stop="20261212113234 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que Hablan | Temporada | 14 | Capítulo 09 | </desc>
+  <programme start="20261213091133 -0300" stop="20261213103738 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 05 | </desc>
   </programme>
-  <programme start="20261212113234 -0300" stop="20261212130841 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que Hablan | Temporada | 14 | Capítulo 08 | </desc>
+  <programme start="20261213103738 -0300" stop="20261213120542 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 06 | </desc>
   </programme>
-  <programme start="20261212130841 -0300" stop="20261212144339 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que Hablan | Temporada 14 | Capítulo 07 | </desc>
+  <programme start="20261213120542 -0300" stop="20261213132700 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 07 | </desc>
   </programme>
-  <programme start="20261212144339 -0300" stop="20261212161813 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 06 | </desc>
+  <programme start="20261213132700 -0300" stop="20261213154146 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 03 | </desc>
   </programme>
-  <programme start="20261212161813 -0300" stop="20261212174755 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 05 | </desc>
+  <programme start="20261213154146 -0300" stop="20261213171133 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 04 | </desc>
   </programme>
-  <programme start="20261212174755 -0300" stop="20261212192513 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 04 | </desc>
+  <programme start="20261213171133 -0300" stop="20261213183738 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 05 | </desc>
+  </programme>
+  <programme start="20261213183738 -0300" stop="20261213200542 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 06 | </desc>
+  </programme>
+  <programme start="20261213200542 -0300" stop="20261213204550 -0300" channel="1814.13go">
+    <title lang="es">Vecinos en conflicto</title>
+    <desc lang="es">Vecinos en conflicto | 2013 | Capítulo 11 | </desc>
   </programme>
   <programme start="20261212192513 -0300" stop="20261212210228 -0300" channel="1828.13go">
     <title lang="es">Lugares que Hablan</title>
@@ -377,55 +353,35 @@
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares Que Hablan | T14 | Capítulo 02 | </desc>
   </programme>
-  <programme start="20261212082009 -0300" stop="20261212092434 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
+  <programme start="20261212223825 -0300" stop="20261213001627 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 01 | Ultimo Lugar de la Carretera Austral | </desc>
   </programme>
-  <programme start="20261212092434 -0300" stop="20261212101017 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Molotov | Viña 2004 | </desc>
+  <programme start="20261213001627 -0300" stop="20261213015020 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares que Hablan | Temporada | 14 | Capítulo 09 | </desc>
   </programme>
-  <programme start="20261212101018 -0300" stop="20261212105157 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">A-Teens | Viña 2000 | </desc>
+  <programme start="20261213015020 -0300" stop="20261213032627 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares que Hablan | Temporada | 14 | Capítulo 08 | </desc>
   </programme>
-  <programme start="20261212105158 -0300" stop="20261212121556 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
+  <programme start="20261213032627 -0300" stop="20261213050125 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares que Hablan | Temporada 14 | Capítulo 07 | </desc>
   </programme>
-  <programme start="20261212121556 -0300" stop="20261212132446 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
+  <programme start="20261213050125 -0300" stop="20261213063559 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 06 | </desc>
   </programme>
-  <programme start="20261212132447 -0300" stop="20261212141030 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Molotov | Viña 2004 | </desc>
+  <programme start="20261213063559 -0300" stop="20261213080541 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 05 | </desc>
   </programme>
-  <programme start="20261212141030 -0300" stop="20261212145209 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">A-Teens | Viña 2000 | </desc>
+  <programme start="20261213080541 -0300" stop="20261213094259 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 04 | </desc>
   </programme>
-  <programme start="20261212145210 -0300" stop="20261212161608 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
-  </programme>
-  <programme start="20261212161608 -0300" stop="20261212172458 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
-  </programme>
-  <programme start="20261212172459 -0300" stop="20261212181042 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Molotov | Viña 2004 | </desc>
-  </programme>
-  <programme start="20261212181043 -0300" stop="20261212185222 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">A-Teens | Viña 2000 | </desc>
-  </programme>
-  <programme start="20261212185222 -0300" stop="20261212201620 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
-  </programme>
-  <programme start="20261212201620 -0300" stop="20261212212510 -0300" channel="1844.13go">
+  <programme start="20261212202045 -0300" stop="20261212212510 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
     <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
   </programme>
@@ -470,6 +426,54 @@
     <desc lang="es">A-Teens | Viña 2000 | </desc>
   </programme>
   <programme start="20261213065259 -0300" stop="20261213081957 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213081957 -0300" stop="20261213092845 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213092845 -0300" stop="20261213101424 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Molotov | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213101424 -0300" stop="20261213105601 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">A-Teens | Viña 2000 | </desc>
+  </programme>
+  <programme start="20261213105601 -0300" stop="20261213121957 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213121957 -0300" stop="20261213132845 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213132845 -0300" stop="20261213141424 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Molotov | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213141424 -0300" stop="20261213145601 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">A-Teens | Viña 2000 | </desc>
+  </programme>
+  <programme start="20261213145601 -0300" stop="20261213161957 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213161957 -0300" stop="20261213172845 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Presentación Fito Páez | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213172845 -0300" stop="20261213181424 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Molotov | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261213181424 -0300" stop="20261213185601 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">A-Teens | Viña 2000 | </desc>
+  </programme>
+  <programme start="20261213185601 -0300" stop="20261213201957 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
     <desc lang="es">Presentación Juan Gabriel | Viña 2004 | </desc>
   </programme>
@@ -961,62 +965,6 @@
     <title lang="es">Venga Conmigo</title>
     <desc lang="es">Venga Conmigo | Temporada 1994 | Capítulo 20 | </desc>
   </programme>
-  <programme start="20261212084800 -0300" stop="20261212093700 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Craig tricks his friends; Chelsea lays into Austen.</desc>
-  </programme>
-  <programme start="20261212093700 -0300" stop="20261212102600 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">The guys rent an RV; Chelsea steps up her hair game.</desc>
-  </programme>
-  <programme start="20261212102600 -0300" stop="20261212111500 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">The guys go to Nashville, Tenn.; Patricia hosts a dinner.</desc>
-  </programme>
-  <programme start="20261212111500 -0300" stop="20261212120400 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Shep adjusts to life with his new puppy, Little Craig.</desc>
-  </programme>
-  <programme start="20261212120400 -0300" stop="20261212125300 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Eliza hosts the gang for a day of skeet shooting.</desc>
-  </programme>
-  <programme start="20261212125300 -0300" stop="20261212134200 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">The ski trip to Colorado gets off to a rocky start.</desc>
-  </programme>
-  <programme start="20261212134200 -0300" stop="20261212143100 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Tensions arise during a cannabis-infused dinner.</desc>
-  </programme>
-  <programme start="20261212143100 -0300" stop="20261212152000 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Madison repeats a rumor that throws Shep under the bus.</desc>
-  </programme>
-  <programme start="20261212152000 -0300" stop="20261212160900 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Eliza invites Ashley to a fox hunt; Ashley and Kathryn meet.</desc>
-  </programme>
-  <programme start="20261212160900 -0300" stop="20261212171100 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Ashley considers crashing Miss Patricia&apos;s event.</desc>
-  </programme>
-  <programme start="20261212171100 -0300" stop="20261212180000 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Austen and Madison&apos;s bond; Kathryn reveals a bit of gossip.</desc>
-  </programme>
-  <programme start="20261212180000 -0300" stop="20261212184900 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Shep spreads gossip; Leva comes to Cameran&apos;s defense.</desc>
-  </programme>
-  <programme start="20261212184900 -0300" stop="20261212193800 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Leva hosts a Persian dinner; John doesn&apos;t honor bro-code.</desc>
-  </programme>
-  <programme start="20261212193800 -0300" stop="20261212202800 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">The guys prepare for Patricia&apos;s annual dinner party.</desc>
-  </programme>
   <programme start="20261212202800 -0300" stop="20261212211700 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">People of Charleston come to grips with the new normal.</desc>
@@ -1077,41 +1025,71 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Naomie divulges her new love interest to Leva and Austen.</desc>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="bravo.eastCoast">
+  <programme start="20261213090900 -0300" stop="20261213095800 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Craig demands apologies; Olivia wrestles with her feelings.</desc>
+  </programme>
+  <programme start="20261213095800 -0300" stop="20261213104700 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The holiday season is off to a rocky start.</desc>
+  </programme>
+  <programme start="20261213104700 -0300" stop="20261213113600 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Patricia invites the guys over for a gentlemen&apos;s dinner.</desc>
+  </programme>
+  <programme start="20261213113600 -0300" stop="20261213122500 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep tries to right his wrongs from Auldbrass.</desc>
+  </programme>
+  <programme start="20261213122500 -0300" stop="20261213131400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Naomie leans on her friends when Craig lashes out.</desc>
+  </programme>
+  <programme start="20261213131400 -0300" stop="20261213140300 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Craig prepares for the gala; Shep reflects on his actions.</desc>
+  </programme>
+  <programme start="20261213140300 -0300" stop="20261213150500 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The Charmers celebrate Madison&apos;s marriage.</desc>
+  </programme>
+  <programme start="20261213150500 -0300" stop="20261213155400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Aftermath of accusations spilled at Madison&apos;s wedding party.</desc>
+  </programme>
+  <programme start="20261213155400 -0300" stop="20261213164300 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The girls decide Taylor needs a Southern soirée.</desc>
+  </programme>
+  <programme start="20261213164300 -0300" stop="20261213173200 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Taylor brings the group together for her big work event.</desc>
+  </programme>
+  <programme start="20261213173200 -0300" stop="20261213182100 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Olivia learns what really happened with Austen.</desc>
+  </programme>
+  <programme start="20261213182100 -0300" stop="20261213191000 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The drama comes to a halt when a tragedy occurs.</desc>
+  </programme>
+  <programme start="20261213191000 -0300" stop="20261213195900 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Olivia and Rod&apos;s romance continues to blossom.</desc>
+  </programme>
+  <programme start="20261213195900 -0300" stop="20261213204800 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Visiting Shep&apos;s family home in the North Carolina mountains.</desc>
+  </programme>
+  <programme start="20261213204800 -0300" stop="20261213215000 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Olivia and Taylor crash the guys&apos; mountain getaway.</desc>
+  </programme>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="bravo.eastCoast">
     <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="bravo.westCoast">
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="bravo.westCoast">
     <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212014946 -0300" stop="20261212041934 -0300" channel="entchannel.40media">
-    <title lang="es">Perdida</title>
-    <desc lang="es">El día de su quinto aniversario de boda, Nick Dunne informa de que su esposa Amy ha desaparecido misteriosamente. Pronto la presión policial y mediática hace que el retrato de felicidad doméstica que ofrece Nick empiece a tambalearse. Además, su extraña conducta lo convierte e...</desc>
-    <category lang="es">Misterio</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/0050771398d99f103e70b78a1dfa8fad?w=400" />
-  </programme>
-  <programme start="20261212041934 -0300" stop="20261212065957 -0300" channel="entchannel.40media">
-    <title lang="es">Tiempos Violentos</title>
-    <desc lang="es">Jules y Vincent, dos asesinos a sueldo con muy pocas luces, trabajan para Marsellus Wallace. Vincent le confiesa a Jules que Marsellus le ha pedido que cuide de Mia, su mujer. Jules le recomienda prudencia porque es muy peligroso sobrepasarse con la novia del jefe. Cuando lleg...</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/463bdfc998129aefb505835d4ef3ab33?w=400" />
-  </programme>
-  <programme start="20261212065957 -0300" stop="20261212084256 -0300" channel="entchannel.40media">
-    <title lang="es">Rápido y furioso: Reto Tokio</title>
-    <desc lang="es">Shaun Boswell es un chico que no acaba de encajar en ningún grupo. En el instituto es un solitario, su única conexión con el mundo de indiferencia que le rodea es a través de las carreras ilegales, lo que no le ha convertido en el chico favorito de la policía. Cuando amenazan...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/1c3c06b0c473128b3cca4c07344fda84?w=400" />
-  </programme>
-  <programme start="20261212084256 -0300" stop="20261212113033 -0300" channel="entchannel.40media">
-    <title lang="es">Misión: Imposible - La sentencia final</title>
-    <desc lang="es">La Entidad, la IA experimental que se ha convertido en el villano de la historia, sigue activa y cuenta con el apoyo del malvado Gabriel en el mundo de los cárnicos. Por suerte, Ethan y su equipo tienen la llave que les podría dar el control de la Entidad, algo que les obligar...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c0ed7b3775ec18202df65dc65b24e828?w=400" />
-  </programme>
-  <programme start="20261212113033 -0300" stop="20261212135956 -0300" channel="entchannel.40media">
-    <title lang="es">Harry Potter y el misterio del príncipe</title>
-    <desc lang="es">A pesar de la oscuridad que Lord Voldemort entrelaza el mundo muggle y el mágico, Hogwarts continúa adelante. Mientras está en una misión por orden de el director Dumbledore, Harry obtiene un viejo libro de posiciones de el &quot;Príncipe Mestizo&quot;.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e02e19a86c3c5e22068007f88e71dad0?w=400" />
   </programme>
   <programme start="20261212135956 -0300" stop="20261212161344 -0300" channel="entchannel.40media">
     <title lang="es">Avengers: Los Vengadores</title>
@@ -1715,76 +1693,6 @@
     <desc lang="es">Bart y Milhouse compran en el minisupermercado un Squishee solo de jarabe. La cantidad de azúcar que contenía les hace hacer locuras y Bart se une a los Exploradores Júnior, una organización de Boy-Scouts.</desc>
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/25ddfd781b86ae9702a44daf82509613?w=400" />
-  </programme>
-  <programme start="20261212014832 -0300" stop="20261212034756 -0300" channel="entclassic.40media">
-    <title lang="es">Las brujas de Eastwick</title>
-    <desc lang="es">En la pequeña y tranquila población de Eastwick, Nueva Inglaterra, viven Jane, Sukie y Alexandra, tres modernas y aburridas mujeres. Hartas de esperar al hombre capaz de satisfacerlas, una noche de lluvia se reúnen, e inocentemente, invocan al hombre perfecto. Pronto las tres...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5a6cd5ff2a5615d2474ec8b3f49c6def?w=400" />
-  </programme>
-  <programme start="20261212034756 -0300" stop="20261212060302 -0300" channel="entclassic.40media">
-    <title lang="es">La roca</title>
-    <desc lang="es">Un grupo de soldados renegados roba un arma química y toma la antigua cárcel de Alcatraz con 81 turistas como rehenes. Su líder, pide 100 millones de dólares para entregárselos a las familias de los soldados muertos en operaciones secretas. Un equipo de élite y un recluso, que...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/35292d9c90fcd3d03909d657fa801c6c?w=400" />
-  </programme>
-  <programme start="20261212060302 -0300" stop="20261212074512 -0300" channel="entclassic.40media">
-    <title lang="es">Laberinto</title>
-    <desc lang="es">Cuento sobre la búsqueda de una chica por su hermano menor que está atrapado en el reino místico de un rey de duendes.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f10ab97c938cbdb7f33067f7e8e6bb5d?w=400" />
-  </programme>
-  <programme start="20261212074512 -0300" stop="20261212085953 -0300" channel="entclassic.40media">
-    <title lang="es">El cadáver de la novia</title>
-    <desc lang="es">Cuando un tímido novio practica sus votos matrimoniales en presencia inadvertida de una joven fallecida, ella se levanta de la tumba asumiendo que se ha casado con ella.</desc>
-    <category lang="es">Romance</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/24d34e73ae6633a4e11514fa34857f10?w=400" />
-  </programme>
-  <programme start="20261212085953 -0300" stop="20261212093115 -0300" channel="entclassic.40media">
-    <title lang="es">El Chavo</title>
-    <sub-title lang="es">El perico</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/626597a056b55d7005ca0c91303c016d?w=400" />
-  </programme>
-  <programme start="20261212093115 -0300" stop="20261212100113 -0300" channel="entclassic.40media">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">Una momia bastante egipcia</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6467978e16517a1ea3423120eb0aa955?w=400" />
-  </programme>
-  <programme start="20261212100113 -0300" stop="20261212103028 -0300" channel="entclassic.40media">
-    <title lang="es">Dinosaurios</title>
-    <sub-title lang="es">Giorgie debe morir</sub-title>
-    <desc lang="es">Cuando Earl se disfraza de Georgie, un hipopótamo naranja que es el último grito en la televisión infantil, pero al mismo tiempo la pesadilla de los padres, para hacer un show a Peque, Earl es arrestado por violación de copyright.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/250d97b5b6ac5cb59950e5fd672a8140?w=400" />
-  </programme>
-  <programme start="20261212103028 -0300" stop="20261212110033 -0300" channel="entclassic.40media">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Nena, puedes conducir mi auto</sub-title>
-    <desc lang="es">ALF buys a car for Lynn after the family car continues to be unreliable.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/08366f60cffc1740d98b9f39af2d506a?w=400" />
-  </programme>
-  <programme start="20261212110033 -0300" stop="20261212113103 -0300" channel="entclassic.40media">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">Invitación a la muerte</sub-title>
-    <desc lang="es">El Gobernador sufre un accidente y es llevado a la hacienda De La Vega para su reposo. Sin embargo todos creen que fue un atentado perpetrado por los rebeldes.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c81539a7a068c086448dc72d6ba99328?w=400" />
-  </programme>
-  <programme start="20261212113103 -0300" stop="20261212115939 -0300" channel="entclassic.40media">
-    <title lang="es">La Niñera</title>
-    <sub-title lang="es">El programa de Rosie</sub-title>
-    <desc lang="es">Fran va a ver &quot;The Rosie O&apos;Donnell Show&quot;, cuando Rosie la escoge en la tribuna, Fran es un éxito tal que se pone un segmento semanal en el programa (que conduce a CC de ser agente de Fran). Mientras Fran está descuidando sus funciones en la casa que hace que Maxwell haga cosas...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/464a6ae59de4be6b37afdbf10b988854?w=400" />
-  </programme>
-  <programme start="20261212115939 -0300" stop="20261212134112 -0300" channel="entclassic.40media">
-    <title lang="es">Rocky III</title>
-    <desc lang="es">Ahora el campeón del mundo, Rocky Balboa vive en el lujo y sólo lucha contra opositores que no plantean ninguna amenaza para él en el anillo, hasta que Clubber Lang le desafíe a un encuentro. Después de tomar una palpitación de Lang, el campeón humillado da vuelta al antiguo C...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3f786a411a95752a0562c7fbb60c61b3?w=400" />
   </programme>
   <programme start="20261212134112 -0300" stop="20261212152142 -0300" channel="entclassic.40media">
     <title lang="es">Rescate en el barrio Chino</title>
@@ -2443,90 +2351,6 @@
     <desc lang="es">Un aventurero imprudente y un grupo de exploradores desentierran accidentalmente una antigua maldición egipcia. Ahora, deben luchar contra la resucitada momia del sacerdote Imhotep, que busca recuperar su poder y venganza sobre el mundo moderno.</desc>
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d158dafd0f61275048ba54776d7224f1?w=400" />
-  </programme>
-  <programme start="20261212014832 -0300" stop="20261212034633 -0300" channel="entcomedy.40media">
-    <title lang="es">Pánico y locura en Las Vegas</title>
-    <desc lang="es">Raoul Duke y su abogado, el Dr. Gonzo, conducen un descapotable rojo a través del desierto de Mojave hasta Las Vegas con una maleta llena de drogas para cubrir una carrera de motos. A medida que su consumo de drogas aumenta a un ritmo alarmante, el dúo drogado destroza su habi...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/2170309dd2f7a62cf5e1810c204f7763?w=400" />
-  </programme>
-  <programme start="20261212034633 -0300" stop="20261212055846 -0300" channel="entcomedy.40media">
-    <title lang="es">Deadpool 2</title>
-    <desc lang="es">El mercenario mutante malhablado Wade Wilson (alias Deadpool), reúne a un equipo de mutantes para proteger a un joven con habilidades sobrenaturales del brutal cyborg Cable, que viaja a través del tiempo.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/183cd8efd86acdb2fdb614ddb34569a4?w=400" />
-  </programme>
-  <programme start="20261212055846 -0300" stop="20261212072321 -0300" channel="entcomedy.40media">
-    <title lang="es">Madagascar</title>
-    <desc lang="es">Cuatro amigos animales prueban la vida salvaje cuando, luego de escapar de su cautiverio en el zoológico de Central Park, van a parar a la orilla de la isla de Madagascar.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/132bbd9e295ffb36caee499df8ec1197?w=400" />
-  </programme>
-  <programme start="20261212072321 -0300" stop="20261212090004 -0300" channel="entcomedy.40media">
-    <title lang="es">Encanto</title>
-    <desc lang="es">Encanto relata la historia de una familia extraordinaria; los Madrigal, quienes viven escondidos en las montañas de Colombia, en una casa mágica, un pueblo vibrante y en un lugar maravilloso llamado Encanto. La magia del Encanto ha bendecido a cada niño de la familia con un do...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/49d8a1847dc0508931f59568f1e806d1?w=400" />
-  </programme>
-  <programme start="20261212090004 -0300" stop="20261212093008 -0300" channel="entcomedy.40media">
-    <title lang="es">Dinosaurios</title>
-    <sub-title lang="es">Giorgie debe morir</sub-title>
-    <desc lang="es">Cuando Earl se disfraza de Georgie, un hipopótamo naranja que es el último grito en la televisión infantil, pero al mismo tiempo la pesadilla de los padres, para hacer un show a Peque, Earl es arrestado por violación de copyright.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/250d97b5b6ac5cb59950e5fd672a8140?w=400" />
-  </programme>
-  <programme start="20261212093008 -0300" stop="20261212100000 -0300" channel="entcomedy.40media">
-    <title lang="es">La Niñera</title>
-    <sub-title lang="es">El programa de Rosie</sub-title>
-    <desc lang="es">Fran va a ver &quot;The Rosie O&apos;Donnell Show&quot;, cuando Rosie la escoge en la tribuna, Fran es un éxito tal que se pone un segmento semanal en el programa (que conduce a CC de ser agente de Fran). Mientras Fran está descuidando sus funciones en la casa que hace que Maxwell haga cosas...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/464a6ae59de4be6b37afdbf10b988854?w=400" />
-  </programme>
-  <programme start="20261212100000 -0300" stop="20261212103059 -0300" channel="entcomedy.40media">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">Una momia bastante egipcia</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6467978e16517a1ea3423120eb0aa955?w=400" />
-  </programme>
-  <programme start="20261212103059 -0300" stop="20261212110152 -0300" channel="entcomedy.40media">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Nena, puedes conducir mi auto</sub-title>
-    <desc lang="es">ALF buys a car for Lynn after the family car continues to be unreliable.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/08366f60cffc1740d98b9f39af2d506a?w=400" />
-  </programme>
-  <programme start="20261212110152 -0300" stop="20261212113110 -0300" channel="entcomedy.40media">
-    <title lang="es">Malcolm el de en Medio</title>
-    <sub-title lang="es">Lois contra el mal</sub-title>
-    <desc lang="es">Lois es despedida de su trabajo en la tienda de abarrotes después que Dewey se robara una botella de licor de $150 dolares, esto lleva a la familia a una crisis económica... Por esta razón los niños de la escuela creen que la familia de Malcolm es pobre y les dan comida enlata...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/74fe645c89c272d06d31e12b550515e0?w=400" />
-  </programme>
-  <programme start="20261212113110 -0300" stop="20261212120004 -0300" channel="entcomedy.40media">
-    <title lang="es">Friends</title>
-    <sub-title lang="es">Rachel renuncia</sub-title>
-    <desc lang="es">Rachel renuncia a su trabajo después de que Gunther le dice que tiene que volver a capacitarse.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/5c6ab3d0359cbea61812a74851d35e47?w=400" />
-  </programme>
-  <programme start="20261212120004 -0300" stop="20261212123038 -0300" channel="entcomedy.40media">
-    <title lang="es">El Chavo</title>
-    <sub-title lang="es">El perico</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/626597a056b55d7005ca0c91303c016d?w=400" />
-  </programme>
-  <programme start="20261212123038 -0300" stop="20261212125955 -0300" channel="entcomedy.40media">
-    <title lang="es">Los Simpson</title>
-    <sub-title lang="es">Especial Simpson de Noche de Brujas III</sub-title>
-    <desc lang="es">La familia da una fiesta de Halloween en la que se cuentan tres historias de terror: - El payaso sin piedad: Bart recibe, como regalo de cumpleaños, un muñeco de Krusty que habla. Pero el muñeco se torna maligno. - King Homero: Adaptación al modo Simpson de la popular historia...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cf36b8fe62b71d597b0282116925607c?w=400" />
-  </programme>
-  <programme start="20261212125955 -0300" stop="20261212142915 -0300" channel="entcomedy.40media">
-    <title lang="es">Los Minions</title>
-    <desc lang="es">La historia de Los Minions se remonta al principio de los tiempos. Empezaron siendo organismos amarillos unicelulares que evolucionaron a través del tiempo, poniéndose siempre al servicio de los amos más despreciables. Ante su incapacidad para mantener a esos amos – desde el T...</desc>
-    <category lang="es">Familia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a0c915aa595b9ae442a2768a8dc64565?w=400" />
   </programme>
   <programme start="20261212142915 -0300" stop="20261212160341 -0300" channel="entcomedy.40media">
     <title lang="es">Beetlejuice Beetlejuice</title>
@@ -3315,42 +3139,6 @@
     <category lang="es">Serie</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/d6bb68c94d10bc037245b07f8259a496?w=400" />
   </programme>
-  <programme start="20261212005923 -0300" stop="20261212023913 -0300" channel="entextreme.40media">
-    <title lang="es">Después de Hora</title>
-    <desc lang="es">Al finalizar su jornada laboral, un solitario empleado de una compañía de informática (Griffin Dunne) se ve envuelto en una serie de extrañas circunstancias que le llevan a uno de los peores barrios de Nueva York. Allí, vivirá una interminable y alocada noche…</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/8767ecaa68745cfb925c5d6164aa952a?w=400" />
-  </programme>
-  <programme start="20261212023913 -0300" stop="20261212041617 -0300" channel="entextreme.40media">
-    <title lang="es">Londres bajo fuego</title>
-    <desc lang="es">En un mundo gobernado por la injusticia y el caos, aparece la figura del Presidente de los Estados Unidos que junto a su portavoz Trumbull, liderarán una lucha interna por las libertades de todos los americanos. Sin embargo, se producirá un intento de derrocamiento por parte d...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7496f0d4541ee85a02f207693d64a130?w=400" />
-  </programme>
-  <programme start="20261212041617 -0300" stop="20261212055915 -0300" channel="entextreme.40media">
-    <title lang="es">Juegos de adultos</title>
-    <desc lang="es">Durante una cena conjunta en el restaurante, los vecinos ofrecen intercambiar esposas por una noche. Fue una broma, pero solo al principio.</desc>
-    <category lang="es">Suspense</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/9823464a8fb7ab6906d5f34c312e71e5?w=400" />
-  </programme>
-  <programme start="20261212055915 -0300" stop="20261212080027 -0300" channel="entextreme.40media">
-    <title lang="es">El hombre araña</title>
-    <desc lang="es">Cuando es mordido por una araña genéticamente modificada, un estudiante de secundaria nerd, tímido y torpe, adquiere habilidades parecidas a las de una araña que eventualmente debe usar para luchar contra el mal como un superhéroe después de que la tragedia cae sobre su familia.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/4bf4c5d7d6dc055056652a8d16309003?w=400" />
-  </programme>
-  <programme start="20261212080027 -0300" stop="20261212104435 -0300" channel="entextreme.40media">
-    <title lang="es">Piratas del Caribe 3: En el Fin del Mundo</title>
-    <desc lang="es">Tras la muerte del capitán Jack Sparrow en el fondo del mar a manos de Davy Jones, Will Turner, Elizabeth Swann y el capitán Barbossa emprenden un viaje a los confines de la tierra para rescatarlo. Mientras la Compañía Británica de las Indias Orientales afianza su dominio sobr...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6cf2e87a5f54b9ffcb3d0969ad03f780?w=400" />
-  </programme>
-  <programme start="20261212104435 -0300" stop="20261212122118 -0300" channel="entextreme.40media">
-    <title lang="es">Soy Leyenda</title>
-    <desc lang="es">Año 2012. Robert Neville es el último hombre vivo que hay sobre la Tierra, pero no está solo. Los demás seres humanos se han convertido en unos mutantes nocturnos llamados “Darkseekers” y todos ansían beber su sangre. Durante el día vive en estado de alerta, como un cazador, y...</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/edbe92e22c67a1536c3a15272483b263?w=400" />
-  </programme>
   <programme start="20261212122118 -0300" stop="20261212142918 -0300" channel="entextreme.40media">
     <title lang="es">Spider-Man: De regreso a casa</title>
     <desc lang="es">Peter Parker comienza a experimentar su recién descubierta identidad como el superhéroe Spider-Man (El Hombre Araña). Después de la experiencia vivida con los Vengadores, Peter regresa a casa, donde vive con su tía. Bajo la atenta mirada de su mentor Tony Stark, Peter intenta...</desc>
@@ -3788,90 +3576,6 @@
     <desc lang="es">Año 2012. Robert Neville es el último hombre vivo que hay sobre la Tierra, pero no está solo. Los demás seres humanos se han convertido en unos mutantes nocturnos llamados “Darkseekers” y todos ansían beber su sangre. Durante el día vive en estado de alerta, como un cazador, y...</desc>
     <category lang="es">Drama</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/edbe92e22c67a1536c3a15272483b263?w=400" />
-  </programme>
-  <programme start="20261212014104 -0300" stop="20261212031757 -0300" channel="entfamily.40media">
-    <title lang="es">Enredados</title>
-    <desc lang="es">La mágica Rapunzel de pelo largo ha pasado toda su vida en una torre, pero ahora que un ladrón fugitivo se ha topado con ella, está a punto de descubrir el mundo por primera vez, y quién es realmente.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/359a64982cc685a9dd8628eb3316196c?w=400" />
-  </programme>
-  <programme start="20261212031757 -0300" stop="20261212045708 -0300" channel="entfamily.40media">
-    <title lang="es">Toy Story 3</title>
-    <desc lang="es">Los juguetes son entregados por error a una guardería en lugar del ático justo antes de que Andy se vaya a la universidad, y depende de Woody convencer a los otros juguetes de que no fueron abandonados y volver a casa.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/68f511978fd2d3fba78013e35c71e1d3?w=400" />
-  </programme>
-  <programme start="20261212045708 -0300" stop="20261212063059 -0300" channel="entfamily.40media">
-    <title lang="es">Bichos: Una Aventura en Miniatura</title>
-    <desc lang="es">Un viaje al diminuto mundo de los bichos, pero en dimensión de tamaño natural y aventuras que se encuentran en cada hoja de árbol. Flik, una hormiga muy ingeniosa que lucha por la libertad de los bichos del mundo, contrata a bichos guerreros para defender su colonia de un grup...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/20e3808a24cf35ef32407e135c0ca22c?w=400" />
-  </programme>
-  <programme start="20261212063059 -0300" stop="20261212080042 -0300" channel="entfamily.40media">
-    <title lang="es">Monsters, Inc.</title>
-    <desc lang="es">Para alimentar la ciudad, los monstruos tienen que asustar a los niños para que griten. Sin embargo, los niños son tóxicos para los monstruos, y después de que un niño pasa, dos monstruos se dan cuenta de que las cosas pueden no ser lo que ellos piensan.</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/db2ba761c200fee3593ee8ab2acd617d?w=400" />
-  </programme>
-  <programme start="20261212080042 -0300" stop="20261212103004 -0300" channel="entfamily.40media">
-    <title lang="es">Harry Potter y la piedra filosofal</title>
-    <desc lang="es">Al cumplir los once años, Harry Potter descubre que es un mago y que es hijo de dos destacados hechiceros. Mientras estudia en la escuela Hogwarts de Magia y Hechicería, poco a poco descubre más la verdad sobre la muerte de sus padres hechiceros.</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/37fdc45185ffdf23c9bc16e22668559b?w=400" />
-  </programme>
-  <programme start="20261212103004 -0300" stop="20261212110018 -0300" channel="entfamily.40media">
-    <title lang="es">Henry Monstruito</title>
-    <sub-title lang="es">La nube grr / El día de la monstruo mamá</sub-title>
-    <desc lang="es">Henry está deseando jugar con sus amigos y no va a permitir que tener un mal día pueda con él. Es el Día de la Mamá en Villa Rugido y los hijos de Momá buscan un regalo especial.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a21eb3412ec9f0603c8421f362c72f50?w=400" />
-  </programme>
-  <programme start="20261212110018 -0300" stop="20261212113031 -0300" channel="entfamily.40media">
-    <title lang="es">Los Imaginadores</title>
-    <sub-title lang="es">Imagination Movers_S02E07_A Fairy Tale Ending</sub-title>
-    <desc lang="es">The Movers must convince Cinderella to return home so she can have a happy, fairy tale ending.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/channels/ent-family/branding/fallback-a03206093374.png" />
-  </programme>
-  <programme start="20261212113031 -0300" stop="20261212120005 -0300" channel="entfamily.40media">
-    <title lang="es">Es Pony</title>
-    <sub-title lang="es">Episodio 16</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a1609165d21f5c8e03f9ab78c269caa5?w=400" />
-  </programme>
-  <programme start="20261212120005 -0300" stop="20261212123001 -0300" channel="entfamily.40media">
-    <title lang="es">El Chapulín Colorado</title>
-    <sub-title lang="es">El hombre invisible es tan antipático que nadie lo puede ver</sub-title>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fcde2dc4c5eb36a354de504533cdfd43?w=400" />
-  </programme>
-  <programme start="20261212123001 -0300" stop="20261212130018 -0300" channel="entfamily.40media">
-    <title lang="es">ALF</title>
-    <sub-title lang="es">Pennsylvania 6 a 5000</sub-title>
-    <desc lang="es">ALF, having lost his planet in an explosion, becomes very concerned about earth&apos;s nuclear proliferation. He uses Willie&apos;s short wave radio to contact the President of the United States aboard Air Force One - to the great displeasu...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/90902f7651f3135c450add0d1e600ad6?w=400" />
-  </programme>
-  <programme start="20261212130018 -0300" stop="20261212133155 -0300" channel="entfamily.40media">
-    <title lang="es">Dinosaurios</title>
-    <sub-title lang="es">Soltero... Con Hijos</sub-title>
-    <desc lang="es">Después de conocer a la nueva vecina Mónica, Fran descubre que los dinosaurios tienen que renovar sus licencias de matrimonio después de un cierto tiempo... y luego se da cuenta de que su matrimonio con Earl es técnicamente inválido. Lo cual está bien, hasta que se da cuenta d...</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/42e6a4495b3f04ac897b3d9ca495368f?w=400" />
-  </programme>
-  <programme start="20261212133155 -0300" stop="20261212140018 -0300" channel="entfamily.40media">
-    <title lang="es">El Zorro</title>
-    <sub-title lang="es">El sargento se enfurece</sub-title>
-    <desc lang="es">Una epidemia de sarampión azota a Los Ángeles dejando a muchas personas en cuarentena. Cuando un precioso cáliz llega al pueblo, el ayudante del cura intentará robarlo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/c750f127f922ff0bafa380cf3ccf5d1c?w=400" />
-  </programme>
-  <programme start="20261212140018 -0300" stop="20261212142959 -0300" channel="entfamily.40media">
-    <title lang="es">El Chavo</title>
-    <sub-title lang="es">El pollo asado</sub-title>
-    <desc lang="es">Doña Clotilde prepara un pollo asado para Don Ramón y lo deja en la ventana para enfriarlo. La Chilindrina quiere tomarlo &quot;prestado&quot; y le pide ayuda al Chavo.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b13dc354c44379bb6ab3710d262fc964?w=400" />
   </programme>
   <programme start="20261212142959 -0300" stop="20261212155821 -0300" channel="entfamily.40media">
     <title lang="es">Monster house: La casa de los sustos</title>
@@ -4626,42 +4330,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fd5a4c78d6a4bf24e37bcdd3ce8ab62e?w=400" />
   </programme>
-  <programme start="20261212014528 -0300" stop="20261212031008 -0300" channel="entmovies.40media">
-    <title lang="es">Idiocracia</title>
-    <desc lang="es">Tras un experimento militar fallido, el oficial Joe Bawers y la prostituta Rita despiertan quinientos años adelante en el futuro, en un mundo distópico en el que la selección natural ha favorecido a los más idiotas, debido a que se reproducen más. Esto ha resultado en una huma...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/13640cc93865e763cfdaac0943759ad3?w=400" />
-  </programme>
-  <programme start="20261212031008 -0300" stop="20261212055955 -0300" channel="entmovies.40media">
-    <title lang="es">Gladiador</title>
-    <desc lang="es">En el año 180, el Imperio Romano domina todo el mundo conocido. Tras una gran victoria sobre los bárbaros del norte, el anciano emperador Marco Aurelio decide transferir el poder a Máximo, bravo general de sus ejércitos y hombre de inquebrantable lealtad al imperio. Pero su hi...</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/619ba9eb2a3ebedea84409708113ed43?w=400" />
-  </programme>
-  <programme start="20261212055955 -0300" stop="20261212075238 -0300" channel="entmovies.40media">
-    <title lang="es">Charlie y La Fábrica de Chocolate</title>
-    <desc lang="es">Charlie Bucket un niño muy bueno de una familia muy pobre, gana un concurso, junto a otros cuatro niños de diferentes partes del mundo, para disfrutar de una visita durante todo un día a la gigantesca fábrica de chocolate dirigida por el excéntrico Willy Wonka (Johnny Depp) y...</desc>
-    <category lang="es">Aventura</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6943cd2c8d973c659f06f2050be0892c?w=400" />
-  </programme>
-  <programme start="20261212075238 -0300" stop="20261212100010 -0300" channel="entmovies.40media">
-    <title lang="es">X-Men: Días del futuro pasado</title>
-    <desc lang="es">Los X-Men originales unen fuerzas y envían a Wolverine al pasado en un intento desesperado de cambiar la historia y prevenir un evento que desemboca en la perdición tanto para humanos como para mutantes.</desc>
-    <category lang="es">Acción</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/77167583c5ade32192fbc2f01fc30207?w=400" />
-  </programme>
-  <programme start="20261212100010 -0300" stop="20261212112908 -0300" channel="entmovies.40media">
-    <title lang="es">Robots</title>
-    <desc lang="es">Rodney Hojalata es un joven y genial inventor que sueña con hacer del mundo un lugar mejor. Cappy es una atractiva ejecutiva robot de la que Rodney se queda prendado al instante. Ratchet es el tirano corporativo; y luego está el Gran Soldador, un magistral inventor que ha perd...</desc>
-    <category lang="es">Animación</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/186d86829dd16a39eafb91b2debe35f8?w=400" />
-  </programme>
-  <programme start="20261212112908 -0300" stop="20261212134736 -0300" channel="entmovies.40media">
-    <title lang="es">El Planeta de Los Simios 3: La Guerra</title>
-    <desc lang="es">Después de que los simios sufren pérdidas inimaginables, César lucha con sus oscuros instintos y comienza su propia búsqueda mítica para vengar a los de su especie.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/7cecf2d7c07d7d9642faae23093f8285?w=400" />
-  </programme>
   <programme start="20261212134736 -0300" stop="20261212151422 -0300" channel="entmovies.40media">
     <title lang="es">Mi villano favorito 3</title>
     <desc lang="es">Nuevas aventuras de Gru, Lucy, sus adorables hijas Margo, Edith y Agnes y por supuesto los Minions. En esta ocasión veremos como el gemelo de Gru, desparecido hace muchísimos años, emerge, lo que ocasionará una enorme rivalidad entre hermanos. Además, aparecerá en escena un nu...</desc>
@@ -5124,38 +4792,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/b3e698cf69307b15ce924b9588ca3c39?w=400" />
   </programme>
-  <programme start="20261212090000 -0300" stop="20261212110000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A man convicted of murdering a woman tells his story.</desc>
-  </programme>
-  <programme start="20261212110000 -0300" stop="20261212130000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A mother mysteriously vanishes from her parents&apos; home.</desc>
-  </programme>
-  <programme start="20261212130000 -0300" stop="20261212133000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">NBC Nightly News With Tom Llamas</title>
-    <desc lang="en">The latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
-  </programme>
-  <programme start="20261212133000 -0300" stop="20261212150000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Saturday Today</title>
-    <desc lang="en">Interviews, stories and reviews intended to inform, entertain, inspire and set the day&apos;s agenda.</desc>
-  </programme>
-  <programme start="20261212150000 -0300" stop="20261212160000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A college student is found dead after a party.</desc>
-  </programme>
-  <programme start="20261212160000 -0300" stop="20261212170000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A college senior is shot and killed in a public park.</desc>
-  </programme>
-  <programme start="20261212170000 -0300" stop="20261212180000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A Georgia father accused of murdering his ex-wife.</desc>
-  </programme>
-  <programme start="20261212180000 -0300" stop="20261212200000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A dancer is murdered in her Virginia home.</desc>
-  </programme>
   <programme start="20261212200000 -0300" stop="20261212220000 -0300" channel="nbc-news.eastCoast">
     <title lang="en">Dateline NBC</title>
     <desc lang="en">The investigation into a Colorado woman&apos;s disappearance.</desc>
@@ -5196,15 +4832,41 @@
     <title lang="en">Dateline NBC</title>
     <desc lang="en">The investigation into a Washington businessman&apos;s death.</desc>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261212120000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">The Dan Patrick Show</title>
-    <desc lang="en">Interviews and discussions with some of the biggest stars in sports and entertainment.</desc>
+  <programme start="20261213090000 -0300" stop="20261213110000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Details from Amber Frey, who helped uncover the truth.</desc>
   </programme>
-  <programme start="20261212120000 -0300" stop="20261212150000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">College Football</title>
+  <programme start="20261213110000 -0300" stop="20261213130000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Cara Ryan shoots her ex-husband after being threatened.</desc>
   </programme>
-  <programme start="20261212150000 -0300" stop="20261212183000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">College Football</title>
+  <programme start="20261213130000 -0300" stop="20261213140000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Sunday Today With Willie Geist</title>
+    <desc lang="en">Sharp conversational coverage of the news, along with profiles of people shaping American culture.</desc>
+  </programme>
+  <programme start="20261213140000 -0300" stop="20261213150000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Meet the Press</title>
+    <desc lang="en">Steve Kornacki; Rahm Emanuel; Thom Tillis; John Kennedy.</desc>
+  </programme>
+  <programme start="20261213150000 -0300" stop="20261213160000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Meet the Press</title>
+    <desc lang="en">Steve Kornacki; Rahm Emanuel; Thom Tillis; John Kennedy.</desc>
+  </programme>
+  <programme start="20261213160000 -0300" stop="20261213180000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline Saturday Night Mystery</title>
+    <desc lang="en">The award winning newsmagazine is classic story-telling at its best, covering an array of stories that range from mysteries and breaking news, to hidden-camera investigations and documentaries.</desc>
+  </programme>
+  <programme start="20261213180000 -0300" stop="20261213190000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Near death, a San Diego woman arrives at an emergency room.</desc>
+  </programme>
+  <programme start="20261213190000 -0300" stop="20261213200000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A college senior is shot and killed in a public park.</desc>
+  </programme>
+  <programme start="20261213200000 -0300" stop="20261213220000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">People close to the &quot;pizza bomber&quot; case speak out.</desc>
   </programme>
   <programme start="20261212183000 -0300" stop="20261212220000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">College Football</title>
@@ -5240,11 +4902,21 @@
     <title lang="en">NBA on NBC Highlights Factory</title>
     <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261213050000 -0300" stop="20261213060000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">National Heads-Up Poker Championship</title>
+  <programme start="20261213050000 -0300" stop="20261213053000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261213060000 -0300" stop="20261213070000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">National Heads-Up Poker Championship</title>
+  <programme start="20261213053000 -0300" stop="20261213060000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
+  </programme>
+  <programme start="20261213060000 -0300" stop="20261213063000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
+  </programme>
+  <programme start="20261213063000 -0300" stop="20261213070000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
   <programme start="20261213070000 -0300" stop="20261213073000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">NBA on NBC Highlights Factory</title>
@@ -5262,45 +4934,41 @@
     <title lang="en">FNIA Overtime</title>
     <desc lang="en">Maria Taylor, Mike Tomlin, Devin McCourty, Jason Garrett and Mike Florio recap the NFL&apos;s storylines.</desc>
   </programme>
-  <programme start="20261212083000 -0300" stop="20261212110000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">El arracadas</title>
-    <desc lang="en">Un joven regresa con el cuerpo de su padre asesinado.</desc>
+  <programme start="20261213090000 -0300" stop="20261213110000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">PFT Live</title>
+    <desc lang="en">Coverage of the news from around the NFL; breaking down the league&apos;s reports and rumors.</desc>
   </programme>
-  <programme start="20261212110000 -0300" stop="20261212112500 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Fútbol estelar</title>
-    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  <programme start="20261213110000 -0300" stop="20261213120000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Chris Simms Unbuttoned</title>
+    <desc lang="en">An unfiltered look at the NFL, with player access and stories from a life in and around football.</desc>
   </programme>
-  <programme start="20261212112500 -0300" stop="20261212133000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Fútbol Bundesliga</title>
-    <desc lang="en">Acción de la jornada 13 de la Bundesliga 2026-27.</desc>
+  <programme start="20261213120000 -0300" stop="20261213140000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">PFT Live</title>
+    <desc lang="en">Coverage of the news from around the NFL; breaking down the league&apos;s reports and rumors.</desc>
   </programme>
-  <programme start="20261212133000 -0300" stop="20261212135500 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Fútbol estelar</title>
-    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  <programme start="20261213140000 -0300" stop="20261213150000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Chris Simms Unbuttoned</title>
+    <desc lang="en">An unfiltered look at the NFL, with player access and stories from a life in and around football.</desc>
   </programme>
-  <programme start="20261212135500 -0300" stop="20261212160000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Fútbol Serie A</title>
-    <desc lang="en">Desde el Estadio Via del Mare en Lecce, Apulia, Italia.</desc>
+  <programme start="20261213150000 -0300" stop="20261213160000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261212160000 -0300" stop="20261212170000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Acusa a su esposa de sobreproteger a su hija con problemas.</desc>
+  <programme start="20261213160000 -0300" stop="20261213170000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261212170000 -0300" stop="20261212180000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Escape perfecto</title>
-    <desc lang="en">Berenice y César buscan ganar una cocina integral.</desc>
+  <programme start="20261213170000 -0300" stop="20261213180000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
+    <desc lang="en">Top dog athletes compete for the gold at the National Final.</desc>
   </programme>
-  <programme start="20261212180000 -0300" stop="20261212190000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Dos parejas de recién casados se quedaron sin fiesta.</desc>
+  <programme start="20261213180000 -0300" stop="20261213190000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261212190000 -0300" stop="20261212200000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Acusa al guardia de seguridad del crimen de su esposo.</desc>
+  <programme start="20261213190000 -0300" stop="20261213200000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
   </programme>
-  <programme start="20261212200000 -0300" stop="20261212210000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">El amigo de Yamilet cambió las muestras de semen.</desc>
+  <programme start="20261213200000 -0300" stop="20261213210000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">Incredible Dog Challenge</title>
+    <desc lang="en">Top dogs compete in the 2026 National Championship Final.</desc>
   </programme>
   <programme start="20261212210000 -0300" stop="20261212220000 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Acércate a Rocío</title>
@@ -5342,45 +5010,41 @@
     <title lang="en">Caso cerrado</title>
     <desc lang="en">Grababan las clases y subían los videos a la web.</desc>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261212100000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261213090000 -0300" stop="20261213110000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Por tu maldito amor</title>
+    <desc lang="en">Un aventurero se encuentra en una encrucijada de amor.</desc>
   </programme>
-  <programme start="20261212100000 -0300" stop="20261212110000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
-  </programme>
-  <programme start="20261212110000 -0300" stop="20261212112500 -0300" channel="nbc-universo.westCoast">
+  <programme start="20261213110000 -0300" stop="20261213112500 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Fútbol estelar</title>
     <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
   </programme>
-  <programme start="20261212112500 -0300" stop="20261212133000 -0300" channel="nbc-universo.westCoast">
+  <programme start="20261213112500 -0300" stop="20261213132500 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Fútbol Bundesliga</title>
     <desc lang="en">Acción de la jornada 13 de la Bundesliga 2026-27.</desc>
   </programme>
-  <programme start="20261212133000 -0300" stop="20261212135500 -0300" channel="nbc-universo.westCoast">
+  <programme start="20261213132500 -0300" stop="20261213153000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol Premier League</title>
+    <desc lang="en">Jornada 15 de la temporada 2026-27 de la Premier League.</desc>
+  </programme>
+  <programme start="20261213153000 -0300" stop="20261213160000 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Fútbol estelar</title>
     <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
   </programme>
-  <programme start="20261212135500 -0300" stop="20261212160000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Fútbol Serie A</title>
-    <desc lang="en">Desde el Estadio Via del Mare en Lecce, Apulia, Italia.</desc>
-  </programme>
-  <programme start="20261212160000 -0300" stop="20261212170000 -0300" channel="nbc-universo.westCoast">
+  <programme start="20261213160000 -0300" stop="20261213170000 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Caso cerrado</title>
-    <desc lang="en">Acusa a su esposa de sobreproteger a su hija con problemas.</desc>
+    <desc lang="en">José Luis se venga de Rosario, quien lo violó.</desc>
   </programme>
-  <programme start="20261212170000 -0300" stop="20261212173000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">La doctora Ana María Polo trata de resolver sobre casos legales que afectan a los latinos.</desc>
+  <programme start="20261213170000 -0300" stop="20261213193000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol masculino amistosos internacionales</title>
+    <desc lang="en">Desde el Chase Stadium, en Fort Lauderdale, Florida, Estados Unidos.</desc>
   </programme>
-  <programme start="20261212173000 -0300" stop="20261212200000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">El arracadas</title>
-    <desc lang="en">Un joven regresa con el cuerpo de su padre asesinado.</desc>
+  <programme start="20261213193000 -0300" stop="20261213200000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
   </programme>
-  <programme start="20261212200000 -0300" stop="20261212210000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Escape perfecto</title>
-    <desc lang="en">Berenice y César buscan ganar una cocina integral.</desc>
+  <programme start="20261213200000 -0300" stop="20261213220000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">El hijo del pueblo</title>
+    <desc lang="en">Un taxista vuelve al campo cuando sufre de una angustia.</desc>
   </programme>
   <programme start="20261212210000 -0300" stop="20261212220000 -0300" channel="nbc-universo.westCoast">
     <title lang="en">Caso cerrado</title>
@@ -5396,7 +5060,7 @@
   </programme>
   <programme start="20261213000000 -0300" stop="20261213010000 -0300" channel="nbc-universo.westCoast">
     <title lang="en">Acércate a Rocío</title>
-    <desc lang="en">Un programa único que busca brindar una solución a múltiples problemas cotidianos.</desc>
+    <desc lang="en">David se alarma, su hija sufre agresiones de su novio.</desc>
   </programme>
   <programme start="20261213010000 -0300" stop="20261213030000 -0300" channel="nbc-universo.westCoast">
     <title lang="en">Acércate a Rocío al límite</title>
@@ -5422,195 +5086,92 @@
     <title lang="en">12 corazones</title>
     <desc lang="en">Los participantes juegan para encontrar a sus amigos.</desc>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="nbc.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
+  <programme start="20261213090000 -0300" stop="20261213100000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261212093000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias en la noche AHORA</title>
-    <desc lang="en">Un resumen de las noticias más importantes antes de terminar el día.</desc>
+  <programme start="20261213100000 -0300" stop="20261213110000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
   </programme>
-  <programme start="20261212093000 -0300" stop="20261212100000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias en la noche AHORA</title>
-    <desc lang="en">Un resumen de las noticias más importantes antes de terminar el día.</desc>
+  <programme start="20261213110000 -0300" stop="20261213112500 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
   </programme>
-  <programme start="20261212100000 -0300" stop="20261213083000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090300 -0300" stop="20261212095200 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Lisa Vanderpump receives a plaque; Kyle flies to Spain.</desc>
-  </programme>
-  <programme start="20261212095200 -0300" stop="20261212104200 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Atlanta</title>
-    <desc lang="en">Kroy brings Kim to the gun range; Kandi throws a dinner.</desc>
-  </programme>
-  <programme start="20261212104500 -0300" stop="20261213083000 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261212160000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212160000 -0300" stop="20261212163000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">H2O HD Dual Buff 8-1 Steam Cleaner</title>
-    <desc lang="en">H2O HD Dual Buff 8-1 Steam Cleaner.</desc>
-  </programme>
-  <programme start="20261212163000 -0300" stop="20261212170000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Best Mattress Topper Ever!</title>
-    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
-  </programme>
-  <programme start="20261212170000 -0300" stop="20261213083000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261213083000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261212093000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Previa de la Bundesliga</title>
-    <desc lang="en">Se analizan los partidos de cada jornada con las claves, figuras, enfrentamientos y mucho más.</desc>
-  </programme>
-  <programme start="20261212093000 -0300" stop="20261212113000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Bundesliga</title>
+  <programme start="20261213112500 -0300" stop="20261213132500 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Bundesliga</title>
     <desc lang="en">Acción de la jornada 13 de la Bundesliga 2026-27.</desc>
   </programme>
-  <programme start="20261212113000 -0300" stop="20261212133000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Bundesliga</title>
-    <desc lang="en">Acción de la jornada 13 de la Bundesliga 2026-27.</desc>
+  <programme start="20261213132500 -0300" stop="20261213153000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Premier League</title>
+    <desc lang="en">Jornada 15 de la temporada 2026-27 de la Premier League.</desc>
   </programme>
-  <programme start="20261212133000 -0300" stop="20261212153000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Fútbol Serie A</title>
-    <desc lang="en">Desde el estadio Friuli, en Udine, Friuli-Venezia Giulia, Italia.</desc>
+  <programme start="20261213153000 -0300" stop="20261213160000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
   </programme>
-  <programme start="20261212153000 -0300" stop="20261213083000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+  <programme start="20261213160000 -0300" stop="20261213170000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Grababan las clases y subían los videos a la web.</desc>
+  </programme>
+  <programme start="20261213170000 -0300" stop="20261213193000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol masculino amistosos internacionales</title>
+    <desc lang="en">Desde el Chase Stadium, en Fort Lauderdale, Florida, Estados Unidos.</desc>
+  </programme>
+  <programme start="20261213193000 -0300" stop="20261213200000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261213200000 -0300" stop="20261213220000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Por tu maldito amor</title>
+    <desc lang="en">Un aventurero se encuentra en una encrucijada de amor.</desc>
+  </programme>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="nbc.eastCoast">
     <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261211200000 -0300" stop="20261211210000 -0300" channel="unimas-east">
-    <title lang="es">Como dice el dicho</title>
-    <desc lang="es">Emi es un niño que tiene lupus, y su madre, por el miedo de que empeore, lo sobreprotege. Cuando Elías, el padre de Emi, se da cuenta de esto, decide solicitar un segundo diagnóstico.</desc>
+  <programme start="20261212210000 -0300" stop="20261212213000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261211210000 -0300" stop="20261211220000 -0300" channel="unimas-east">
-    <title lang="es">¿Quién caerá?</title>
-    <desc lang="es">Divertido programa de concursos en el que los participantes deben de mostrar sus conocimientos de cultura en general para evitar caer del escenario.</desc>
+  <programme start="20261212213000 -0300" stop="20261212220000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261211220000 -0300" stop="20261211230000 -0300" channel="unimas-east">
-    <title lang="es">Primeras citas</title>
-    <desc lang="es">Personas solteras de México y Latinoamérica que viven en Estados Unidos tienen citas a ciegas en un restaurante, mostrando interacciones reales y a menudo humorísticas.</desc>
+  <programme start="20261212220000 -0300" stop="20261213203000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261211230000 -0300" stop="20261212010000 -0300" channel="unimas-east">
-    <title lang="es">Bad Ass 2 : Bad Asses</title>
-    <desc lang="es">Frank Vega vuelve para luchar y limpiar las calles de Los Ángeles.</desc>
+  <programme start="20261212203600 -0300" stop="20261212212500 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New York City</title>
+    <desc lang="en">The women tell Luann what they&apos;ve been hearing about Tom.</desc>
   </programme>
-  <programme start="20261212010000 -0300" stop="20261212030000 -0300" channel="unimas-east">
-    <title lang="es">Fugitivas</title>
-    <desc lang="es">Márquez hará todo por evitar que Vicente esté en la cárcel por su error en el bar. Checa hasta dónde llegará para proteger a su hijo. Mientras tanto, Alejandro descubre que Vicente tuvo una operación que lo imposibilitaba para asesinar a Juan Pablo.</desc>
+  <programme start="20261212212500 -0300" stop="20261212221400 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of New Jersey</title>
+    <desc lang="en">Margaret hosts a brunch leading to a big blow-up.</desc>
   </programme>
-  <programme start="20261212030000 -0300" stop="20261212033000 -0300" channel="unimas-east">
-    <title lang="es">El Chapulín Colorado</title>
-    <desc lang="es">El Chapulín continúa educando a Chinpandolfo, esta vez debe enseñarle a cenar de manera educada y con correctos modos.</desc>
+  <programme start="20261212221500 -0300" stop="20261213203000 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212033000 -0300" stop="20261212040000 -0300" channel="unimas-east">
-    <title lang="es">El Chapulín Colorado</title>
-    <desc lang="es">El profesor Popov encuentra a Chimpandolfo, un cavernícola al que el sheriff local quiere encerrar. Sin embargo, Natasha, sobrina del profesor, propone que el Chapulín Colorado lo eduque para que pueda socializar con los demás y nadie corra peligro.</desc>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212040000 -0300" stop="20261212043000 -0300" channel="unimas-east">
-    <title lang="es">El Chavo</title>
-    <desc lang="es">La Chilindrina es fanática de los programas de terror e intentará a toda costa que el Chavo y Quico la acompañen, aunque no tengan permiso para ver televisión.</desc>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212043000 -0300" stop="20261212050000 -0300" channel="unimas-east">
-    <title lang="es">El Chavo</title>
-    <desc lang="es">La Chilindrina piensa que su papá se casará con doña Eduviges, por tal motivo llora desconsolada. Por otro lado, fallece un tío de don Ramón y le hereda un traje que le queda enorme. Sin embargo, los niños lo utilizarán para jugar.</desc>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212050000 -0300" stop="20261212053000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212053000 -0300" stop="20261212060000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  <programme start="20261212210000 -0300" stop="20261213203000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
-  <programme start="20261212060000 -0300" stop="20261212063000 -0300" channel="unimas-east">
-    <title lang="es">Muévete sin dolor ¿Rigidez? Solución desde la raíz</title>
-    <desc lang="es">JointGel actúa en el origen de la rigidez, no solo en los síntomas. Ayuda a reconstruir cartílago, fortalecer tejidos y recuperar un movimiento cómodo para seguir activo.</desc>
+  <programme start="20261212210000 -0300" stop="20261212230000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">FIBA Champions League Américas</title>
+    <desc lang="en">Fecha 1 del Grupo C de la Champions League Américas 2026-27.</desc>
   </programme>
-  <programme start="20261212063000 -0300" stop="20261212070000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212070000 -0300" stop="20261212073000 -0300" channel="unimas-east">
-    <title lang="es">Una familia de diez</title>
-    <desc lang="es">Martina está muy emocionada en el día de su boda: quiere que todo sea perfecto y la Nena la ayudará. El final será totalmente inesperado.</desc>
-  </programme>
-  <programme start="20261212073000 -0300" stop="20261212080000 -0300" channel="unimas-east">
-    <title lang="es">Una familia de diez</title>
-    <desc lang="es">Martina quedó deprimida porque su amado &quot;Muffin Love&quot; la dejó plantada en el hogar, pero la familia la ayuda a superar la tristeza. La Nena se aburre porque Martina no tiene ganas de pelea.</desc>
-  </programme>
-  <programme start="20261212080000 -0300" stop="20261212083000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212083000 -0300" stop="20261212090000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212090000 -0300" stop="20261212093000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212093000 -0300" stop="20261212100000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212100000 -0300" stop="20261212103000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212103000 -0300" stop="20261212110000 -0300" channel="unimas-east">
-    <title lang="es">My Biotin: Avance en belleza, cabello con más volumen, piel más suave</title>
-    <desc lang="es">Descubra por qué tantas personas eligen esta avanzada fórmula de belleza con una biotina de última generación diseñada para apoyar un cabello más abundante, una piel saludable y uñas hermosas.</desc>
-  </programme>
-  <programme start="20261212110000 -0300" stop="20261212113000 -0300" channel="unimas-east">
-    <title lang="es">Paid Programming</title>
-    <desc lang="es">Paid programming.</desc>
-  </programme>
-  <programme start="20261212113000 -0300" stop="20261212120000 -0300" channel="unimas-east">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212120000 -0300" stop="20261212123000 -0300" channel="unimas-east">
-    <title lang="es">El Chavo</title>
-    <desc lang="es">Doña Clotilde organiza todo para celebrar la fiesta de la buena vecindad. Todos prometen cambiar y hacer algo bueno por los demás. Don Ramón, el Chavo, Quico y la Chilindrina tratan de amenizar la fiesta con cantos y poemas.</desc>
-  </programme>
-  <programme start="20261212123000 -0300" stop="20261212130000 -0300" channel="unimas-east">
-    <title lang="es">El Chavo</title>
-    <desc lang="es">En la vecindad, hay un letrero que dice que están prohibidos los animales y los niños chiquitos, así que doña Clotilde esconde a su sobrina en una canasta. A causa de una confusión creada por el Chavo, piensan que don Ramón es un robachicos.</desc>
-  </programme>
-  <programme start="20261212130000 -0300" stop="20261212133000 -0300" channel="unimas-east">
-    <title lang="es">El Chapulín Colorado</title>
-    <desc lang="es">El Chapulín Colorado ayuda al Chavo para que doña Florinda no maltrate más a don Ramón. Ella cree que es una broma y el Chapulín toma su pastilla de chiquitolina.</desc>
-  </programme>
-  <programme start="20261212133000 -0300" stop="20261212140000 -0300" channel="unimas-east">
-    <title lang="es">El Chapulín Colorado</title>
-    <desc lang="es">Una mujer planea una sesión espiritista para hablar con su difunto esposo, pero su sirvienta cree que quiere matar a su actual marido; invoca al Chapulín Colorado, que también participa en la sesión. Todos quedan conmocionados al ver lo que sucede.</desc>
-  </programme>
-  <programme start="20261212140000 -0300" stop="20261212150000 -0300" channel="unimas-east">
-    <title lang="es">Como dice el dicho</title>
-    <desc lang="es">Luz le pide a su tía ayuda para buscar a su verdadera madre, pues tiene muchas dudas sobre su pasado.</desc>
-  </programme>
-  <programme start="20261212150000 -0300" stop="20261212170000 -0300" channel="unimas-east">
-    <title lang="es">A Christmas Wedding Tail</title>
-    <desc lang="es">El labrador Rusty y el caniche Cheri se enamoran a primera vista un día en el parque. El amor entre los dos perros hace que sus dueños también se enamoren. Sin embargo, su relación es complicada y los perros deberán mantenerlos juntos.</desc>
-  </programme>
-  <programme start="20261212170000 -0300" stop="20261212190000 -0300" channel="unimas-east">
-    <title lang="es">Angels Sing</title>
-    <desc lang="es">Durante las festividades, un desconocido misterioso intenta ayudar a un hombre a superar su trágico pasado y a encontrar el espíritu navideño que perdió muchos años atrás.</desc>
+  <programme start="20261212230000 -0300" stop="20261213203000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Program Information Unavailable</title>
   </programme>
   <programme start="20261212190000 -0300" stop="20261212210000 -0300" channel="unimas-east">
     <title lang="es">Ride On</title>
@@ -5828,145 +5389,121 @@
     <title lang="es">¿Quién caerá?</title>
     <desc lang="es">Divertido programa de concursos en el que los participantes deben de mostrar sus conocimientos de cultura en general para evitar caer del escenario.</desc>
   </programme>
-  <programme start="20261211203000 -0300" stop="20261211210000 -0300" channel="univision-miami">
-    <title lang="es">Noticiero N+ Univision</title>
-    <desc lang="es">El noticiero transmite los acontecimientos mundiales que son de interés público para la comunidad hispana desde su sede en Florida e incluye reportajes de la política, el clima, los deportes, la educación, la inmigración, entre otros.</desc>
+  <programme start="20261214220000 -0300" stop="20261214230000 -0300" channel="unimas-east">
+    <title lang="es">Primeras citas</title>
+    <desc lang="es">Personas solteras de México y Latinoamérica que viven en Estados Unidos tienen citas a ciegas en un restaurante, mostrando interacciones reales y a menudo humorísticas.</desc>
   </programme>
-  <programme start="20261211210000 -0300" stop="20261211220000 -0300" channel="univision-miami">
-    <title lang="es">La rosa de Guadalupe</title>
-    <desc lang="es">Santiago tiene una adicción a las drogas y se interna para evitar una tragedia. Sin embargo, se escapa y cae en manos de Pilar, una señora que explota a los chavos con fines sexuales. ¿Cómo saldrá Santiago de este encierro?</desc>
+  <programme start="20261214230000 -0300" stop="20261215010000 -0300" channel="unimas-east">
+    <title lang="es">Blood Father</title>
+    <desc lang="es">John Link, un antiguo convicto que ha superado sus problemas con la justicia y el alcohol, se ve obligado a volver a la acción cuando su hija es falsamente acusada de haberle robado a una banda de narcotraficantes, y empiezan a perseguirla. Todo se debe a que el novio de Lydia, su hija, la ha tendido una trampa.</desc>
   </programme>
-  <programme start="20261211220000 -0300" stop="20261211230000 -0300" channel="univision-miami">
-    <title lang="es">Sabor a ti, entre historias y secretos</title>
-    <desc lang="es">Lucero muere. Bernabé se niega a ser cómplice de Tomás. Violeta va en busca de su hermana, mientras Mabel también la busca. Tomás se casa con Elisa. Don Miguel está maravillado con el vino y quiere venir a México. Amparo interroga a Bernabé.</desc>
+  <programme start="20261215010000 -0300" stop="20261215030000 -0300" channel="unimas-east">
+    <title lang="es">Fugitivas</title>
+    <desc lang="es">Averigua si Lorena será atrapada por Ismael o si las intenciones de él son honestas. Además, Frida le confiesa a Martha que tiene una enfermedad y que sus días están contados.</desc>
   </programme>
-  <programme start="20261211230000 -0300" stop="20261212000000 -0300" channel="univision-miami">
-    <title lang="es">Tierra de amor y coraje</title>
-    <desc lang="es">Jero le pide a Clara que abra su corazón, pero ella no quiere causar un conflicto entre él y Juan. Por su lado, el rancho de los Coraje enfrenta una nueva serie de inspecciones.</desc>
+  <programme start="20261215030000 -0300" stop="20261215033000 -0300" channel="unimas-east">
+    <title lang="es">El Chapulín Colorado</title>
+    <desc lang="es">El profesor Inventillo le pide a su hija que lo ayude a buscar el tornillo que perdió, pero su novio roba las fórmulas secretas de su padre. Ella llama al Chapulín, que le contará a su novio ladrón la historia del doctor Fausto.</desc>
   </programme>
-  <programme start="20261212000000 -0300" stop="20261212010000 -0300" channel="univision-miami">
-    <title lang="es">Infinito amor</title>
-    <desc lang="es">Cristina está trabajando arduamente para sacar adelante el instituto, pero Amanda no permitirá que eso pase. Mientras tanto, María corre un grave peligro al encontrarse a solas con Arnoldo. Descubre cuáles son las intenciones de Arnoldo.</desc>
+  <programme start="20261215033000 -0300" stop="20261215040000 -0300" channel="unimas-east">
+    <title lang="es">El Chapulín Colorado</title>
+    <desc lang="es">Rubén siempre está haciendo bromas a los demás, pero su sobrina le pide que no lo haga con su esposo porque el susto podría matarlo de un ataque al corazón.</desc>
   </programme>
-  <programme start="20261212010000 -0300" stop="20261212013500 -0300" channel="univision-miami">
-    <title lang="es">Noticias 23: Edición Nocturna</title>
-    <desc lang="es">Un recuento de las noticias del día e información actual.</desc>
+  <programme start="20261215040000 -0300" stop="20261215043000 -0300" channel="unimas-east">
+    <title lang="es">El Chavo</title>
+    <desc lang="es">Don Ramón asiste a los residentes de la vecindad con su oficio como zapatero. Los niños juegan con las herramientas de zapatería de Don Ramón.</desc>
   </programme>
-  <programme start="20261212013500 -0300" stop="20261212040000 -0300" channel="univision-miami">
-    <title lang="es">Mañanitas a Santa María de Guadalupe</title>
-    <desc lang="es">Sin descripción</desc>
+  <programme start="20261215043000 -0300" stop="20261215050000 -0300" channel="unimas-east">
+    <title lang="es">El Chavo</title>
+    <desc lang="es">El Chavo y Quico deciden jugar al fútbol, pero golpean al señor Barriga y a Don Ramón. El señor Barriga decide prohibir que jueguen al fútbol en la vecindad.</desc>
   </programme>
-  <programme start="20261212040000 -0300" stop="20261212050000 -0300" channel="univision-miami">
-    <title lang="es">Como dice el dicho</title>
-    <desc lang="es">Anahí llega a la Ciudad de México para buscar al papá de su bebé, pero durante su estancia conoce a Sebastián. Aunque él tiene novia, Anahí decide conquistarlo para darle un padre a su hijo y no regresar a su pueblo.</desc>
-  </programme>
-  <programme start="20261212050000 -0300" stop="20261212060000 -0300" channel="univision-miami">
-    <title lang="es">La rosa de Guadalupe</title>
-    <desc lang="es">Después de ser acosada, Diana intenta denunciarlo a las autoridades, sin embargo, nadie le cree y se ve enredada en falsos testimonios en redes sociales.</desc>
-  </programme>
-  <programme start="20261212060000 -0300" stop="20261212063000 -0300" channel="univision-miami">
+  <programme start="20261215050000 -0300" stop="20261215053000 -0300" channel="unimas-east">
     <title lang="es">Programa pagado</title>
     <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
   </programme>
-  <programme start="20261212063000 -0300" stop="20261212070000 -0300" channel="univision-miami">
+  <programme start="20261215053000 -0300" stop="20261215060000 -0300" channel="unimas-east">
     <title lang="es">Programa pagado</title>
     <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
   </programme>
-  <programme start="20261212070000 -0300" stop="20261212073000 -0300" channel="univision-miami">
+  <programme start="20261215060000 -0300" stop="20261215063000 -0300" channel="unimas-east">
+    <title lang="es">Programa pagado</title>
+    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  </programme>
+  <programme start="20261215063000 -0300" stop="20261215070000 -0300" channel="unimas-east">
+    <title lang="es">Programa pagado</title>
+    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  </programme>
+  <programme start="20261215070000 -0300" stop="20261215073000 -0300" channel="unimas-east">
+    <title lang="es">Una familia de diez</title>
+    <desc lang="es">Plácido está muy nervioso porque Martina piensa que va a dar a luz a un par de gemelos. Renata, Licha, Nena y Gaby tratan de introducir a Martina en el complejo mundo de la maternidad.</desc>
+  </programme>
+  <programme start="20261215073000 -0300" stop="20261215080000 -0300" channel="unimas-east">
+    <title lang="es">Una familia de diez</title>
+    <desc lang="es">Gaby consigue trabajo como guía de turismo, y los López hacen de su casa un museo para ganar dinero. La vida de una típica familia mexicana promedio. Plácido recupera su taxi que estaba en el corralón.</desc>
+  </programme>
+  <programme start="20261215080000 -0300" stop="20261215090000 -0300" channel="unimas-east">
+    <title lang="es">Esta historia me suena</title>
+    <desc lang="es">Una joven busca su lugar, pero su padre todos los días le pide que estudie para no terminar con él. Tendrá que entender que nadie debe controlarla.</desc>
+  </programme>
+  <programme start="20261215090000 -0300" stop="20261215093000 -0300" channel="unimas-east">
+    <title lang="es">El Chavo Animado</title>
+    <desc lang="es">El Chavo ve a un zorrillo con hambre, los niños lo alimentan y lo bautizan Bocadillos. Jirafales y Barriga huyen y provocan una psicosis, al zorrillo le cae un valioso collar y huye.</desc>
+  </programme>
+  <programme start="20261215093000 -0300" stop="20261215100000 -0300" channel="unimas-east">
+    <title lang="es">El Chavo Animado</title>
+    <desc lang="es">El Chavo mira en la televisión a un mago que hipnotiza a la gente lo que lo hace pensar que con su yoyo podría lograrlo también.</desc>
+  </programme>
+  <programme start="20261215100000 -0300" stop="20261215103000 -0300" channel="unimas-east">
     <title lang="es">Vecinos</title>
-    <desc lang="es">Luis y Silvia contratan a Meche para que cuide a Luisito y Germán se enamora de ella, pero no sabe como declararle su amor.</desc>
+    <desc lang="es">Germán cree que los timbres del edificio están embrujados, pues alguien los hace sonar constantemente. Luis intenta colocar unas repisas en el cuarto del bebé.</desc>
   </programme>
-  <programme start="20261212073000 -0300" stop="20261212080000 -0300" channel="univision-miami">
-    <title lang="es">Nosotros los guapos</title>
-    <desc lang="es">Albertano y Vítor conocen a dos mujeres que les hacen creer que están interesadas en ellos, pero solo quieren su dinero.</desc>
+  <programme start="20261215103000 -0300" stop="20261215110000 -0300" channel="unimas-east">
+    <title lang="es">Vecinos</title>
+    <desc lang="es">Los López Pérez se hacen pasar por pordioseros para recibir caridad. Pedro lleva varios días sin bañarse y Cris le exige que lo haga.</desc>
   </programme>
-  <programme start="20261212080000 -0300" stop="20261212083000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  <programme start="20261215110000 -0300" stop="20261215113000 -0300" channel="unimas-east">
+    <title lang="es">El Chapulín Colorado</title>
+    <desc lang="es">Una pareja es sorprendida por los nazis y necesita cruzar la frontera. El problema es que olvida los salvoconductos. Para no ser fusilada, el Chapulín Colorado acudirá a ayudarla.</desc>
   </programme>
-  <programme start="20261212083000 -0300" stop="20261212090000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  <programme start="20261215113000 -0300" stop="20261215120000 -0300" channel="unimas-east">
+    <title lang="es">El Chapulín Colorado</title>
+    <desc lang="es">El bandido Tripa Seca se escapa de la cárcel y se esconde en la casa de una pareja, la cual ha dejado a su bebe de seis meses solo tomando la siesta. El Chapulín Colorado es llamado para solventar la situación.</desc>
   </programme>
-  <programme start="20261212090000 -0300" stop="20261212093000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  <programme start="20261215120000 -0300" stop="20261215123000 -0300" channel="unimas-east">
+    <title lang="es">El Chavo</title>
+    <desc lang="es">Don Ramón es atropellado por un camión y el Chavo pretende ser atropellado también para que Doña Clotilde lo atienda y le dé de comer igual como lo ha hecho con Don Ramón.</desc>
   </programme>
-  <programme start="20261212093000 -0300" stop="20261212100000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  <programme start="20261215123000 -0300" stop="20261215130000 -0300" channel="unimas-east">
+    <title lang="es">El Chavo</title>
+    <desc lang="es">El Chavo y Quico se preparan para la posada que se llevará a cabo en la vecindad. Los inquilinos de la vecindad ayudan a los niños y les hacen ver lo importantes que son las traiciones.</desc>
   </programme>
-  <programme start="20261212100000 -0300" stop="20261212103000 -0300" channel="univision-miami">
-    <title lang="es">Atención, atención</title>
-    <desc lang="es">Los niños aprenden a contar del 1 al 4 con la ayuda de los personajes del programa.</desc>
+  <programme start="20261215130000 -0300" stop="20261215140000 -0300" channel="unimas-east">
+    <title lang="es">Amigos por siempre</title>
+    <desc lang="es">Doble 00, Rafael, Ana, Gilberto y varios niños, entran a la casa del señor Galvez. Las luces se prenden y se encuentran con el señor Galvez apuntándoles con un rifle. Él los confunde con la banda de Los Enanos, que han estado cometiendo robos.</desc>
   </programme>
-  <programme start="20261212103000 -0300" stop="20261212110000 -0300" channel="univision-miami">
-    <title lang="es">Atención, atención</title>
-    <desc lang="es">La Pulga Viajera habla sobre su viaje a Washington. Una mirada a las reglas a seguir para viajar en el auto.</desc>
+  <programme start="20261215140000 -0300" stop="20261215150000 -0300" channel="unimas-east">
+    <title lang="es">Corazón salvaje</title>
+    <desc lang="es">Mónica va a casa de los Alcázar, y Andrés le dice que si Juan está en la cárcel no es por bastardo, sino por malviviente. Don Noel sabe que le pusieron una trampa. A Mónica le notifican de un embargo precautorio a su casa.</desc>
   </programme>
-  <programme start="20261212110000 -0300" stop="20261212113000 -0300" channel="univision-miami">
-    <title lang="es">Babar y las aventuras de Badou</title>
-    <desc lang="es">Pom lleva a Badou de campamento para alejarlo de las distracciones y que así pueda aprender la señal de emergencia de los elefantes.</desc>
+  <programme start="20261215150000 -0300" stop="20261215170000 -0300" channel="unimas-east">
+    <title lang="es">Me atrevo a amarte</title>
+    <desc lang="es">Alguien llega inesperadamente a ver a Alejandro, robándole un beso frente a Victoria y dejándola desconcertada. Además, Diana se entera de algo acerca de Valente que jamás imaginó, causándole confusión y lágrimas.</desc>
   </programme>
-  <programme start="20261212113000 -0300" stop="20261212120000 -0300" channel="univision-miami">
-    <title lang="es">Babar y las aventuras de Badou</title>
-    <desc lang="es">Badou y sus amigos se enfrentan a todo tipo de aventuras al crecer rodeados por la jungla y la vida palaciega.</desc>
+  <programme start="20261215170000 -0300" stop="20261215190000 -0300" channel="unimas-east">
+    <title lang="es">Qué bonito amor</title>
+    <desc lang="es">Santos Martínez de la Garza y Treviño es un joven guapo a quien la fortuna le ha sonreído siempre. Nació en Monterrey y desde los cinco años vive en EE. UU. Es dueño de una agencia automotriz, donde conoce a María, con quien tiene un romance.</desc>
   </programme>
-  <programme start="20261212120000 -0300" stop="20261212123000 -0300" channel="univision-miami">
-    <title lang="es">Franklin and Friends</title>
-    <desc lang="es">Franklin aprende a girar platos con la Tía T y dirige la limpieza en el Día de la Tierra.</desc>
+  <programme start="20261215190000 -0300" stop="20261215200000 -0300" channel="unimas-east">
+    <title lang="es">La encrucijada</title>
+    <desc lang="es">Después de 30 años en México, César Bravo regresa a España para buscar justicia contra el hombre que destruyó a su familia, sin sospechar que se enamorará de la hija de su enemigo.</desc>
   </programme>
-  <programme start="20261212123000 -0300" stop="20261212130000 -0300" channel="univision-miami">
-    <title lang="es">Franklin and Friends</title>
-    <desc lang="es">Franklin propone un juego sin reglas. Franklin le construye un carrito a Harriet.</desc>
+  <programme start="20261215200000 -0300" stop="20261215210000 -0300" channel="unimas-east">
+    <title lang="es">Como dice el dicho</title>
+    <desc lang="es">Mary ha perdido a una hija y se ha refugiado en Juan Carlos, el hijo de sus patrones. Sin embargo, el padre de Juan Carlos oculta un secreto que podría poner en riesgo la vida de Mary.</desc>
   </programme>
-  <programme start="20261212130000 -0300" stop="20261212133000 -0300" channel="univision-miami">
-    <title lang="es">Contigo en la comunidad</title>
-    <desc lang="es">Programa donde se tratan temas de actualidad y de interés para la comunidad, con entrevistas a expertos.</desc>
-  </programme>
-  <programme start="20261212133000 -0300" stop="20261212140000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212140000 -0300" stop="20261212143000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212143000 -0300" stop="20261212150000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212150000 -0300" stop="20261212153000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212153000 -0300" stop="20261212160000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212160000 -0300" stop="20261212163000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212163000 -0300" stop="20261212170000 -0300" channel="univision-miami">
-    <title lang="es">Programa pagado</title>
-    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
-  </programme>
-  <programme start="20261212170000 -0300" stop="20261212180000 -0300" channel="univision-miami">
-    <title lang="es">Tu conexión</title>
-    <desc lang="es">Comentarios y repaso de los contenidos de Univisión, Unimás, TUDN y VIX.</desc>
-  </programme>
-  <programme start="20261212180000 -0300" stop="20261212190000 -0300" channel="univision-miami">
-    <title lang="es">El chal con Pao Sasso</title>
-    <desc lang="es">Toma asiento, sírvete algo de tomar y es hora de entrar en materia. Espacio de estilo de vida que redefine el concepto del chisme.</desc>
-  </programme>
-  <programme start="20261212190000 -0300" stop="20261212200000 -0300" channel="univision-miami">
-    <title lang="es">Lo tomas o lo dejas</title>
-    <desc lang="es">Jazmín, pintora y mujer de intuición, enfrenta decisiones en el juego llenas de emoción y sorpresas que la acercan a cumplir sueños y momentos inolvidables junto a su familia: poder llevar a su hermano en silla de ruedas a conocer París.</desc>
-  </programme>
-  <programme start="20261212200000 -0300" stop="20261212203000 -0300" channel="univision-miami">
-    <title lang="es">Contigo en la comunidad</title>
-    <desc lang="es">Programa donde se tratan temas de actualidad y de interés para la comunidad, con entrevistas a expertos.</desc>
+  <programme start="20261215210000 -0300" stop="20261215220000 -0300" channel="unimas-east">
+    <title lang="es">¿Quién caerá?</title>
+    <desc lang="es">Divertido programa de concursos en el que los participantes deben de mostrar sus conocimientos de cultura en general para evitar caer del escenario.</desc>
   </programme>
   <programme start="20261212203000 -0300" stop="20261212210000 -0300" channel="univision-miami">
     <title lang="es">Noticiero N+ Univision: Fin de semana</title>
@@ -6156,177 +5693,105 @@
     <title lang="es">La rosa de Guadalupe</title>
     <desc lang="es">León quiere su fiesta de XV años, pero su padre le dice que tiene gustos de mujeres y trata de forzarlo a hacer cosas de hombres, sin pensar en el riesgo en el que podría ponerlo.</desc>
   </programme>
-  <programme start="20261211205300 -0300" stop="20261211211800 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  <programme start="20261214220000 -0300" stop="20261214230000 -0300" channel="univision-miami">
+    <title lang="es">Sabor a ti, entre historias y secretos</title>
+    <desc lang="es">Ángela decide quedarse en Montealegre. Tomás y Elisa revelan que se casaron. Los captores de Rafaella descubren la confusión y la dejan libre. Fidel conquista a Mabel con engaños. El funeral de Lucero se lleva a cabo. Juan es puesto en libertad.</desc>
   </programme>
-  <programme start="20261211211800 -0300" stop="20261211214300 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  <programme start="20261214230000 -0300" stop="20261215000000 -0300" channel="univision-miami">
+    <title lang="es">Tierra de amor y coraje</title>
+    <desc lang="es">Dos familias ganaderas enfrentan una rivalidad marcada por el orgullo, el poder y la ambición.</desc>
   </programme>
-  <programme start="20261211214300 -0300" stop="20261211215000 -0300" channel="zona-tudn">
-    <title lang="es">CONCACAF Nations League Clips</title>
-    <desc lang="es">México logró su primer título de CONCACAF Nations League al derrotar 1-2 a Panamá con un nuevo doblete de Raúl Jiménez, quien fue nombrado el MVP del torneo.</desc>
+  <programme start="20261215000000 -0300" stop="20261215010000 -0300" channel="univision-miami">
+    <title lang="es">Infinito amor</title>
+    <desc lang="es">Ariel se arriesgará e ingresará al sanatorio como paciente para averiguar en dónde está su madre. Por otro lado, la madre de María acude a casa de Cristina y le exige una explicación sobre el paradero de su hija.</desc>
   </programme>
-  <programme start="20261211215000 -0300" stop="20261212000000 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol Mexicano Femenino Primera División</title>
-    <desc lang="es">Acción de la ida de la semifinal del Torneo Apertura 2026. Pumas busca dar la sorpresa tras clasificar a sus primeras semifinales.</desc>
+  <programme start="20261215010000 -0300" stop="20261215013500 -0300" channel="univision-miami">
+    <title lang="es">Noticias 23: Edición Nocturna</title>
+    <desc lang="es">Un recuento de las noticias del día e información actual.</desc>
   </programme>
-  <programme start="20261212000000 -0300" stop="20261212005300 -0300" channel="zona-tudn">
+  <programme start="20261215013500 -0300" stop="20261215020000 -0300" channel="univision-miami">
+    <title lang="es">Noticiero N+ Univision: Edición nocturna</title>
+    <desc lang="es">Un repaso de las noticias ocurridas hasta el final el día. Tiene la información completa de las noticias de último minuto y registra con las cámaras desde el lugar de los hechos para que la audiencia quede bien informada antes de terminar el día.</desc>
+  </programme>
+  <programme start="20261215020000 -0300" stop="20261215030000 -0300" channel="univision-miami">
     <title lang="es">Contacto deportivo</title>
     <desc lang="es">El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.</desc>
   </programme>
-  <programme start="20261212005300 -0300" stop="20261212022000 -0300" channel="zona-tudn">
-    <title lang="es">La tribu</title>
-    <desc lang="es">Tertulia de referencia del panorama futbolístico. Un espacio en el que la actualidad, el análisis y el debate se combinan con opiniones de primer nivel para ofrecer una visión completa del fútbol.</desc>
+  <programme start="20261215030000 -0300" stop="20261215040000 -0300" channel="univision-miami">
+    <title lang="es">Triunfo del amor</title>
+    <desc lang="es">Max le ofrece ayuda a María para encontrar a sus padres. Milagros ve a Linda besando a Osvaldo y le cuenta a Juanjo, pero él no le cree. Linda le dice a Osvaldo que si quiere seguir con ella, tiene que abandonar a Victoria.</desc>
   </programme>
-  <programme start="20261212022000 -0300" stop="20261212030700 -0300" channel="zona-tudn">
-    <title lang="es">La pizarra de Quintana</title>
-    <desc lang="es">Espacio de referencia del panorama futbolístico dedicado al análisis, la actualidad y el debate que acompaña cada día a los aficionados al fútbol.</desc>
+  <programme start="20261215040000 -0300" stop="20261215050000 -0300" channel="univision-miami">
+    <title lang="es">Como dice el dicho</title>
+    <desc lang="es">Beatriz y Juan son los padres de Luis, y están angustiados, ya que no saben por qué Luis llora y sufre cuando ellos tienen que salir a trabajar. Josefina, la abuela materna de Luis, se encarga de cuidar al pequeño de 2 años.</desc>
   </programme>
-  <programme start="20261212030700 -0300" stop="20261212033000 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Los momentos más destacados de los cuartos de final de vuelta del Torneo Apertura 2026 de la Liga MX entre Cruz Azul y León. Desde el Estadio Banorte, en Ciudad de México. Disputado el 29 de noviembre de 2026.</desc>
+  <programme start="20261215050000 -0300" stop="20261215060000 -0300" channel="univision-miami">
+    <title lang="es">La rosa de Guadalupe</title>
+    <desc lang="es">Mariela, Agustin y Osvaldo viven una situación laboral difícil, unos por la poca experiencia y otros por la edad.</desc>
   </programme>
-  <programme start="20261212033000 -0300" stop="20261212035400 -0300" channel="zona-tudn">
+  <programme start="20261215060000 -0300" stop="20261215063000 -0300" channel="univision-miami">
+    <title lang="es">Programa pagado</title>
+    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  </programme>
+  <programme start="20261215063000 -0300" stop="20261215070000 -0300" channel="univision-miami">
+    <title lang="es">Programa pagado</title>
+    <desc lang="es">Programa que muestra diversos productos para la venta.</desc>
+  </programme>
+  <programme start="20261215070000 -0300" stop="20261215075700 -0300" channel="univision-miami">
+    <title lang="es">Noticias 23 Al Amanecer</title>
+    <desc lang="es">Noticias locales, reportes de tráfico, clima, busca empleos, deportes, negocios, eventos, cultura y mucho más en Miami y en el Sur de la Florida.</desc>
+  </programme>
+  <programme start="20261215075700 -0300" stop="20261215090000 -0300" channel="univision-miami">
+    <title lang="es">Noticias 23 Al Amanecer</title>
+    <desc lang="es">Noticias locales, reportes de tráfico, clima, busca empleos, deportes, negocios, eventos, cultura y mucho más en Miami y en el Sur de la Florida.</desc>
+  </programme>
+  <programme start="20261215090000 -0300" stop="20261215130000 -0300" channel="univision-miami">
+    <title lang="es">¡Despierta América!</title>
+    <desc lang="es">Revista matutina con noticias, temas de actualidad, reportajes de farándula, música e información práctica.</desc>
+  </programme>
+  <programme start="20261215130000 -0300" stop="20261215140000 -0300" channel="univision-miami">
+    <title lang="es">News Cafe</title>
+    <desc lang="es">Las últimas noticias y titulares. El pronóstico meteorológico local, deportes y el reporte vial.</desc>
+  </programme>
+  <programme start="20261215140000 -0300" stop="20261215143000 -0300" channel="univision-miami">
+    <title lang="es">Noticiero N+ Univision: Edición digital</title>
+    <desc lang="es">Noticiero que transmite los hechos mundiales relevantes para la comunidad hispana. Presentado por jóvenes periodistas en un ambiente informal.</desc>
+  </programme>
+  <programme start="20261215143000 -0300" stop="20261215150000 -0300" channel="univision-miami">
+    <title lang="es">Edición digital Miami</title>
+    <desc lang="es">Noticias de hechos mundiales que son relevantes para la comunidad hispana. Clima, migración, política, comunidad y economía.</desc>
+  </programme>
+  <programme start="20261215150000 -0300" stop="20261215170000 -0300" channel="univision-miami">
+    <title lang="es">¡Siéntese quien pueda!</title>
+    <desc lang="es">Una serie de panelistas destacados del mundo de la prensa de espectáculos participan en un reality entre ellos mientras se desarrolla el programa.</desc>
+  </programme>
+  <programme start="20261215170000 -0300" stop="20261215180000 -0300" channel="univision-miami">
+    <title lang="es">Desiguales</title>
+    <desc lang="es">Cinco mujeres de diferentes generaciones, estilos, nacionalidades y culturas entrelazan sus experiencias de vida ofreciendo una perspectiva única y multifacética sobre temas femeninos y de actualidad.</desc>
+  </programme>
+  <programme start="20261215180000 -0300" stop="20261215190000 -0300" channel="univision-miami">
+    <title lang="es">El gordo y la flaca</title>
+    <desc lang="es">Chismes de celebridades y las últimas noticias de la industria del entretenimiento, en un programa que combina entrevistas con actores, músicos y celebridades.</desc>
+  </programme>
+  <programme start="20261215190000 -0300" stop="20261215200000 -0300" channel="univision-miami">
+    <title lang="es">Primer impacto</title>
+    <desc lang="es">Una revista que cubre las noticias de última hora y las más impactantes. Un gran equipo de periodistas ofrece completos informes del país y del mundo. El programa también cuenta con dos segmentos de salud semanales.</desc>
+  </programme>
+  <programme start="20261215200000 -0300" stop="20261215203000 -0300" channel="univision-miami">
+    <title lang="es">Noticias 23</title>
+    <desc lang="es">La mejor información con las noticias de actualidad.</desc>
+  </programme>
+  <programme start="20261215203000 -0300" stop="20261215210000 -0300" channel="univision-miami">
+    <title lang="es">Noticiero N+ Univision</title>
+    <desc lang="es">El noticiero transmite los acontecimientos mundiales que son de interés público para la comunidad hispana desde su sede en Florida e incluye reportajes de la política, el clima, los deportes, la educación, la inmigración, entre otros.</desc>
+  </programme>
+  <programme start="20261215210000 -0300" stop="20261215220000 -0300" channel="univision-miami">
+    <title lang="es">La rosa de Guadalupe</title>
+    <desc lang="es">María Inés tiene 14 años y a su corta edad sufre insuficiencia renal, por lo que sus padres deberán encontrar un trasplante para salvar su vida.</desc>
+  </programme>
+  <programme start="20261212205300 -0300" stop="20261212211800 -0300" channel="zona-tudn">
     <title lang="es">Liga MX Clips</title>
     <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261212035400 -0300" stop="20261212041800 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261212041800 -0300" stop="20261212044100 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Con un golazo de chilena, Cruz Azul remontó la final de ida y se llevó el triunfo 2-1 ante Chivas.</desc>
-  </programme>
-  <programme start="20261212044100 -0300" stop="20261212053400 -0300" channel="zona-tudn">
-    <title lang="es">Contacto deportivo</title>
-    <desc lang="es">El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.</desc>
-  </programme>
-  <programme start="20261212053400 -0300" stop="20261212055900 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Con un gol de Raphinha, el conjunto blaugrana se queda con los 3 puntos en casa frente a los Citizens.</desc>
-  </programme>
-  <programme start="20261212055900 -0300" stop="20261212062400 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212062400 -0300" stop="20261212064900 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212064900 -0300" stop="20261212082600 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol masculino amistosos internacionales</title>
-    <desc lang="es">Partido amistoso internacional. México se enfrenta a Colombia, el partido está marcado por el debut de Rafael Marquez como DT del Tricolor. Desde el M&amp;T Bank Stadium, en Baltimore, Maryland.</desc>
-  </programme>
-  <programme start="20261212082600 -0300" stop="20261212085100 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212085100 -0300" stop="20261212091600 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212091600 -0300" stop="20261212094100 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212094100 -0300" stop="20261212100600 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212100600 -0300" stop="20261212105700 -0300" channel="zona-tudn">
-    <title lang="es">MLB esta semana</title>
-    <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
-  </programme>
-  <programme start="20261212105700 -0300" stop="20261212112200 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212112200 -0300" stop="20261212114700 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212114700 -0300" stop="20261212121200 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212121200 -0300" stop="20261212123700 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212123700 -0300" stop="20261212130200 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212130200 -0300" stop="20261212132600 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Nations League Clips</title>
-    <desc lang="es">Los mejores momentos de los partidos disputados en la UEFA Nations League.</desc>
-  </programme>
-  <programme start="20261212132600 -0300" stop="20261212141700 -0300" channel="zona-tudn">
-    <title lang="es">MLB esta semana</title>
-    <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
-  </programme>
-  <programme start="20261212141700 -0300" stop="20261212144200 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212144200 -0300" stop="20261212150700 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212150700 -0300" stop="20261212153200 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212153200 -0300" stop="20261212155700 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212155700 -0300" stop="20261212162200 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212162200 -0300" stop="20261212171300 -0300" channel="zona-tudn">
-    <title lang="es">MLB esta semana</title>
-    <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
-  </programme>
-  <programme start="20261212171300 -0300" stop="20261212173800 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212173800 -0300" stop="20261212180300 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212180300 -0300" stop="20261212182600 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212182600 -0300" stop="20261212185100 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212185100 -0300" stop="20261212191600 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212191600 -0300" stop="20261212200700 -0300" channel="zona-tudn">
-    <title lang="es">MLB esta semana</title>
-    <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
-  </programme>
-  <programme start="20261212200700 -0300" stop="20261212203000 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212203000 -0300" stop="20261212205300 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
-  </programme>
-  <programme start="20261212205300 -0300" stop="20261212211600 -0300" channel="zona-tudn">
-    <title lang="es">UEFA Champions League clips</title>
-    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
   </programme>
   <programme start="20261212211600 -0300" stop="20261212213900 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
@@ -6436,17 +5901,45 @@
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
   </programme>
-  <programme start="20261213214300 -0300" stop="20261213233800 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Stadio Diego Armando Maradona.</desc>
+  <programme start="20261213210600 -0300" stop="20261213213100 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
   </programme>
-  <programme start="20261213233800 -0300" stop="20261214013100 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
+  <programme start="20261213213100 -0300" stop="20261213215600 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
   </programme>
-  <programme start="20261214013100 -0300" stop="20261214033800 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Spotify Camp Nou.</desc>
+  <programme start="20261213215600 -0300" stop="20261213222100 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261213222100 -0300" stop="20261214005100 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX en 60</title>
+    <desc lang="es">Los momentos más destacados del partido de ida de la final del Torneo Apertura 2026 de la Liga MX. Cruz Azul recibe a Guadalajara. Desde el Estadio Banorte, en Ciudad de México. Disputado el 10 de diciembre de 2026.</desc>
+  </programme>
+  <programme start="20261214005100 -0300" stop="20261214011600 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214011600 -0300" stop="20261214014100 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214014100 -0300" stop="20261214020600 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214020600 -0300" stop="20261214023100 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214023100 -0300" stop="20261214025600 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214025600 -0300" stop="20261214033800 -0300" channel="zona-tudn">
+    <title lang="es">Tercer grado deportivo</title>
+    <desc lang="es">Los analistas hablan sobre la calificación de la selección mexicana femenil al Mundial y a los Juegos Olímpicos, al derrotar a Haití. Además, examinan a los clasificados a semifinales de la Liga MX.</desc>
   </programme>
   <programme start="20261214033800 -0300" stop="20261214040300 -0300" channel="zona-tudn">
     <title lang="es">Liga MX Clips</title>
@@ -6569,6 +6062,86 @@
     <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
   </programme>
   <programme start="20261214204700 -0300" stop="20261214211000 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214211000 -0300" stop="20261214213300 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214213300 -0300" stop="20261214215600 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214215600 -0300" stop="20261214224700 -0300" channel="zona-tudn">
+    <title lang="es">MLB esta semana</title>
+    <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
+  </programme>
+  <programme start="20261214224700 -0300" stop="20261214232200 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261214232200 -0300" stop="20261214234700 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261214234700 -0300" stop="20261215001200 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261215001200 -0300" stop="20261215003700 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261215003700 -0300" stop="20261215010200 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261215010200 -0300" stop="20261215012700 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261215012700 -0300" stop="20261215015200 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261215015200 -0300" stop="20261215021700 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261215021700 -0300" stop="20261215024200 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261215024200 -0300" stop="20261215030700 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261215030700 -0300" stop="20261215031600 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261215031600 -0300" stop="20261215050900 -0300" channel="zona-tudn">
+    <title lang="es">Fútbol UEFA Champions League</title>
+    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
+  </programme>
+  <programme start="20261215050900 -0300" stop="20261215070200 -0300" channel="zona-tudn">
+    <title lang="es">Fútbol UEFA Champions League</title>
+    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
+  </programme>
+  <programme start="20261215070200 -0300" stop="20261215072500 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261215072500 -0300" stop="20261215073600 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261215073600 -0300" stop="20261215153600 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
+  </programme>
+  <programme start="20261215153600 -0300" stop="20261215233600 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Resumen de los partidos disputados por los campeones de las ligas europeas, quienes compiten por definir al campeón del prestigioso torneo.</desc>
   </programme>
