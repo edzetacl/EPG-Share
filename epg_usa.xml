@@ -96,11 +96,7 @@
   <channel id="rsn-philadelphia.eastCoast">
     <display-name>RSN PHILADELPHIA (EAST)</display-name>
   </channel>
-  <programme start="20261219040042 -0300" stop="20261219043352 -0300" channel="1786.13go">
-    <title lang="es">Río Oscuro</title>
-    <desc lang="es">Río Oscuro | Capítulo 43 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
-  </programme>
-  <programme start="20261219043352 -0300" stop="20261219053431 -0300" channel="1786.13go">
+  <programme start="20261219043431 -0300" stop="20261219053431 -0300" channel="1786.13go">
     <title lang="es">La torre de Mabel</title>
     <desc lang="es">La Torre de Mabel | Capítulo 103 | </desc>
   </programme>
@@ -191,6 +187,10 @@
   <programme start="20261220023502 -0300" stop="20261220033540 -0300" channel="1786.13go">
     <title lang="es">La torre de Mabel</title>
     <desc lang="es">La Torre de Mabel | Capítulo 103 | </desc>
+  </programme>
+  <programme start="20261220033540 -0300" stop="20261220043502 -0300" channel="1786.13go">
+    <title lang="es">Río Oscuro</title>
+    <desc lang="es">Río Oscuro | Capítulo 43 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
   <programme start="20261219040055 -0300" stop="20261219045206 -0300" channel="1793.13go">
     <title lang="es">City Tour On Tour: España</title>
@@ -368,11 +368,7 @@
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares que Hablan | Temporada 14 | Capítulo 07 | </desc>
   </programme>
-  <programme start="20261219030046 -0300" stop="20261219043645 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
-  </programme>
-  <programme start="20261219043645 -0300" stop="20261219053533 -0300" channel="1844.13go">
+  <programme start="20261219043847 -0300" stop="20261219053533 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
     <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
   </programme>
@@ -463,6 +459,10 @@
   <programme start="20261220022216 -0300" stop="20261220025604 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
     <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+  </programme>
+  <programme start="20261220025604 -0300" stop="20261220043953 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
   </programme>
   <programme start="20261218055903 -0300" stop="20261218061556 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
