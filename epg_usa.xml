@@ -1432,10 +1432,6 @@
     <title lang="es">España vs Argentina | Mundial 2026</title>
     <desc lang="es">Mundial 2026 | Mundial 2026</desc>
   </programme>
-  <programme start="20261219033400 -0300" stop="20261219042300 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Thomas rises to the challenge of being a single father.</desc>
-  </programme>
   <programme start="20261219042300 -0300" stop="20261219051200 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">Shep confronts Craig about the nature of his legal career.</desc>
@@ -1548,6 +1544,10 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Whitney is in the hot seat; Chelsea hosts a party.</desc>
   </programme>
+  <programme start="20261220040800 -0300" stop="20261220045700 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Kathryn opens up; Craig becomes the town gossip.</desc>
+  </programme>
   <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="bravo.eastCoast">
     <title lang="en">The Real Housewives of New Jersey</title>
     <desc lang="en">Joe and Melissa hope to make money with their new business.</desc>
@@ -1647,6 +1647,10 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Shep takes the heat when Craig and Austen question him.</desc>
   </programme>
+  <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Angie introduces her friend Monica to the ladies.</desc>
+  </programme>
   <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="bravo.westCoast">
     <title lang="en">The Real Housewives of New Jersey</title>
     <desc lang="en">Someone new gets involved in a confrontation.</desc>
@@ -1745,6 +1749,10 @@
   <programme start="20261220030000 -0300" stop="20261220040000 -0300" channel="bravo.westCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">Allie cancels a date with Whitner; Patricia hosts a brunch.</desc>
+  </programme>
+  <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Whitner throws a dinner party hoping to win back Allie.</desc>
   </programme>
   <programme start="20261219000009 -0300" stop="20261219001115 -0300" channel="entchannel.40media">
     <title lang="es">Smiling Friends</title>
@@ -5929,6 +5937,10 @@
     <title lang="en">Caso cerrado</title>
     <desc lang="en">Marlon tiene fantasías con una actriz porno.</desc>
   </programme>
+  <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
   <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="nbc-universo.westCoast">
     <title lang="en">La Doña</title>
     <desc lang="en">Altagracia cita a Saúl para llegar a un acuerdo.</desc>
@@ -6009,12 +6021,8 @@
     <title lang="en">Viña del Mar 2026</title>
     <desc lang="en">Pet Shop Boys y Matteo Bocelli llenan la noche de música.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261220033000 -0300" channel="nbc.eastCoast">
+  <programme start="20261219043000 -0300" stop="20261220040000 -0300" channel="nbc.eastCoast">
     <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261219040000 -0300" stop="20261219043000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias en la noche AHORA</title>
-    <desc lang="en">Un resumen de las noticias más importantes antes de terminar el día.</desc>
   </programme>
   <programme start="20261219043000 -0300" stop="20261219050000 -0300" channel="noticias-telemundo-ahora.eastCoast">
     <title lang="en">Noticias en la noche AHORA</title>
@@ -6196,9 +6204,9 @@
     <title lang="en">Noticias Telemundo</title>
     <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261219033900 -0300" stop="20261219042800 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Lisa Vanderpump strives to stop animal cruelty in Hong Kong.</desc>
+  <programme start="20261220040000 -0300" stop="20261220043000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
   <programme start="20261219042800 -0300" stop="20261219051700 -0300" channel="real-housewives-vault.eastCoast">
     <title lang="en">The Real Housewives of Beverly Hills</title>
@@ -6312,8 +6320,9 @@
     <title lang="en">The Real Housewives of Beverly Hills</title>
     <desc lang="en">Dorit launches her swim-wear line; Erika is shaken by news.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219043000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">49ers Now</title>
+  <programme start="20261220035300 -0300" stop="20261220044200 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Dorit searches for the perfect birthday gift for PK.</desc>
   </programme>
   <programme start="20261219043000 -0300" stop="20261219050000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">49ers: In the Huddle</title>
@@ -6455,8 +6464,9 @@
     <title lang="en">49ers: In the Huddle</title>
     <desc lang="en">Showcasing the week&apos;s popular features and stories on 49ers.com.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219043000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+  <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
   </programme>
   <programme start="20261219043000 -0300" stop="20261219050000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">Tired of Pain? Go Drug-Free</title>
@@ -6598,6 +6608,9 @@
   <programme start="20261220030000 -0300" stop="20261220040000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">World Poker Tour</title>
     <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
+  </programme>
+  <programme start="20261220040000 -0300" stop="20261220043000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
   </programme>
   <programme start="20261219040000 -0300" stop="20261219060000 -0300" channel="rsn-california.eastCoast">
     <title lang="en">NBA Basketball</title>
@@ -6745,6 +6758,10 @@
     <title lang="en">United Fight Alliance</title>
     <desc lang="en">United Fight Alliance features top-ranked fighters, up-and-coming fighters, footage and more.</desc>
   </programme>
+  <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">World Championship Kickboxing</title>
+    <desc lang="en">Highlights from some of the world&apos;s greatest kickboxing matches.</desc>
+  </programme>
   <programme start="20261219023000 -0300" stop="20261219050000 -0300" channel="rsn-philadelphia.eastCoast">
     <title lang="en">NHL Hockey</title>
     <desc lang="en">The world’s best players face off for the chance to lift the greatest trophy in sports, the Stanley Cup.</desc>
@@ -6849,6 +6866,10 @@
   <programme start="20261220033000 -0300" stop="20261220040000 -0300" channel="rsn-philadelphia.eastCoast">
     <title lang="en">Best Mattress Topper Ever!</title>
     <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261220040000 -0300" stop="20261220043000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
   </programme>
   <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="telemundo-al-dia.eastCoast">
     <title lang="en">Exatlón Estados Unidos: Arena Extrema</title>
@@ -6998,6 +7019,10 @@
     <title lang="en">Juego de villanos</title>
     <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
   </programme>
+  <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Juego de villanos</title>
+    <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
+  </programme>
   <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Puesta a punto</title>
     <desc lang="en">Debate, análisis e información con expertos del deporte. Opiniones sólidas y llenas de experiencia.</desc>
@@ -7064,6 +7089,10 @@
   </programme>
   <programme start="20261220020000 -0300" stop="20261220040000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Fútbol Serie A</title>
+  </programme>
+  <programme start="20261220040000 -0300" stop="20261220060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 16 de la Serie A 2026-27.</desc>
   </programme>
   <programme start="20261218200000 -0300" stop="20261218210000 -0300" channel="unimas-east">
     <title lang="es">Como dice el dicho</title>
