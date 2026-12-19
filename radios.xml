@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv date="20261219074536 " generator-info-name="Python XMLTV Generator">
+<tv date="20261219075234 " generator-info-name="Python XMLTV Generator">
   <channel id="ADNRadio.cl"><display-name>ADN</display-name></channel>
   <channel id="USACH.cl"><display-name>USACH</display-name></channel>
   <channel id="Agricultura.cl"><display-name>Agricultura</display-name></channel>
@@ -18,6 +18,13 @@
   <channel id="DeportesExtra.cl"><display-name>Deportes Extra</display-name></channel>
   <channel id="UpRadio.cl"><display-name>Up! Radio - Llénate de Energía</display-name></channel>
   <channel id="RadioTr3s.cl"><display-name>Radio Tr3s - Grandes Exitos en Español</display-name></channel>
+  <channel id="Tropimix.cl"><display-name>Tropimix Radio - Tropical de Verdad</display-name></channel>
+  <channel id="Wapp.cl"><display-name>Wapp TV</display-name></channel>
+  <channel id="SilverTV.cl"><display-name>Silver TV</display-name></channel>
+  <channel id="AtacamaTV.cl"><display-name>Atacama TV</display-name></channel>
+  <channel id="RitoqueTV.cl"><display-name>Ritoque TV</display-name></channel>
+  <channel id="GirovisualTV.cl"><display-name>Girovisual TV</display-name></channel>
+  <channel id="Canal4Lota.cl"><display-name>Canal 4 de Lota</display-name></channel>
   <channel id="RTCTV.cl"><display-name>RTC TV Tarapaca</display-name></channel>
   <channel id="AntofagastaTV.cl"><display-name>Antofagasta TV</display-name></channel>
   <channel id="HolvoetTV.cl"><display-name>Holvoet TV Copiapo</display-name></channel>
@@ -678,6 +685,230 @@
   <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="RadioTr3s.cl">
     <title lang="es">Radio Tr3s - Grandes Exitos en Español</title>
     <desc lang="es">Radio Tr3s - Grandes Exitos en Español</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="Tropimix.cl">
+    <title lang="es">Tropimix Radio - Tropical de Verdad</title>
+    <desc lang="es">Tropimix Radio - Tropical de Verdad</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="Wapp.cl">
+    <title lang="es">Wapp TV</title>
+    <desc lang="es">Programacion Wapp TV</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="SilverTV.cl">
+    <title lang="es">Silver TV</title>
+    <desc lang="es">Programación principalmente enfocada en el Adulto Mayor</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="AtacamaTV.cl">
+    <title lang="es">Atacama TV</title>
+    <desc lang="es">Programacion Atacama TV</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="RitoqueTV.cl">
+    <title lang="es">Ritoque TV</title>
+    <desc lang="es">Programacion Ritoque TV</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="GirovisualTV.cl">
+    <title lang="es">Girovisual TV</title>
+    <desc lang="es">Programacion Girovisual TV</desc>
+  </programme>
+  <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261219060000 -0300" stop="20261219120000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261219120000 -0300" stop="20261219180000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261219180000 -0300" stop="20261220000000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261220000000 -0300" stop="20261220060000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220120000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261220120000 -0300" stop="20261220180000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
+  </programme>
+  <programme start="20261220180000 -0300" stop="20261221000000 -0300" channel="Canal4Lota.cl">
+    <title lang="es">Canal 4 de Lota</title>
+    <desc lang="es">Programacion Canal 4 de Lota</desc>
   </programme>
   <programme start="20261219000000 -0300" stop="20261219060000 -0300" channel="RTCTV.cl">
     <title lang="es">RTC TV Tarapaca</title>
