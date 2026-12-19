@@ -96,11 +96,7 @@
   <channel id="rsn-philadelphia.eastCoast">
     <display-name>RSN PHILADELPHIA (EAST)</display-name>
   </channel>
-  <programme start="20261219043431 -0300" stop="20261219053431 -0300" channel="1786.13go">
-    <title lang="es">La torre de Mabel</title>
-    <desc lang="es">La Torre de Mabel | Capítulo 103 | </desc>
-  </programme>
-  <programme start="20261219053432 -0300" stop="20261219064131 -0300" channel="1786.13go">
+  <programme start="20261219054921 -0300" stop="20261219064131 -0300" channel="1786.13go">
     <title lang="es">Brujas</title>
     <desc lang="es">BRUJAS - CAPÍTULO 33 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
@@ -192,11 +188,11 @@
     <title lang="es">Río Oscuro</title>
     <desc lang="es">Río Oscuro | Capítulo 43 | Una madre visita un misterioso pueblo en busca de su hijo Manuel que ha desaparecido misteriosamente.</desc>
   </programme>
-  <programme start="20261219040055 -0300" stop="20261219045206 -0300" channel="1793.13go">
-    <title lang="es">City Tour On Tour: España</title>
-    <desc lang="es">City Tour On Tour: España | Madrid, Comillas, San Sebastián | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
+  <programme start="20261220043502 -0300" stop="20261220053540 -0300" channel="1786.13go">
+    <title lang="es">La torre de Mabel</title>
+    <desc lang="es">La Torre de Mabel | Capítulo 103 | </desc>
   </programme>
-  <programme start="20261219045207 -0300" stop="20261219055618 -0300" channel="1793.13go">
+  <programme start="20261219050058 -0300" stop="20261219055618 -0300" channel="1793.13go">
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares que hablan | Antofagasta | </desc>
   </programme>
@@ -280,11 +276,11 @@
     <title lang="es">City Tour On Tour: España</title>
     <desc lang="es">City Tour On Tour: España | Córdoba, Ronda, Toledo | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
   </programme>
-  <programme start="20261219030029 -0300" stop="20261219045641 -0300" channel="1814.13go">
-    <title lang="es">Amor Ciego 2</title>
-    <desc lang="es">Amor Ciego 2 | Capítulo 23 | </desc>
+  <programme start="20261220040116 -0300" stop="20261220045321 -0300" channel="1793.13go">
+    <title lang="es">City Tour On Tour: España</title>
+    <desc lang="es">City Tour On Tour: España | Madrid, Comillas, San Sebastián | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
   </programme>
-  <programme start="20261219045641 -0300" stop="20261219072325 -0300" channel="1814.13go">
+  <programme start="20261219054748 -0300" stop="20261219072325 -0300" channel="1814.13go">
     <title lang="es">El Gran Truco</title>
     <desc lang="es">El Gran Truco | Capítulo 08 | </desc>
   </programme>
@@ -332,9 +328,9 @@
     <title lang="es">Mundos Opuestos</title>
     <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 125 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
   </programme>
-  <programme start="20261219035905 -0300" stop="20261219053339 -0300" channel="1828.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 06 | </desc>
+  <programme start="20261220030434 -0300" stop="20261220050343 -0300" channel="1814.13go">
+    <title lang="es">Amor Ciego 2</title>
+    <desc lang="es">Amor Ciego 2 | Capítulo 23 | </desc>
   </programme>
   <programme start="20261219053339 -0300" stop="20261219070321 -0300" channel="1828.13go">
     <title lang="es">Lugares que Hablan</title>
@@ -368,11 +364,11 @@
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares que Hablan | Temporada 14 | Capítulo 07 | </desc>
   </programme>
-  <programme start="20261219044048 -0300" stop="20261219053533 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+  <programme start="20261219181651 -0300" stop="20261219195125 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 06 | </desc>
   </programme>
-  <programme start="20261219053534 -0300" stop="20261219061913 -0300" channel="1844.13go">
+  <programme start="20261219054051 -0300" stop="20261219061913 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
     <desc lang="es">Vengaboys | Viña 2001 | </desc>
   </programme>
@@ -463,6 +459,10 @@
   <programme start="20261220025604 -0300" stop="20261220043953 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
     <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261220043953 -0300" stop="20261220053839 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
   </programme>
   <programme start="20261218055903 -0300" stop="20261218061556 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
@@ -1432,10 +1432,6 @@
     <title lang="es">España vs Argentina | Mundial 2026</title>
     <desc lang="es">Mundial 2026 | Mundial 2026</desc>
   </programme>
-  <programme start="20261219042300 -0300" stop="20261219051200 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Shep confronts Craig about the nature of his legal career.</desc>
-  </programme>
   <programme start="20261219051200 -0300" stop="20261219060100 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">Shep and Chelsea share a romantic evening.</desc>
@@ -1548,9 +1544,9 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Kathryn opens up; Craig becomes the town gossip.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="bravo.eastCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Joe and Melissa hope to make money with their new business.</desc>
+  <programme start="20261220045700 -0300" stop="20261220054600 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Chelsea learns Austen has been badmouthing her around town.</desc>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="bravo.eastCoast">
     <title lang="en">The Real Housewives of New Jersey</title>
@@ -1651,9 +1647,9 @@
     <title lang="en">The Real Housewives of Salt Lake City</title>
     <desc lang="en">Angie introduces her friend Monica to the ladies.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="bravo.westCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Someone new gets involved in a confrontation.</desc>
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Lisa and Meredith meet up to talk out their issues.</desc>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="bravo.westCoast">
     <title lang="en">The Real Housewives of New Jersey</title>
@@ -1753,6 +1749,10 @@
   <programme start="20261220040000 -0300" stop="20261220050000 -0300" channel="bravo.westCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">Whitner throws a dinner party hoping to win back Allie.</desc>
+  </programme>
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Austen and Craig&apos;s rekindled friendship raises eyebrows.</desc>
   </programme>
   <programme start="20261219000009 -0300" stop="20261219001115 -0300" channel="entchannel.40media">
     <title lang="es">Smiling Friends</title>
@@ -5715,10 +5715,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e29639a164a70c573210ab8c1035dfc1?w=400" />
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">The detective in a disappearance comes under scrutiny.</desc>
-  </programme>
   <programme start="20261219050000 -0300" stop="20261219070000 -0300" channel="nbc-news.eastCoast">
     <title lang="en">Dateline NBC</title>
     <desc lang="en">A young woman is found dead in a field in Wisconsin.</desc>
@@ -5800,6 +5796,10 @@
     <title lang="en">Dateline NBC</title>
     <desc lang="en">An arrest is made five years after a mother disappeared.</desc>
   </programme>
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A college senior is shot and killed in a public park.</desc>
+  </programme>
   <programme start="20261219013000 -0300" stop="20261219063000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">PGA Tour Champions Golf</title>
     <desc lang="en">Golfing action from the PGA Tour Champions.</desc>
@@ -5861,9 +5861,8 @@
   <programme start="20261220003000 -0300" stop="20261220050000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">Supermotocross World Championships</title>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Los concursantes y las enseñanzas de la profesora del amor.</desc>
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">National Heads-Up Poker Championship</title>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">12 corazones</title>
@@ -5941,9 +5940,9 @@
     <title lang="en">12 corazones</title>
     <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">La Doña</title>
-    <desc lang="en">Altagracia cita a Saúl para llegar a un acuerdo.</desc>
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Pide revelen paradero de una pareja desaparecida.</desc>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="nbc-universo.westCoast">
     <title lang="en">Caso cerrado</title>
@@ -6021,16 +6020,12 @@
     <title lang="en">Viña del Mar 2026</title>
     <desc lang="en">Pet Shop Boys y Matteo Bocelli llenan la noche de música.</desc>
   </programme>
-  <programme start="20261219043000 -0300" stop="20261220040000 -0300" channel="nbc.eastCoast">
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Muere en una celda policial sin agua y sin comida.</desc>
+  </programme>
+  <programme start="20261219053000 -0300" stop="20261220050000 -0300" channel="nbc.eastCoast">
     <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261219043000 -0300" stop="20261219050000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias en la noche AHORA</title>
-    <desc lang="en">Un resumen de las noticias más importantes antes de terminar el día.</desc>
-  </programme>
-  <programme start="20261219050000 -0300" stop="20261219053000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
   <programme start="20261219053000 -0300" stop="20261219060000 -0300" channel="noticias-telemundo-ahora.eastCoast">
     <title lang="en">Noticias Telemundo en la noche</title>
@@ -6208,9 +6203,13 @@
     <title lang="en">Noticias Telemundo</title>
     <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
   </programme>
-  <programme start="20261219042800 -0300" stop="20261219051700 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Dorit and Erika continue to rock the boat in Hong Kong.</desc>
+  <programme start="20261220043000 -0300" stop="20261220050000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo</title>
+    <desc lang="en">Extensión del noticiero semanal con las últimas noticias.</desc>
+  </programme>
+  <programme start="20261220050000 -0300" stop="20261220053000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
   <programme start="20261219051700 -0300" stop="20261219060600 -0300" channel="real-housewives-vault.eastCoast">
     <title lang="en">The Real Housewives of Beverly Hills</title>
@@ -6324,9 +6323,9 @@
     <title lang="en">The Real Housewives of Beverly Hills</title>
     <desc lang="en">Dorit searches for the perfect birthday gift for PK.</desc>
   </programme>
-  <programme start="20261219043000 -0300" stop="20261219050000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">49ers: In the Huddle</title>
-    <desc lang="en">Showcasing the week&apos;s popular features and stories on 49ers.com.</desc>
+  <programme start="20261220044200 -0300" stop="20261220053100 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Dorit shocks her husband with an extravagant birthday party.</desc>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219070000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">NBA Basketball</title>
@@ -6468,12 +6467,8 @@
     <title lang="en">World Poker Tour</title>
     <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
   </programme>
-  <programme start="20261219043000 -0300" stop="20261219050000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Tired of Pain? Go Drug-Free</title>
-  </programme>
-  <programme start="20261219050000 -0300" stop="20261219053000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
-    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  <programme start="20261220050000 -0300" stop="20261220053000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Now</title>
   </programme>
   <programme start="20261219053000 -0300" stop="20261219060000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">Tired of Pain? Go Drug-Free</title>
@@ -6611,6 +6606,10 @@
   </programme>
   <programme start="20261220040000 -0300" stop="20261220043000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+  </programme>
+  <programme start="20261220043000 -0300" stop="20261220053000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
   <programme start="20261219040000 -0300" stop="20261219060000 -0300" channel="rsn-california.eastCoast">
     <title lang="en">NBA Basketball</title>
@@ -6762,13 +6761,9 @@
     <title lang="en">World Championship Kickboxing</title>
     <desc lang="en">Highlights from some of the world&apos;s greatest kickboxing matches.</desc>
   </programme>
-  <programme start="20261219023000 -0300" stop="20261219050000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">NHL Hockey</title>
-    <desc lang="en">The world’s best players face off for the chance to lift the greatest trophy in sports, the Stanley Cup.</desc>
-  </programme>
-  <programme start="20261219050000 -0300" stop="20261219053000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Birds Huddle</title>
-    <desc lang="en">Get the latest news, analysis, commentary and opinion surrounding the Eagles and the NFL.</desc>
+  <programme start="20261220050000 -0300" stop="20261220053000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Pro Football Weekly</title>
+    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
   </programme>
   <programme start="20261219053000 -0300" stop="20261219060000 -0300" channel="rsn-philadelphia.eastCoast">
     <title lang="en">Tired of Pain? Go Drug-Free</title>
@@ -6871,9 +6866,13 @@
     <title lang="en">Paid Programming</title>
     <desc lang="en">Paid programming.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Exatlón Estados Unidos: Arena Extrema</title>
-    <desc lang="en">Veinte deportistas compiten por 400 000 dólares en circuitos llamados Vértigo, Tóxico y Olímpico.</desc>
+  <programme start="20261220043000 -0300" stop="20261220050000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
+  </programme>
+  <programme start="20261220050000 -0300" stop="20261220053000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="telemundo-al-dia.eastCoast">
     <title lang="en">Milagros de Navidad</title>
@@ -7023,9 +7022,9 @@
     <title lang="en">Juego de villanos</title>
     <desc lang="en">Dieciocho villanos compiten por el título de &quot;Emperador de los Villanos&quot; y 200 mil dólares.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219050000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Puesta a punto</title>
-    <desc lang="en">Debate, análisis e información con expertos del deporte. Opiniones sólidas y llenas de experiencia.</desc>
+  <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">Persiguiendo injusticias</title>
+    <desc lang="en">Casos de crímenes controversiales, entrevistas e información clave sobre evidencias.</desc>
   </programme>
   <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Mundo PX sports</title>
