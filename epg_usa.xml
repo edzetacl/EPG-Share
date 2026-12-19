@@ -96,19 +96,7 @@
   <channel id="rsn-philadelphia.eastCoast">
     <display-name>RSN PHILADELPHIA (EAST)</display-name>
   </channel>
-  <programme start="20261219054921 -0300" stop="20261219064131 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 33 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261219064131 -0300" stop="20261219074202 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 34 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261219074202 -0300" stop="20261219084449 -0300" channel="1786.13go">
-    <title lang="es">Brujas</title>
-    <desc lang="es">BRUJAS - CAPÍTULO 35 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
-  </programme>
-  <programme start="20261219084450 -0300" stop="20261219094534 -0300" channel="1786.13go">
+  <programme start="20261219084529 -0300" stop="20261219094534 -0300" channel="1786.13go">
     <title lang="es">Brujas</title>
     <desc lang="es">BRUJAS - CAPÍTULO 36 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
@@ -192,19 +180,19 @@
     <title lang="es">La torre de Mabel</title>
     <desc lang="es">La Torre de Mabel | Capítulo 103 | </desc>
   </programme>
-  <programme start="20261219050058 -0300" stop="20261219055618 -0300" channel="1793.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que hablan | Antofagasta | </desc>
+  <programme start="20261220053540 -0300" stop="20261220064236 -0300" channel="1786.13go">
+    <title lang="es">Brujas</title>
+    <desc lang="es">BRUJAS - CAPÍTULO 33 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261219055618 -0300" stop="20261219065553 -0300" channel="1793.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que hablan | La Tirana | </desc>
+  <programme start="20261220064236 -0300" stop="20261220074307 -0300" channel="1786.13go">
+    <title lang="es">Brujas</title>
+    <desc lang="es">BRUJAS - CAPÍTULO 34 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261219065553 -0300" stop="20261219074453 -0300" channel="1793.13go">
-    <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares que hablan | Icalma | </desc>
+  <programme start="20261220074307 -0300" stop="20261220084551 -0300" channel="1786.13go">
+    <title lang="es">Brujas</title>
+    <desc lang="es">BRUJAS - CAPÍTULO 35 | Vicente ha muerto repentinamente, y Beatriz decide averiguar quién es la persona responsable en esta historia que involucra a un hombre y cinco profesionales del servicio.</desc>
   </programme>
-  <programme start="20261219074453 -0300" stop="20261219085627 -0300" channel="1793.13go">
+  <programme start="20261219080103 -0300" stop="20261219085627 -0300" channel="1793.13go">
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares que hablan | Iquique | </desc>
   </programme>
@@ -280,65 +268,77 @@
     <title lang="es">City Tour On Tour: España</title>
     <desc lang="es">City Tour On Tour: España | Madrid, Comillas, San Sebastián | Federico Sánchez y Marcelo Comparini recorren históricos lugares del mundo.</desc>
   </programme>
-  <programme start="20261219054748 -0300" stop="20261219072325 -0300" channel="1814.13go">
-    <title lang="es">El Gran Truco</title>
-    <desc lang="es">El Gran Truco | Capítulo 08 | </desc>
-  </programme>
-  <programme start="20261219072325 -0300" stop="20261219084655 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 12 | </desc>
-  </programme>
-  <programme start="20261219084655 -0300" stop="20261219111104 -0300" channel="1814.13go">
-    <title lang="es">1810</title>
-    <desc lang="es">1810 - CAPÍTULO 23 | </desc>
-  </programme>
-  <programme start="20261219111104 -0300" stop="20261219122825 -0300" channel="1814.13go">
-    <title lang="es">El Gran Truco</title>
-    <desc lang="es">El Gran Truco | Capítulo 08 | </desc>
-  </programme>
-  <programme start="20261219122825 -0300" stop="20261219135155 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 12 | </desc>
-  </programme>
-  <programme start="20261219135155 -0300" stop="20261219161604 -0300" channel="1814.13go">
-    <title lang="es">1810</title>
-    <desc lang="es">1810 - CAPÍTULO 23 | </desc>
-  </programme>
-  <programme start="20261219161604 -0300" stop="20261219173325 -0300" channel="1814.13go">
-    <title lang="es">El Gran Truco</title>
-    <desc lang="es">El Gran Truco | Capítulo 08 | </desc>
-  </programme>
-  <programme start="20261219173325 -0300" stop="20261219185655 -0300" channel="1814.13go">
-    <title lang="es">Contra Viento y Marea</title>
-    <desc lang="es">Contra viento y marea | Capítulo 12 | </desc>
-  </programme>
-  <programme start="20261219185655 -0300" stop="20261219201425 -0300" channel="1814.13go">
-    <title lang="es">El Gran Truco</title>
-    <desc lang="es">El Gran Truco | Capítulo 08 | </desc>
-  </programme>
-  <programme start="20261219201425 -0300" stop="20261219230434 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 125 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261219230434 -0300" stop="20261220010343 -0300" channel="1814.13go">
-    <title lang="es">Amor Ciego 2</title>
-    <desc lang="es">Amor Ciego 2 | Capítulo 23 | </desc>
-  </programme>
-  <programme start="20261220010343 -0300" stop="20261220030434 -0300" channel="1814.13go">
-    <title lang="es">Mundos Opuestos</title>
-    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 125 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
-  </programme>
-  <programme start="20261220030434 -0300" stop="20261220050343 -0300" channel="1814.13go">
-    <title lang="es">Amor Ciego 2</title>
-    <desc lang="es">Amor Ciego 2 | Capítulo 23 | </desc>
-  </programme>
-  <programme start="20261219053339 -0300" stop="20261219070321 -0300" channel="1828.13go">
+  <programme start="20261220045321 -0300" stop="20261220055730 -0300" channel="1793.13go">
     <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 05 | </desc>
+    <desc lang="es">Lugares que hablan | Antofagasta | </desc>
   </programme>
-  <programme start="20261219070321 -0300" stop="20261219084039 -0300" channel="1828.13go">
+  <programme start="20261220055730 -0300" stop="20261220065704 -0300" channel="1793.13go">
     <title lang="es">Lugares que Hablan</title>
-    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 04 | </desc>
+    <desc lang="es">Lugares que hablan | La Tirana | </desc>
+  </programme>
+  <programme start="20261220065704 -0300" stop="20261220074602 -0300" channel="1793.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares que hablan | Icalma | </desc>
+  </programme>
+  <programme start="20261219073110 -0300" stop="20261219085614 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 09 | </desc>
+  </programme>
+  <programme start="20261219085615 -0300" stop="20261219102620 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 10 | </desc>
+  </programme>
+  <programme start="20261219102621 -0300" stop="20261219120132 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 11 | </desc>
+  </programme>
+  <programme start="20261219120132 -0300" stop="20261219132438 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 12 | </desc>
+  </programme>
+  <programme start="20261219132439 -0300" stop="20261219145547 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 08 | </desc>
+  </programme>
+  <programme start="20261219145547 -0300" stop="20261219162221 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 09 | </desc>
+  </programme>
+  <programme start="20261219162221 -0300" stop="20261219175227 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 10 | </desc>
+  </programme>
+  <programme start="20261219175228 -0300" stop="20261219192738 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 11 | </desc>
+  </programme>
+  <programme start="20261219192738 -0300" stop="20261219205044 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 12 | </desc>
+  </programme>
+  <programme start="20261219205045 -0300" stop="20261219221100 -0300" channel="1814.13go">
+    <title lang="es">Mundos Opuestos</title>
+    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 121 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
+  </programme>
+  <programme start="20261219221101 -0300" stop="20261219235852 -0300" channel="1814.13go">
+    <title lang="es">Mundos Opuestos</title>
+    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 122 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
+  </programme>
+  <programme start="20261219235852 -0300" stop="20261220021331 -0300" channel="1814.13go">
+    <title lang="es">Mundos Opuestos</title>
+    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 123 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
+  </programme>
+  <programme start="20261220021331 -0300" stop="20261220041745 -0300" channel="1814.13go">
+    <title lang="es">Mundos Opuestos</title>
+    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 124 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
+  </programme>
+  <programme start="20261220041746 -0300" stop="20261220053004 -0300" channel="1814.13go">
+    <title lang="es">Mundos Opuestos</title>
+    <desc lang="es">Mundos Opuestos, de qué lado estás | Capítulo 121 | El pasado y el futuro se unen, para definir quienes son los mejores competidores.</desc>
+  </programme>
+  <programme start="20261220053005 -0300" stop="20261220073859 -0300" channel="1814.13go">
+    <title lang="es">Contra Viento y Marea</title>
+    <desc lang="es">Contra viento y marea | Capítulo 08 | </desc>
   </programme>
   <programme start="20261219084039 -0300" stop="20261219101754 -0300" channel="1828.13go">
     <title lang="es">Lugares que Hablan</title>
@@ -368,255 +368,263 @@
     <title lang="es">Lugares que Hablan</title>
     <desc lang="es">Lugares Que Hablan | T14 | Capítulo 06 | </desc>
   </programme>
-  <programme start="20261219054051 -0300" stop="20261219061913 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Vengaboys | Viña 2001 | </desc>
+  <programme start="20261219195125 -0300" stop="20261219212107 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 05 | </desc>
   </programme>
-  <programme start="20261219061913 -0300" stop="20261219065302 -0300" channel="1844.13go">
-    <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+  <programme start="20261219212107 -0300" stop="20261219225825 -0300" channel="1828.13go">
+    <title lang="es">Lugares que Hablan</title>
+    <desc lang="es">Lugares Que Hablan | T14 | Capítulo 04 | </desc>
   </programme>
-  <programme start="20261219065303 -0300" stop="20261219083953 -0300" channel="1844.13go">
+  <programme start="20261219083007 -0300" stop="20261219092934 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+    <desc lang="es">Calle 13 | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219083953 -0300" stop="20261219093839 -0300" channel="1844.13go">
+  <programme start="20261219092935 -0300" stop="20261219101801 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+    <desc lang="es">Pettinellis | Viña 2004 | </desc>
   </programme>
-  <programme start="20261219093839 -0300" stop="20261219102216 -0300" channel="1844.13go">
+  <programme start="20261219101802 -0300" stop="20261219105343 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Vengaboys | Viña 2001 | </desc>
+    <desc lang="es">Ráfaga | Viña 2001 | </desc>
   </programme>
-  <programme start="20261219102216 -0300" stop="20261219105604 -0300" channel="1844.13go">
+  <programme start="20261219105343 -0300" stop="20261219122230 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+    <desc lang="es">Chayanne | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219105604 -0300" stop="20261219123953 -0300" channel="1844.13go">
+  <programme start="20261219122230 -0300" stop="20261219132944 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+    <desc lang="es">Calle 13 | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219123953 -0300" stop="20261219133839 -0300" channel="1844.13go">
+  <programme start="20261219132945 -0300" stop="20261219141811 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+    <desc lang="es">Pettinellis | Viña 2004 | </desc>
   </programme>
-  <programme start="20261219133839 -0300" stop="20261219142216 -0300" channel="1844.13go">
+  <programme start="20261219141812 -0300" stop="20261219145353 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Vengaboys | Viña 2001 | </desc>
+    <desc lang="es">Ráfaga | Viña 2001 | </desc>
   </programme>
-  <programme start="20261219142216 -0300" stop="20261219145604 -0300" channel="1844.13go">
+  <programme start="20261219145353 -0300" stop="20261219162240 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+    <desc lang="es">Chayanne | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219145604 -0300" stop="20261219163953 -0300" channel="1844.13go">
+  <programme start="20261219162240 -0300" stop="20261219172954 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+    <desc lang="es">Calle 13 | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219163953 -0300" stop="20261219173839 -0300" channel="1844.13go">
+  <programme start="20261219172955 -0300" stop="20261219181821 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+    <desc lang="es">Pettinellis | Viña 2004 | </desc>
   </programme>
-  <programme start="20261219173839 -0300" stop="20261219182216 -0300" channel="1844.13go">
+  <programme start="20261219181822 -0300" stop="20261219185403 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Vengaboys | Viña 2001 | </desc>
+    <desc lang="es">Ráfaga | Viña 2001 | </desc>
   </programme>
-  <programme start="20261219182216 -0300" stop="20261219185604 -0300" channel="1844.13go">
+  <programme start="20261219185403 -0300" stop="20261219202250 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+    <desc lang="es">Chayanne | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219185604 -0300" stop="20261219203953 -0300" channel="1844.13go">
+  <programme start="20261219202251 -0300" stop="20261219213004 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+    <desc lang="es">Calle 13 | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219203953 -0300" stop="20261219213839 -0300" channel="1844.13go">
+  <programme start="20261219213005 -0300" stop="20261219221831 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+    <desc lang="es">Pettinellis | Viña 2004 | </desc>
   </programme>
-  <programme start="20261219213839 -0300" stop="20261219222216 -0300" channel="1844.13go">
+  <programme start="20261219221832 -0300" stop="20261219225414 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Vengaboys | Viña 2001 | </desc>
+    <desc lang="es">Ráfaga | Viña 2001 | </desc>
   </programme>
-  <programme start="20261219222216 -0300" stop="20261219225604 -0300" channel="1844.13go">
+  <programme start="20261219225414 -0300" stop="20261220002300 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+    <desc lang="es">Chayanne | Viña 2008 | </desc>
   </programme>
-  <programme start="20261219225604 -0300" stop="20261220003953 -0300" channel="1844.13go">
+  <programme start="20261220002301 -0300" stop="20261220013014 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+    <desc lang="es">Calle 13 | Viña 2008 | </desc>
   </programme>
-  <programme start="20261220003953 -0300" stop="20261220013839 -0300" channel="1844.13go">
+  <programme start="20261220013015 -0300" stop="20261220021841 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+    <desc lang="es">Pettinellis | Viña 2004 | </desc>
   </programme>
-  <programme start="20261220013839 -0300" stop="20261220022216 -0300" channel="1844.13go">
+  <programme start="20261220021842 -0300" stop="20261220025424 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Vengaboys | Viña 2001 | </desc>
+    <desc lang="es">Ráfaga | Viña 2001 | </desc>
   </programme>
-  <programme start="20261220022216 -0300" stop="20261220025604 -0300" channel="1844.13go">
+  <programme start="20261220025424 -0300" stop="20261220042310 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Luis Fonsi | Viña 2004 | </desc>
+    <desc lang="es">Chayanne | Viña 2008 | </desc>
   </programme>
-  <programme start="20261220025604 -0300" stop="20261220043953 -0300" channel="1844.13go">
+  <programme start="20261220042311 -0300" stop="20261220053024 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Marco Antonio Solis | Viña 2008 | </desc>
+    <desc lang="es">Calle 13 | Viña 2008 | </desc>
   </programme>
-  <programme start="20261220043953 -0300" stop="20261220053839 -0300" channel="1844.13go">
+  <programme start="20261220053025 -0300" stop="20261220061851 -0300" channel="1844.13go">
     <title lang="es">Grandes noches de Viña</title>
-    <desc lang="es">Chancho en Piedra | Viña 2004 | </desc>
+    <desc lang="es">Pettinellis | Viña 2004 | </desc>
   </programme>
-  <programme start="20261218055903 -0300" stop="20261218061556 -0300" channel="1924.13go">
+  <programme start="20261220061852 -0300" stop="20261220065434 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Ráfaga | Viña 2001 | </desc>
+  </programme>
+  <programme start="20261220065434 -0300" stop="20261220082520 -0300" channel="1844.13go">
+    <title lang="es">Grandes noches de Viña</title>
+    <desc lang="es">Chayanne | Viña 2008 | </desc>
+  </programme>
+  <programme start="20261218055900 -0300" stop="20261218061553 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 8 | Aliada Inesperada | </desc>
   </programme>
-  <programme start="20261218061556 -0300" stop="20261218074129 -0300" channel="1924.13go">
+  <programme start="20261218061553 -0300" stop="20261218074126 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | Solo para Sabuesos, Parte 2 | </desc>
   </programme>
-  <programme start="20261218074129 -0300" stop="20261218085136 -0300" channel="1924.13go">
+  <programme start="20261218074126 -0300" stop="20261218085133 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 32 | </desc>
   </programme>
-  <programme start="20261218085136 -0300" stop="20261218095333 -0300" channel="1924.13go">
+  <programme start="20261218085133 -0300" stop="20261218095330 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T13 | Capítulo 16 | Maule | </desc>
   </programme>
-  <programme start="20261218095333 -0300" stop="20261218111720 -0300" channel="1924.13go">
+  <programme start="20261218095330 -0300" stop="20261218111717 -0300" channel="1924.13go">
     <title lang="es">DE TÚ A TÚ</title>
     <desc lang="es">DE TÚ A TÚ - CAP 40 - CARMEN GLORIA ARROYO | </desc>
   </programme>
-  <programme start="20261218111720 -0300" stop="20261218123408 -0300" channel="1924.13go">
+  <programme start="20261218111717 -0300" stop="20261218123405 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | T4 | París | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261218123408 -0300" stop="20261218144552 -0300" channel="1924.13go">
+  <programme start="20261218123405 -0300" stop="20261218144549 -0300" channel="1924.13go">
     <title lang="es">Venga Conmigo</title>
     <desc lang="es">Venga Conmigo | Temporada 1994 | Capítulo 27 | </desc>
   </programme>
-  <programme start="20261218144552 -0300" stop="20261218151556 -0300" channel="1924.13go">
+  <programme start="20261218144549 -0300" stop="20261218151553 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 8 | Aliada Inesperada | </desc>
   </programme>
-  <programme start="20261218151556 -0300" stop="20261218164129 -0300" channel="1924.13go">
+  <programme start="20261218151553 -0300" stop="20261218164126 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | Solo para Sabuesos, Parte 2 | </desc>
   </programme>
-  <programme start="20261218164129 -0300" stop="20261218175136 -0300" channel="1924.13go">
+  <programme start="20261218164126 -0300" stop="20261218175133 -0300" channel="1924.13go">
     <title lang="es">Cachureos</title>
     <desc lang="es">Cachureos | Temporada 2002 | Capítulo 32 | </desc>
   </programme>
-  <programme start="20261218175136 -0300" stop="20261218185333 -0300" channel="1924.13go">
+  <programme start="20261218175133 -0300" stop="20261218185330 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T13 | Capítulo 16 | Maule | </desc>
   </programme>
-  <programme start="20261218185333 -0300" stop="20261218200408 -0300" channel="1924.13go">
+  <programme start="20261218185330 -0300" stop="20261218200405 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | T4 | París | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261218200408 -0300" stop="20261218204556 -0300" channel="1924.13go">
+  <programme start="20261218200405 -0300" stop="20261218204553 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 8 | Aliada Inesperada | </desc>
   </programme>
-  <programme start="20261218204556 -0300" stop="20261218221825 -0300" channel="1924.13go">
+  <programme start="20261218204553 -0300" stop="20261218221822 -0300" channel="1924.13go">
     <title lang="es">Vértigo</title>
     <desc lang="es">Vertigo | Temporada 1 | Capítulo 15 | </desc>
   </programme>
-  <programme start="20261218221825 -0300" stop="20261219001552 -0300" channel="1924.13go">
+  <programme start="20261218221822 -0300" stop="20261219001549 -0300" channel="1924.13go">
     <title lang="es">Venga Conmigo</title>
     <desc lang="es">Venga Conmigo | Temporada 1994 | Capítulo 27 | </desc>
   </programme>
-  <programme start="20261219001552 -0300" stop="20261219014720 -0300" channel="1924.13go">
+  <programme start="20261219001549 -0300" stop="20261219014717 -0300" channel="1924.13go">
     <title lang="es">DE TÚ A TÚ</title>
     <desc lang="es">DE TÚ A TÚ - CAP 40 - CARMEN GLORIA ARROYO | </desc>
   </programme>
-  <programme start="20261219014720 -0300" stop="20261219031825 -0300" channel="1924.13go">
+  <programme start="20261219014717 -0300" stop="20261219031822 -0300" channel="1924.13go">
     <title lang="es">Vértigo</title>
     <desc lang="es">Vertigo | Temporada 1 | Capítulo 15 | </desc>
   </programme>
-  <programme start="20261219031825 -0300" stop="20261219044720 -0300" channel="1924.13go">
+  <programme start="20261219031822 -0300" stop="20261219044717 -0300" channel="1924.13go">
     <title lang="es">DE TÚ A TÚ</title>
     <desc lang="es">DE TÚ A TÚ - CAP 40 - CARMEN GLORIA ARROYO | </desc>
   </programme>
-  <programme start="20261219044720 -0300" stop="20261219051556 -0300" channel="1924.13go">
+  <programme start="20261219044717 -0300" stop="20261219051553 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 8 | Aliada Inesperada | </desc>
   </programme>
-  <programme start="20261219051556 -0300" stop="20261219061636 -0300" channel="1924.13go">
+  <programme start="20261219051553 -0300" stop="20261219061639 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 4 | Acto de Amor | </desc>
   </programme>
-  <programme start="20261219061636 -0300" stop="20261219064906 -0300" channel="1924.13go">
+  <programme start="20261219061639 -0300" stop="20261219064909 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 5 | Acto de Generosidad | </desc>
   </programme>
-  <programme start="20261219064906 -0300" stop="20261219071322 -0300" channel="1924.13go">
+  <programme start="20261219064909 -0300" stop="20261219071325 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 6 | ADN | </desc>
   </programme>
-  <programme start="20261219071322 -0300" stop="20261219083812 -0300" channel="1924.13go">
+  <programme start="20261219071325 -0300" stop="20261219083815 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del profesor Rossa | Quiriquina, Parte Uno | </desc>
   </programme>
-  <programme start="20261219083812 -0300" stop="20261219100609 -0300" channel="1924.13go">
+  <programme start="20261219083815 -0300" stop="20261219100612 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del profesor Rossa | Quiriquina, Parte Dos | </desc>
   </programme>
-  <programme start="20261219100609 -0300" stop="20261219112827 -0300" channel="1924.13go">
+  <programme start="20261219100612 -0300" stop="20261219112830 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | Nuestro Norte Viviente | </desc>
   </programme>
-  <programme start="20261219112827 -0300" stop="20261219125215 -0300" channel="1924.13go">
+  <programme start="20261219112830 -0300" stop="20261219125218 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 15 | El Quisco | </desc>
   </programme>
-  <programme start="20261219125215 -0300" stop="20261219140232 -0300" channel="1924.13go">
+  <programme start="20261219125218 -0300" stop="20261219140235 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | T4 | Croacia | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261219140232 -0300" stop="20261219144906 -0300" channel="1924.13go">
+  <programme start="20261219140235 -0300" stop="20261219144909 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 5 | Acto de Generosidad | </desc>
   </programme>
-  <programme start="20261219144906 -0300" stop="20261219151322 -0300" channel="1924.13go">
+  <programme start="20261219144909 -0300" stop="20261219151325 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 6 | ADN | </desc>
   </programme>
-  <programme start="20261219151322 -0300" stop="20261219163812 -0300" channel="1924.13go">
+  <programme start="20261219151325 -0300" stop="20261219163815 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del profesor Rossa | Quiriquina, Parte Uno | </desc>
   </programme>
-  <programme start="20261219163812 -0300" stop="20261219180609 -0300" channel="1924.13go">
+  <programme start="20261219163815 -0300" stop="20261219180612 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del profesor Rossa | Quiriquina, Parte Dos | </desc>
   </programme>
-  <programme start="20261219180609 -0300" stop="20261219192827 -0300" channel="1924.13go">
+  <programme start="20261219180612 -0300" stop="20261219192830 -0300" channel="1924.13go">
     <title lang="es">El mundo del profesor Rossa</title>
     <desc lang="es">El mundo del Profesor Rossa | Nuestro Norte Viviente | </desc>
   </programme>
-  <programme start="20261219192827 -0300" stop="20261219205215 -0300" channel="1924.13go">
+  <programme start="20261219192830 -0300" stop="20261219205218 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 15 | El Quisco | </desc>
   </programme>
-  <programme start="20261219205215 -0300" stop="20261219225346 -0300" channel="1924.13go">
+  <programme start="20261219205218 -0300" stop="20261219225349 -0300" channel="1924.13go">
     <title lang="es">Diana</title>
     <desc lang="es">Diana | Capítulo 11 | Diana Bolocco protagoniza una noche delirante, dinámica, diferente y divertida con grandes invitados.</desc>
   </programme>
-  <programme start="20261219225346 -0300" stop="20261220010102 -0300" channel="1924.13go">
+  <programme start="20261219225349 -0300" stop="20261220010105 -0300" channel="1924.13go">
     <title lang="es">Aplauso</title>
     <desc lang="es">Aplauso | Temporada 1980 | Capítulo 03 | </desc>
   </programme>
-  <programme start="20261220010102 -0300" stop="20261220023232 -0300" channel="1924.13go">
+  <programme start="20261220010105 -0300" stop="20261220023235 -0300" channel="1924.13go">
     <title lang="es">Siempre hay un chileno</title>
     <desc lang="es">Siempre hay un chileno | T4 | Croacia | Recorremos diferentes partes del mundo, ciudades y pueblos, donde siempre, pero siempre, hay un chileno.</desc>
   </programme>
-  <programme start="20261220023232 -0300" stop="20261220045346 -0300" channel="1924.13go">
+  <programme start="20261220023235 -0300" stop="20261220045349 -0300" channel="1924.13go">
     <title lang="es">Diana</title>
     <desc lang="es">Diana | Capítulo 11 | Diana Bolocco protagoniza una noche delirante, dinámica, diferente y divertida con grandes invitados.</desc>
   </programme>
-  <programme start="20261220045346 -0300" stop="20261220055215 -0300" channel="1924.13go">
+  <programme start="20261220045349 -0300" stop="20261220055218 -0300" channel="1924.13go">
     <title lang="es">Recomiendo Chile</title>
     <desc lang="es">Recomiendo Chile | T14 | Capítulo 15 | El Quisco | </desc>
   </programme>
-  <programme start="20261220055215 -0300" stop="20261220061322 -0300" channel="1924.13go">
+  <programme start="20261220055218 -0300" stop="20261220061322 -0300" channel="1924.13go">
     <title lang="es">Directo Al Corazón</title>
     <desc lang="es">Directo Al Corazón | Capítulo 6 | ADN | </desc>
   </programme>
@@ -1432,22 +1440,6 @@
     <title lang="es">España vs Argentina | Mundial 2026</title>
     <desc lang="es">Mundial 2026 | Mundial 2026</desc>
   </programme>
-  <programme start="20261219051200 -0300" stop="20261219060100 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Shep and Chelsea share a romantic evening.</desc>
-  </programme>
-  <programme start="20261219060100 -0300" stop="20261219065000 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Kathryn struggles to cope with supervised visitation.</desc>
-  </programme>
-  <programme start="20261219065000 -0300" stop="20261219073900 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Cameron turns to the supernatural to find her purpose.</desc>
-  </programme>
-  <programme start="20261219073900 -0300" stop="20261219082800 -0300" channel="bravo-vault.eastCoast">
-    <title lang="en">Southern Charm</title>
-    <desc lang="en">Shep receives shocking news about his health.</desc>
-  </programme>
   <programme start="20261219082800 -0300" stop="20261219091700 -0300" channel="bravo-vault.eastCoast">
     <title lang="en">Southern Charm</title>
     <desc lang="en">Shep plans a hunting getaway for the group.</desc>
@@ -1548,21 +1540,21 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Chelsea learns Austen has been badmouthing her around town.</desc>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="bravo.eastCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Nicole and her boyfriend throw a costume party.</desc>
+  <programme start="20261220054600 -0300" stop="20261220063500 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Craig tricks his friends; Chelsea lays into Austen.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="bravo.eastCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">The First Responder&apos;s party comes to a dramatic end.</desc>
+  <programme start="20261220063500 -0300" stop="20261220072400 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The guys rent an RV; Chelsea steps up her hair game.</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="bravo.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">The ladies of Beverly Hills hit the streets of Florence.</desc>
+  <programme start="20261220072400 -0300" stop="20261220081300 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">The guys go to Nashville, Tenn.; Patricia hosts a dinner.</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="bravo.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Sutton alerts Amanda to comments being made behind her back.</desc>
+  <programme start="20261220081300 -0300" stop="20261220090200 -0300" channel="bravo-vault.eastCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep adjusts to life with his new puppy, Little Craig.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219100000 -0300" channel="bravo.eastCoast">
     <title lang="en">The Real Housewives of Beverly Hills</title>
@@ -1651,21 +1643,17 @@
     <title lang="en">The Real Housewives of Salt Lake City</title>
     <desc lang="en">Lisa and Meredith meet up to talk out their issues.</desc>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="bravo.westCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Teresa and her husband fight to keep their family together.</desc>
+  <programme start="20261220060000 -0300" stop="20261220070000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Meredith tries to make the best of Angie crashing her trip.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="bravo.westCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Melissa tries to keep traditions alive; Dina feels lonely.</desc>
+  <programme start="20261220070000 -0300" stop="20261220080000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Whitney takes over and calls Meredith on her behavior.</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="bravo.westCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Joe and Melissa hope to make money with their new business.</desc>
-  </programme>
-  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="bravo.westCoast">
-    <title lang="en">The Real Housewives of New Jersey</title>
-    <desc lang="en">Nicole and her boyfriend throw a costume party.</desc>
+  <programme start="20261220080000 -0300" stop="20261220090000 -0300" channel="bravo.eastCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Whitney and Justin struggle with their changing roles.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219100000 -0300" channel="bravo.westCoast">
     <title lang="en">The Real Housewives of New Jersey</title>
@@ -1754,33 +1742,17 @@
     <title lang="en">Southern Charm</title>
     <desc lang="en">Austen and Craig&apos;s rekindled friendship raises eyebrows.</desc>
   </programme>
-  <programme start="20261219000009 -0300" stop="20261219001115 -0300" channel="entchannel.40media">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Pim se pone verde</sub-title>
-    <desc lang="es">Después de comerse un misterioso artefacto encontrado en un antiguo cementerio, Pim repentina y misteriosamente se vuelve verde brillante.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/6fc7ae33975ed492246bd991a11886b6?w=400" />
+  <programme start="20261220060000 -0300" stop="20261220070000 -0300" channel="bravo.westCoast">
+    <title lang="en">Southern Charm</title>
+    <desc lang="en">Shep takes the heat when Craig and Austen question him.</desc>
   </programme>
-  <programme start="20261219001115 -0300" stop="20261219003153 -0300" channel="entchannel.40media">
-    <title lang="es">Smiling Friends</title>
-    <sub-title lang="es">Tonto Samuel</sub-title>
-    <desc lang="es">Pim y Charlie deben ayudar a un bicho raro, feo y estúpido que no le agrada a nadie. Mientras tanto, el Jefe y Allan... leer más.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/217f709b1cd5dd093267d84dfae4ed82?w=400" />
+  <programme start="20261220070000 -0300" stop="20261220080000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Angie introduces her friend Monica to the ladies.</desc>
   </programme>
-  <programme start="20261219003153 -0300" stop="20261219010017 -0300" channel="entchannel.40media">
-    <title lang="es">El asombroso circo digital</title>
-    <sub-title lang="es">¡Caos, camiones y caramelos!</sub-title>
-    <desc lang="es">La pandilla debe ir tras los bandidos de miel en un reino de caramelos. Pomni ayuda a un forajido digital a resolver una pegajosa crisis de identidad.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/fa62b4114b369890b44b493a3f7c6628?w=400" />
-  </programme>
-  <programme start="20261219010017 -0300" stop="20261219014955 -0300" channel="entchannel.40media">
-    <title lang="es">Breaking Bad</title>
-    <sub-title lang="es">Caballo sin nombre</sub-title>
-    <desc lang="es">Skyler está decidida a divorciarse, y Walt acaba en la mira de dos asesinos de un cártel mexicano que buscan venganza.</desc>
-    <category lang="es">Serie</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/19e1e9b71b6e1cf42c7a33cc91b0e10f?w=400" />
+  <programme start="20261220080000 -0300" stop="20261220090000 -0300" channel="bravo.westCoast">
+    <title lang="en">The Real Housewives of Salt Lake City</title>
+    <desc lang="en">Lisa and Meredith meet up to talk out their issues.</desc>
   </programme>
   <programme start="20261219014955 -0300" stop="20261219033927 -0300" channel="entchannel.40media">
     <title lang="es">Miseria</title>
@@ -2415,12 +2387,6 @@
     <desc lang="es">ENT Channel: Maratón de Navidad</desc>
     <category lang="es">Comedia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/a5c214e42316e6dfce3b07ec54895697?w=400" />
-  </programme>
-  <programme start="20261219000052 -0300" stop="20261219014440 -0300" channel="entclassic.40media">
-    <title lang="es">Gladiador: El desafío comienza</title>
-    <desc lang="es">Un chico de clase media se traslada a la dura zona sur de Chicago, donde se meterá como luchador en el mundo ilegal de las peleas de boxeo no autorizadas.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/f5020045d3ed68989f31fcf56ae37ae8?w=400" />
   </programme>
   <programme start="20261219014440 -0300" stop="20261219035601 -0300" channel="entclassic.40media">
     <title lang="es">La raíz del miedo</title>
@@ -3127,13 +3093,7 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/ebfb0c0dfa5d1380d227ec05e20abace?w=400" />
   </programme>
-  <programme start="20261218235949 -0300" stop="20261219014818 -0300" channel="entcomedy.40media">
-    <title lang="es">Ted 2</title>
-    <desc lang="es">Se trata de una secuela de la exitosa comedia escrita y dirigida por el cómico Seth MacFarlane. Recién casados Ted y Tami-Lynn deciden tener un bebé. John se ofrece en donar su esperma para que su mejor amigo pueda cumplir su sueño de tener un hijo, pero inesperadamente recibe...</desc>
-    <category lang="es">Comedia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/43a203fd1bdcc728b92665e1ca50bb5f?w=400" />
-  </programme>
-  <programme start="20261219014818 -0300" stop="20261219034419 -0300" channel="entcomedy.40media">
+  <programme start="20261219015351 -0300" stop="20261219034419 -0300" channel="entcomedy.40media">
     <title lang="es">Comando Especial 2</title>
     <desc lang="es">Después de pasar por la escuela secundaria (dos veces), se esperan grandes cambios para los oficiales Schmidt y Jenko cuando se infiltran en una universidad local. Pero cuando Jenko se encuentra con un espíritu afín en el equipo de fútbol, ​​y Schmidt se infiltra en la escena...</desc>
     <category lang="es">Crimen</category>
@@ -4417,13 +4377,7 @@
     <category lang="es">Acción</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/cfc4a54b020dea6a47af90e474c7b583?w=400" />
   </programme>
-  <programme start="20261218235945 -0300" stop="20261219015135 -0300" channel="entfamily.40media">
-    <title lang="es">Los Descendientes</title>
-    <desc lang="es">Un reino idílico actual donde el benévolo hijo adolescente del Rey Adán y la Reina Belle ofrece una oportunidad de redención para los vástagos problemáticos de los villanos clásicos de Disney: Cruella De Vil (Carlos), Maléfica (Mal), la Reina Malvada (Evvie) y Jafar (Jay).</desc>
-    <category lang="es">Familia</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/92df1e451163d3c65763a14c60167d9b?w=400" />
-  </programme>
-  <programme start="20261219015135 -0300" stop="20261219040920 -0300" channel="entfamily.40media">
+  <programme start="20261219015520 -0300" stop="20261219040920 -0300" channel="entfamily.40media">
     <title lang="es">Avengers: Los Vengadores</title>
     <desc lang="es">ENT Family: Avengers Day (Sábado 19)</desc>
     <category lang="es">Ciencia ficción</category>
@@ -5241,13 +5195,7 @@
     <category lang="es">Familia</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3a776a419d72cb13ac7efd89e30f1e3d?w=400" />
   </programme>
-  <programme start="20261218235946 -0300" stop="20261219021501 -0300" channel="entmovies.40media">
-    <title lang="es">Diamante de Sangre</title>
-    <desc lang="es">Un pescador, un contrabandista y un sindicato de empresarios coinciden en la posesión de un diamante de valor incalculable.</desc>
-    <category lang="es">Drama</category>
-    <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/3bf70f70a65f66bc13437c0eead00e78?w=400" />
-  </programme>
-  <programme start="20261219021501 -0300" stop="20261219035548 -0300" channel="entmovies.40media">
+  <programme start="20261219021942 -0300" stop="20261219035548 -0300" channel="entmovies.40media">
     <title lang="es">Mad Max: Salvajes de Autopista</title>
     <desc lang="es">En un futuro posnuclear, Max Rockatansky, un policía encargado de la vigilancia de una autopista, tendrá que vérselas con unos criminales que actúan como vándalos, sembrando el pánico por las carreteras. Cuando, durante una persecución, Max acaba con Nightrider, el líder del v...</desc>
     <category lang="es">Acción</category>
@@ -5715,18 +5663,6 @@
     <category lang="es">Aventura</category>
     <icon src="https://api.40mediagroup.com/xmltv/img/epg/icon/e29639a164a70c573210ab8c1035dfc1?w=400" />
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219070000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A young woman is found dead in a field in Wisconsin.</desc>
-  </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">Former DEA agent Andrew Hogan details his hunt for El Chapo.</desc>
-  </programme>
-  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="nbc-news.eastCoast">
-    <title lang="en">Dateline NBC</title>
-    <desc lang="en">A new look how Manson convinced his &quot;family&quot; to kill.</desc>
-  </programme>
   <programme start="20261219090000 -0300" stop="20261219100000 -0300" channel="nbc-news.eastCoast">
     <title lang="en">Dateline NBC</title>
     <desc lang="en">Lester Holt spends two nights locked up inside Angola.</desc>
@@ -5800,25 +5736,13 @@
     <title lang="en">Dateline NBC</title>
     <desc lang="en">A college senior is shot and killed in a public park.</desc>
   </programme>
-  <programme start="20261219013000 -0300" stop="20261219063000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">PGA Tour Champions Golf</title>
-    <desc lang="en">Golfing action from the PGA Tour Champions.</desc>
+  <programme start="20261220060000 -0300" stop="20261220070000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">A former marine may have let his desire to help go too far.</desc>
   </programme>
-  <programme start="20261219063000 -0300" stop="20261219070000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">10/10: NBC Sports Ranks</title>
-    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
-  </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">Premier League Highlights Factory</title>
-    <desc lang="en">Watch soccer&apos;s stars, clubs and goals come to life in &quot;Premier League Highlights Factory.&quot;</desc>
-  </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">NBA on NBC Highlights Factory</title>
-    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
-  </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="nbc-sports-now.eastCoast">
-    <title lang="en">10/10: NBC Sports Ranks</title>
-    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
+  <programme start="20261220070000 -0300" stop="20261220090000 -0300" channel="nbc-news.eastCoast">
+    <title lang="en">Dateline NBC</title>
+    <desc lang="en">Two double homicides lead police to suspect a serial killer.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219120000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">The Dan Patrick Show</title>
@@ -5864,21 +5788,24 @@
   <programme start="20261220050000 -0300" stop="20261220060000 -0300" channel="nbc-sports-now.eastCoast">
     <title lang="en">National Heads-Up Poker Championship</title>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261220060000 -0300" stop="20261220070000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">National Heads-Up Poker Championship</title>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 Corazones</title>
-    <desc lang="en">El misterio de la astrología y los secretos del amor se unen en el primer programa de citas guiado por los astros. Conducido por la desenfadada Penélope Menchaca.</desc>
+  <programme start="20261220070000 -0300" stop="20261220073000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261220073000 -0300" stop="20261220080000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">NBA on NBC Highlights Factory</title>
+    <desc lang="en">The NBA&apos;s biggest stars, jaw-dropping plays and clutch buzzer-beaters come to life.</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="nbc-universo.eastCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261220080000 -0300" stop="20261220083000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
+  </programme>
+  <programme start="20261220083000 -0300" stop="20261220090000 -0300" channel="nbc-sports-now.eastCoast">
+    <title lang="en">FNIA Overtime</title>
+    <desc lang="en">Maria Taylor, Mike Tomlin, Devin McCourty, Jason Garrett and Mike Florio recap the NFL&apos;s storylines.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219092500 -0300" channel="nbc-universo.eastCoast">
     <title lang="en">Fútbol estelar</title>
@@ -5944,21 +5871,17 @@
     <title lang="en">Caso cerrado</title>
     <desc lang="en">Pide revelen paradero de una pareja desaparecida.</desc>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Acusa a su marido de ordenar que la desconectaran.</desc>
+  <programme start="20261220060000 -0300" stop="20261220080000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Joselito Vagabundo</title>
+    <desc lang="en">Un joven huérfano es explotado por un ladrón.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">Caso cerrado</title>
-    <desc lang="en">Usa orina de perro como tratamiento en el spa.</desc>
+  <programme start="20261220080000 -0300" stop="20261220082500 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Los concursantes y las enseñanzas de la profesora del amor.</desc>
-  </programme>
-  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="nbc-universo.westCoast">
-    <title lang="en">12 corazones</title>
-    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  <programme start="20261220082500 -0300" stop="20261220103000 -0300" channel="nbc-universo.eastCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 16 de la Serie A 2026-27.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219092500 -0300" channel="nbc-universo.westCoast">
     <title lang="en">Fútbol estelar</title>
@@ -6024,36 +5947,24 @@
     <title lang="en">Caso cerrado</title>
     <desc lang="en">Muere en una celda policial sin agua y sin comida.</desc>
   </programme>
-  <programme start="20261219053000 -0300" stop="20261220050000 -0300" channel="nbc.eastCoast">
+  <programme start="20261220060000 -0300" stop="20261220070000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Caso cerrado</title>
+    <desc lang="en">Marlon tiene fantasías con una actriz porno.</desc>
+  </programme>
+  <programme start="20261220070000 -0300" stop="20261220080000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">12 corazones</title>
+    <desc lang="en">Un concurso picante, ligero y excitante el cual busca formar parejas entre los participantes.</desc>
+  </programme>
+  <programme start="20261220080000 -0300" stop="20261220082500 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol estelar</title>
+    <desc lang="en">Goles, jugadas, análisis, entrevistas y la actualidad de la Premier League, Bundesliga y Serie A.</desc>
+  </programme>
+  <programme start="20261220082500 -0300" stop="20261220103000 -0300" channel="nbc-universo.westCoast">
+    <title lang="en">Fútbol Serie A</title>
+    <desc lang="en">Acción de la jornada 16 de la Serie A 2026-27.</desc>
+  </programme>
+  <programme start="20261219090000 -0300" stop="20261220083000 -0300" channel="nbc.eastCoast">
     <title lang="en">Program Information Unavailable</title>
-  </programme>
-  <programme start="20261219053000 -0300" stop="20261219060000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261219060000 -0300" stop="20261219063000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261219063000 -0300" stop="20261219070000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261219070000 -0300" stop="20261219073000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261219073000 -0300" stop="20261219080000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
-  </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="noticias-telemundo-ahora.eastCoast">
-    <title lang="en">Noticias Telemundo en la noche</title>
-    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219093000 -0300" channel="noticias-telemundo-ahora.eastCoast">
     <title lang="en">Noticias Telemundo en la noche</title>
@@ -6211,21 +6122,33 @@
     <title lang="en">Noticias Telemundo en la noche</title>
     <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261219051700 -0300" stop="20261219060600 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">The women visit an animal shelter; Erika shoots her scenes.</desc>
+  <programme start="20261220053000 -0300" stop="20261220060000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261219060600 -0300" stop="20261219065500 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Dorit&apos;s husband joins the fray; Eden unleashes a tirade.</desc>
+  <programme start="20261220060000 -0300" stop="20261220063000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261219065500 -0300" stop="20261219074400 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Kyle and Lisa Vanderpump take the ladies to Las Vegas.</desc>
+  <programme start="20261220063000 -0300" stop="20261220070000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
-  <programme start="20261219074400 -0300" stop="20261219083300 -0300" channel="real-housewives-vault.eastCoast">
-    <title lang="en">The Real Housewives of Beverly Hills</title>
-    <desc lang="en">Teddi&apos;s job as an accountability coach leads to questions.</desc>
+  <programme start="20261220070000 -0300" stop="20261220073000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261220073000 -0300" stop="20261220080000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261220080000 -0300" stop="20261220083000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
+  </programme>
+  <programme start="20261220083000 -0300" stop="20261220090000 -0300" channel="noticias-telemundo-ahora.eastCoast">
+    <title lang="en">Noticias Telemundo en la noche</title>
+    <desc lang="en">Noticias Telemundo en la noche presenta todo lo que necesita saber al final del día.</desc>
   </programme>
   <programme start="20261219083300 -0300" stop="20261219092200 -0300" channel="real-housewives-vault.eastCoast">
     <title lang="en">The Real Housewives of Beverly Hills</title>
@@ -6327,22 +6250,25 @@
     <title lang="en">The Real Housewives of Beverly Hills</title>
     <desc lang="en">Dorit shocks her husband with an extravagant birthday party.</desc>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219070000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">NBA Basketball</title>
+  <programme start="20261220053100 -0300" stop="20261220062000 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Lisa Rinna returns to her roots on &quot;Days of Our Lives.&quot;</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219073000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Dubs Talk Live</title>
-    <desc lang="en">In-depth analysis, breaking news coverage and exclusive interviews.</desc>
+  <programme start="20261220062000 -0300" stop="20261220070900 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">The ladies descend upon New York for Fashion Week.</desc>
   </programme>
-  <programme start="20261219073000 -0300" stop="20261219080000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">49ers Now</title>
+  <programme start="20261220070900 -0300" stop="20261220075800 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Dorit attempts to come clean with Lisa Vanderpump.</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Natural Blood Pressure Management</title>
-    <desc lang="en">Doctor shows how to manage blood pressure naturally.</desc>
+  <programme start="20261220075800 -0300" stop="20261220084700 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Dorit tries to get back into Lisa Vanderpump&apos;s good graces.</desc>
   </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="rsn-bay-area.eastCoast">
-    <title lang="en">Men&apos;s Health - All-Natural Secret for Prostate Health</title>
+  <programme start="20261220084700 -0300" stop="20261220093600 -0300" channel="real-housewives-vault.eastCoast">
+    <title lang="en">The Real Housewives of Beverly Hills</title>
+    <desc lang="en">Erika&apos;s Hollywood journey comes full circle.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219100000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">World Poker Tour</title>
@@ -6470,22 +6396,27 @@
   <programme start="20261220050000 -0300" stop="20261220053000 -0300" channel="rsn-bay-area.eastCoast">
     <title lang="en">49ers Now</title>
   </programme>
-  <programme start="20261219053000 -0300" stop="20261219060000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Tired of Pain? Go Drug-Free</title>
+  <programme start="20261220053000 -0300" stop="20261220060000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers: In the Huddle</title>
+    <desc lang="en">Showcasing the week&apos;s popular features and stories on 49ers.com.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Rare Diamond Silver</title>
+  <programme start="20261220060000 -0300" stop="20261220063000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers Now</title>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Rare Diamond Silver</title>
+  <programme start="20261220063000 -0300" stop="20261220070000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">49ers: In the Huddle</title>
+    <desc lang="en">Showcasing the week&apos;s popular features and stories on 49ers.com.</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">The Next Pats Podcast</title>
-    <desc lang="en">Phil analyzes what is happening with the Patriots and around the league with guest insights.</desc>
+  <programme start="20261220070000 -0300" stop="20261220080000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">High-stakes tournament poker from some of the world&apos;s famous casinos and card rooms.</desc>
   </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="rsn-boston.eastCoast">
-    <title lang="en">Quick Slants</title>
-    <desc lang="en">Tom E. Curran uses his insider status to weave through the latest Patriot storylines.</desc>
+  <programme start="20261220080000 -0300" stop="20261220083000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  </programme>
+  <programme start="20261220083000 -0300" stop="20261220090000 -0300" channel="rsn-bay-area.eastCoast">
+    <title lang="en">Men&apos;s Health - All-Natural Secret for Prostate Health</title>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219093000 -0300" channel="rsn-boston.eastCoast">
     <title lang="en">The Next Pats Podcast</title>
@@ -6611,26 +6542,25 @@
     <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
     <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261219040000 -0300" stop="20261219060000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">NBA Basketball</title>
+  <programme start="20261220053000 -0300" stop="20261220063000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219063000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">Pro Football Weekly</title>
-    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
+  <programme start="20261220063000 -0300" stop="20261220073000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261219063000 -0300" stop="20261219070000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">10/10: NBC Sports Ranks</title>
-    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
+  <programme start="20261220073000 -0300" stop="20261220080000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">Major League Table Tennis</title>
+  <programme start="20261220080000 -0300" stop="20261220083000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">Quick Slants</title>
+    <desc lang="en">Tom E. Curran uses his insider status to weave through the latest Patriot storylines.</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">49ers Now</title>
-  </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="rsn-california.eastCoast">
-    <title lang="en">49ers: In the Huddle</title>
-    <desc lang="en">Showcasing the week&apos;s popular features and stories on 49ers.com.</desc>
+  <programme start="20261220083000 -0300" stop="20261220090000 -0300" channel="rsn-boston.eastCoast">
+    <title lang="en">The Next Pats Podcast</title>
+    <desc lang="en">Phil analyzes what is happening with the Patriots and around the league with guest insights.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219093000 -0300" channel="rsn-california.eastCoast">
     <title lang="en">The Iconic</title>
@@ -6765,21 +6695,21 @@
     <title lang="en">Pro Football Weekly</title>
     <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
   </programme>
-  <programme start="20261219053000 -0300" stop="20261219060000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Tired of Pain? Go Drug-Free</title>
+  <programme start="20261220053000 -0300" stop="20261220060000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">10/10: NBC Sports Ranks</title>
+    <desc lang="en">The ultimate sports countdown for the social media era.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219063000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
+  <programme start="20261220060000 -0300" stop="20261220080000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">NHL Hockey</title>
+    <desc lang="en">The world’s best players face off for the chance to lift the greatest trophy in sports, the Stanley Cup.</desc>
   </programme>
-  <programme start="20261219063000 -0300" stop="20261219073000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Rare Diamond Silver</title>
+  <programme start="20261220080000 -0300" stop="20261220083000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Sharks Postgame</title>
+    <desc lang="en">A recap of the Sharks most recent game, featuring highlights and interviews.</desc>
   </programme>
-  <programme start="20261219073000 -0300" stop="20261219080000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
-  </programme>
-  <programme start="20261219080000 -0300" stop="20261219090000 -0300" channel="rsn-philadelphia.eastCoast">
-    <title lang="en">Best Mattress Topper Ever!</title>
-    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
+  <programme start="20261220083000 -0300" stop="20261220090000 -0300" channel="rsn-california.eastCoast">
+    <title lang="en">Pro Football Weekly</title>
+    <desc lang="en">NFL news and highlights plus a preview of the week&apos;s top match-ups.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219113000 -0300" channel="rsn-philadelphia.eastCoast">
     <title lang="en">NHL Hockey</title>
@@ -6874,29 +6804,28 @@
     <title lang="en">Paid Programming</title>
     <desc lang="en">Paid programming.</desc>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Milagros de Navidad</title>
-    <desc lang="en">Juana da albergue a 40 perros abandonados.</desc>
+  <programme start="20261220053000 -0300" stop="20261220060000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ready for a safer shower? Enjoy a one-day bath remodel with Jacuzzi.</title>
+    <desc lang="en">Jacuzzi can transform your shower and your life in one day.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">Historias de la Virgen morena</title>
-    <desc lang="en">Rodrigo y su novia Adela se mudan a la capital.</desc>
+  <programme start="20261220060000 -0300" stop="20261220063000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Ideal Prostate+ Provides Safe Natural Relief</title>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219073000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una mezcla de noticias del entretenimiento, exclusivas, presentaciones en vivo y más.</desc>
+  <programme start="20261220063000 -0300" stop="20261220070000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Paid Programming</title>
+    <desc lang="en">Paid programming.</desc>
   </programme>
-  <programme start="20261219073000 -0300" stop="20261219080000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">En casa con Telemundo</title>
-    <desc lang="en">Una mezcla de noticias del entretenimiento, exclusivas, presentaciones en vivo y más.</desc>
+  <programme start="20261220070000 -0300" stop="20261220073000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">La mesa caliente</title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas debate sobre los temas más controversiales.</desc>
+  <programme start="20261220073000 -0300" stop="20261220080000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Inside Golf</title>
+    <desc lang="en">Philadelphia&apos;s premier golf show for over 25 years.</desc>
   </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="telemundo-al-dia.eastCoast">
-    <title lang="en">La mesa caliente</title>
-    <desc lang="en">Un equipo de mujeres audaces y empoderadas debate sobre los temas más controversiales.</desc>
+  <programme start="20261220080000 -0300" stop="20261220090000 -0300" channel="rsn-philadelphia.eastCoast">
+    <title lang="en">Best Mattress Topper Ever!</title>
+    <desc lang="en">Back Pain? Hip? Sleep well thanks to this cooling topper!</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219093000 -0300" channel="telemundo-al-dia.eastCoast">
     <title lang="en">Al rojo vivo</title>
@@ -7026,25 +6955,25 @@
     <title lang="en">Persiguiendo injusticias</title>
     <desc lang="en">Casos de crímenes controversiales, entrevistas e información clave sobre evidencias.</desc>
   </programme>
-  <programme start="20261219050000 -0300" stop="20261219060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Mundo PX sports</title>
-    <desc lang="en">Adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más.</desc>
+  <programme start="20261220060000 -0300" stop="20261220070000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">ARV: Archivo oculto</title>
+    <desc lang="en">Misterios reales captados en cámara, donde lo paranormal, lo alienígena y la fe desafían la lógica.</desc>
   </programme>
-  <programme start="20261219060000 -0300" stop="20261219070000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Puesta a punto</title>
-    <desc lang="en">Debate, análisis e información con expertos del deporte. Opiniones sólidas y llenas de experiencia.</desc>
+  <programme start="20261220070000 -0300" stop="20261220073000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">En casa con Telemundo</title>
+    <desc lang="en">Una mezcla de noticias del entretenimiento, exclusivas, presentaciones en vivo y más.</desc>
   </programme>
-  <programme start="20261219070000 -0300" stop="20261219080000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Mundo PX sports</title>
-    <desc lang="en">Adrenalina con lo mejor del deporte extremo: surf, BMX, skate, paracaidismo y más.</desc>
+  <programme start="20261220073000 -0300" stop="20261220080000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">En casa con Telemundo</title>
+    <desc lang="en">Una mezcla de noticias del entretenimiento, exclusivas, presentaciones en vivo y más.</desc>
   </programme>
-  <programme start="20261219080000 -0300" stop="20261219083000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Serie A Magazine</title>
-    <desc lang="en">Lo mejor del fútbol italiano con entrevistas, historias, análisis y la actualidad de la Serie A.</desc>
+  <programme start="20261220080000 -0300" stop="20261220083000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">La mesa caliente</title>
+    <desc lang="en">Un equipo de mujeres audaces y empoderadas debate sobre los temas más controversiales.</desc>
   </programme>
-  <programme start="20261219083000 -0300" stop="20261219090000 -0300" channel="telemundo-deportes-ahora.eastCoast">
-    <title lang="en">Previa de la Premier League</title>
-    <desc lang="en">Te preparamos para cada jornada con análisis y lo que no te puedes perder del fútbol inglés.</desc>
+  <programme start="20261220083000 -0300" stop="20261220090000 -0300" channel="telemundo-al-dia.eastCoast">
+    <title lang="en">La mesa caliente</title>
+    <desc lang="en">Un equipo de mujeres audaces y empoderadas debate sobre los temas más controversiales.</desc>
   </programme>
   <programme start="20261219090000 -0300" stop="20261219093000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Previa de la Bundesliga</title>
@@ -7092,6 +7021,14 @@
   <programme start="20261220040000 -0300" stop="20261220060000 -0300" channel="telemundo-deportes-ahora.eastCoast">
     <title lang="en">Fútbol Serie A</title>
     <desc lang="en">Acción de la jornada 16 de la Serie A 2026-27.</desc>
+  </programme>
+  <programme start="20261220060000 -0300" stop="20261220080000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 14 de la Bundesliga 2026-27.</desc>
+  </programme>
+  <programme start="20261220080000 -0300" stop="20261220100000 -0300" channel="telemundo-deportes-ahora.eastCoast">
+    <title lang="en">Bundesliga</title>
+    <desc lang="en">Acción de la jornada 14 de la Bundesliga 2026-27.</desc>
   </programme>
   <programme start="20261218200000 -0300" stop="20261218210000 -0300" channel="unimas-east">
     <title lang="es">Como dice el dicho</title>
@@ -7769,217 +7706,265 @@
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261218211300 -0300" stop="20261218213800 -0300" channel="zona-tudn">
+  <programme start="20261218211800 -0300" stop="20261218214300 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261218214300 -0300" stop="20261218220800 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261218220800 -0300" stop="20261218223300 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261218223300 -0300" stop="20261218232600 -0300" channel="zona-tudn">
+    <title lang="es">Contacto deportivo</title>
+    <desc lang="es">El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.</desc>
+  </programme>
+  <programme start="20261218232600 -0300" stop="20261219005100 -0300" channel="zona-tudn">
+    <title lang="es">La tribu</title>
+    <desc lang="es">Tertulia de referencia del panorama futbolístico. Un espacio en el que la actualidad, el análisis y el debate se combinan con opiniones de primer nivel para ofrecer una visión completa del fútbol.</desc>
+  </programme>
+  <programme start="20261219005100 -0300" stop="20261219020300 -0300" channel="zona-tudn">
+    <title lang="es">La pizarra de Quintana</title>
+    <desc lang="es">Espacio de referencia del panorama futbolístico dedicado al análisis, la actualidad y el debate que acompaña cada día a los aficionados al fútbol.</desc>
+  </programme>
+  <programme start="20261219020300 -0300" stop="20261219030700 -0300" channel="zona-tudn">
+    <title lang="es">Fútbol masculino amistosos internacionales</title>
+    <desc lang="es">Partido amistoso internacional. México se enfrenta a Colombia, el partido está marcado por el debut de Rafael Marquez como DT del Tricolor. Desde el M&amp;T Bank Stadium, en Baltimore, Maryland.</desc>
+  </programme>
+  <programme start="20261219030700 -0300" stop="20261219033200 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261218213800 -0300" stop="20261218220300 -0300" channel="zona-tudn">
+  <programme start="20261219033200 -0300" stop="20261219035700 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261218220300 -0300" stop="20261218222800 -0300" channel="zona-tudn">
+  <programme start="20261219035700 -0300" stop="20261219042200 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261218222800 -0300" stop="20261218231900 -0300" channel="zona-tudn">
+  <programme start="20261219042200 -0300" stop="20261219044700 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261219044700 -0300" stop="20261219054000 -0300" channel="zona-tudn">
+    <title lang="es">Contacto deportivo</title>
+    <desc lang="es">El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.</desc>
+  </programme>
+  <programme start="20261219054000 -0300" stop="20261219070500 -0300" channel="zona-tudn">
+    <title lang="es">La tribu</title>
+    <desc lang="es">Tertulia de referencia del panorama futbolístico. Un espacio en el que la actualidad, el análisis y el debate se combinan con opiniones de primer nivel para ofrecer una visión completa del fútbol.</desc>
+  </programme>
+  <programme start="20261219070500 -0300" stop="20261219081700 -0300" channel="zona-tudn">
+    <title lang="es">La pizarra de Quintana</title>
+    <desc lang="es">Espacio de referencia del panorama futbolístico dedicado al análisis, la actualidad y el debate que acompaña cada día a los aficionados al fútbol.</desc>
+  </programme>
+  <programme start="20261219081700 -0300" stop="20261219101700 -0300" channel="zona-tudn">
+    <title lang="es">Fútbol masculino amistosos internacionales</title>
+    <desc lang="es">Partido amistoso internacional. México se enfrenta a Colombia, el partido está marcado por el debut de Rafael Marquez como DT del Tricolor. Desde el M&amp;T Bank Stadium, en Baltimore, Maryland.</desc>
+  </programme>
+  <programme start="20261219101700 -0300" stop="20261219104200 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261219104200 -0300" stop="20261219110600 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Nations League Clips</title>
+    <desc lang="es">Los mejores momentos de los partidos disputados en la UEFA Nations League.</desc>
+  </programme>
+  <programme start="20261219110600 -0300" stop="20261219115700 -0300" channel="zona-tudn">
     <title lang="es">MLB esta semana</title>
     <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
   </programme>
-  <programme start="20261218231900 -0300" stop="20261218234400 -0300" channel="zona-tudn">
+  <programme start="20261219115700 -0300" stop="20261219122200 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261218234400 -0300" stop="20261219000900 -0300" channel="zona-tudn">
+  <programme start="20261219122200 -0300" stop="20261219124700 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219000900 -0300" stop="20261219003200 -0300" channel="zona-tudn">
+  <programme start="20261219124700 -0300" stop="20261219131200 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219003200 -0300" stop="20261219005700 -0300" channel="zona-tudn">
+  <programme start="20261219131200 -0300" stop="20261219133700 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219005700 -0300" stop="20261219012200 -0300" channel="zona-tudn">
+  <programme start="20261219133700 -0300" stop="20261219140200 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219012200 -0300" stop="20261219021300 -0300" channel="zona-tudn">
+  <programme start="20261219140200 -0300" stop="20261219145300 -0300" channel="zona-tudn">
     <title lang="es">MLB esta semana</title>
     <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
   </programme>
-  <programme start="20261219021300 -0300" stop="20261219023600 -0300" channel="zona-tudn">
+  <programme start="20261219145300 -0300" stop="20261219151800 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219023600 -0300" stop="20261219025900 -0300" channel="zona-tudn">
+  <programme start="20261219151800 -0300" stop="20261219154300 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219025900 -0300" stop="20261219032200 -0300" channel="zona-tudn">
+  <programme start="20261219154300 -0300" stop="20261219160600 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219032200 -0300" stop="20261219034500 -0300" channel="zona-tudn">
+  <programme start="20261219160600 -0300" stop="20261219163100 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219034500 -0300" stop="20261219040800 -0300" channel="zona-tudn">
+  <programme start="20261219163100 -0300" stop="20261219165600 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219040800 -0300" stop="20261219045900 -0300" channel="zona-tudn">
+  <programme start="20261219165600 -0300" stop="20261219174700 -0300" channel="zona-tudn">
     <title lang="es">MLB esta semana</title>
     <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
   </programme>
-  <programme start="20261219045900 -0300" stop="20261219053400 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261219053400 -0300" stop="20261219055900 -0300" channel="zona-tudn">
+  <programme start="20261219174700 -0300" stop="20261219181000 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219055900 -0300" stop="20261219062400 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261219062400 -0300" stop="20261219064900 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261219064900 -0300" stop="20261219071400 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261219071400 -0300" stop="20261219073900 -0300" channel="zona-tudn">
-    <title lang="es">Liga MX Clips</title>
-    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
-  </programme>
-  <programme start="20261219073900 -0300" stop="20261219080400 -0300" channel="zona-tudn">
+  <programme start="20261219181000 -0300" stop="20261219183300 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219080400 -0300" stop="20261219082900 -0300" channel="zona-tudn">
+  <programme start="20261219183300 -0300" stop="20261219185600 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219082900 -0300" stop="20261219085400 -0300" channel="zona-tudn">
+  <programme start="20261219185600 -0300" stop="20261219191900 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219085400 -0300" stop="20261219091900 -0300" channel="zona-tudn">
+  <programme start="20261219191900 -0300" stop="20261219194200 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219091900 -0300" stop="20261219092800 -0300" channel="zona-tudn">
+  <programme start="20261219194200 -0300" stop="20261219203300 -0300" channel="zona-tudn">
+    <title lang="es">MLB esta semana</title>
+    <desc lang="es">Los Milwaukee Brewers se coronaron campeones de la Serie Mundial. Más de 750 mil aficionados salieron a las calles a festejar, luego de haberse impuesto a Tampa Bay Rays por 4-1 en la serie.</desc>
+  </programme>
+  <programme start="20261219203300 -0300" stop="20261219210800 -0300" channel="zona-tudn">
     <title lang="es">Liga MX Clips</title>
     <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
   </programme>
-  <programme start="20261219092800 -0300" stop="20261219112100 -0300" channel="zona-tudn">
+  <programme start="20261219210800 -0300" stop="20261219213300 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261219213300 -0300" stop="20261219215800 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261219215800 -0300" stop="20261219222300 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261219222300 -0300" stop="20261219224800 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261219224800 -0300" stop="20261219231300 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261219231300 -0300" stop="20261219233800 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261219233800 -0300" stop="20261220000300 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261220000300 -0300" stop="20261220002800 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261220002800 -0300" stop="20261220005300 -0300" channel="zona-tudn">
+    <title lang="es">UEFA Champions League clips</title>
+    <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
+  </programme>
+  <programme start="20261220005300 -0300" stop="20261220010200 -0300" channel="zona-tudn">
+    <title lang="es">Liga MX Clips</title>
+    <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
+  </programme>
+  <programme start="20261220010200 -0300" stop="20261220025500 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
   </programme>
-  <programme start="20261219112100 -0300" stop="20261219131400 -0300" channel="zona-tudn">
+  <programme start="20261220025500 -0300" stop="20261220044800 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
   </programme>
-  <programme start="20261219131400 -0300" stop="20261219133700 -0300" channel="zona-tudn">
+  <programme start="20261220044800 -0300" stop="20261220051100 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219133700 -0300" stop="20261219134800 -0300" channel="zona-tudn">
+  <programme start="20261220051100 -0300" stop="20261220052200 -0300" channel="zona-tudn">
     <title lang="es">Liga MX Clips</title>
     <desc lang="es">Recuento con toda la acción de los partidos realizados en la Liga MX.</desc>
   </programme>
-  <programme start="20261219134800 -0300" stop="20261219141600 -0300" channel="zona-tudn">
+  <programme start="20261220052200 -0300" stop="20261220055000 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219141600 -0300" stop="20261219144100 -0300" channel="zona-tudn">
+  <programme start="20261220055000 -0300" stop="20261220061500 -0300" channel="zona-tudn">
     <title lang="es">UEFA Champions League clips</title>
     <desc lang="es">Con dobletes de Jackson y Barkley, Aston Villa golea 6-0 al Fenerbahçe, en la Jornada 2 de la UEFA Champions League.</desc>
   </programme>
-  <programme start="20261219144100 -0300" stop="20261219163300 -0300" channel="zona-tudn">
+  <programme start="20261220061500 -0300" stop="20261220080700 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
   </programme>
-  <programme start="20261219163300 -0300" stop="20261219182400 -0300" channel="zona-tudn">
+  <programme start="20261220080700 -0300" stop="20261220095800 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Spotify Camp Nou.</desc>
   </programme>
-  <programme start="20261219182400 -0300" stop="20261219201900 -0300" channel="zona-tudn">
+  <programme start="20261220095800 -0300" stop="20261220115300 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Stadio Diego Armando Maradona.</desc>
   </programme>
-  <programme start="20261219201900 -0300" stop="20261219221200 -0300" channel="zona-tudn">
+  <programme start="20261220115300 -0300" stop="20261220134600 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
   </programme>
-  <programme start="20261219212400 -0300" stop="20261219231600 -0300" channel="zona-tudn">
+  <programme start="20261220134600 -0300" stop="20261220153800 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
   </programme>
-  <programme start="20261219231600 -0300" stop="20261220010700 -0300" channel="zona-tudn">
+  <programme start="20261220153800 -0300" stop="20261220172900 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Spotify Camp Nou.</desc>
   </programme>
-  <programme start="20261220010700 -0300" stop="20261220040900 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Stadio Diego Armando Maradona.</desc>
-  </programme>
-  <programme start="20261220040900 -0300" stop="20261220060400 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Stadio Diego Armando Maradona.</desc>
-  </programme>
-  <programme start="20261220060400 -0300" stop="20261220075700 -0300" channel="zona-tudn">
+  <programme start="20261220172900 -0300" stop="20261220192300 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
   </programme>
-  <programme start="20261220075700 -0300" stop="20261220094900 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
-  </programme>
-  <programme start="20261220094900 -0300" stop="20261220114000 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Spotify Camp Nou.</desc>
-  </programme>
-  <programme start="20261220114000 -0300" stop="20261220133400 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
-  </programme>
-  <programme start="20261220133400 -0300" stop="20261220152900 -0300" channel="zona-tudn">
+  <programme start="20261220192300 -0300" stop="20261220211800 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Stadio Diego Armando Maradona.</desc>
   </programme>
-  <programme start="20261220152900 -0300" stop="20261220172200 -0300" channel="zona-tudn">
+  <programme start="20261220211800 -0300" stop="20261220231100 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
   </programme>
-  <programme start="20261220172200 -0300" stop="20261220191300 -0300" channel="zona-tudn">
+  <programme start="20261220231100 -0300" stop="20261221010200 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Spotify Camp Nou.</desc>
   </programme>
-  <programme start="20261220191300 -0300" stop="20261220210500 -0300" channel="zona-tudn">
+  <programme start="20261221010200 -0300" stop="20261221025400 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
   </programme>
-  <programme start="20261220210500 -0300" stop="20261220225700 -0300" channel="zona-tudn">
+  <programme start="20261221025400 -0300" stop="20261221044600 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
     <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde Anfield, en Liverpool.</desc>
-  </programme>
-  <programme start="20261220225700 -0300" stop="20261221004800 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Spotify Camp Nou.</desc>
-  </programme>
-  <programme start="20261221004800 -0300" stop="20261221024300 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Stadio Diego Armando Maradona.</desc>
-  </programme>
-  <programme start="20261221024300 -0300" stop="20261221044600 -0300" channel="zona-tudn">
-    <title lang="es">Fútbol UEFA Champions League</title>
-    <desc lang="es">Acción de la jornada 1 de la fase de liga de la UEFA Champions League 2026-27. Desde el Estádio do Dragão.</desc>
   </programme>
   <programme start="20261221044600 -0300" stop="20261221063700 -0300" channel="zona-tudn">
     <title lang="es">Fútbol UEFA Champions League</title>
