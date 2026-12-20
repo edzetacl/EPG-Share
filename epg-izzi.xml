@@ -382,13 +382,33 @@
 	<programme channel="104769" start="20261221080000 -0300" stop="20261221090000 -0300">
 		<title>Farmacias Similares</title>
 	</programme>
+	<programme channel="104769" start="20261221160000 -0300" stop="20261221170000 -0300">
+		<title>Ventaneando</title>
+		<desc>La crítica más aguda y la investigación periodística del mundo del espectáculo, con el profesionalismo de experimentados periodistas.</desc>
+	</programme>
+	<programme channel="104769" start="20261221170000 -0300" stop="20261221180000 -0300">
+		<title>Hechos Meridiano</title>
+		<desc>Las noticias en vivo con reportajes de corresponsales remotos.</desc>
+	</programme>
+	<programme channel="104769" start="20261221180000 -0300" stop="20261221190000 -0300">
+		<title>100 Mexicanos VIP</title>
+		<desc>Dos equipos formados por integrantes especiales tratan de descifrar las respuestas más populares a las preguntas lanzadas por el conductor.</desc>
+	</programme>
+	<programme channel="104769" start="20261221190000 -0300" stop="20261221200000 -0300">
+		<title>100 Mexicanos VIP</title>
+		<desc>Dos equipos formados por integrantes especiales tratan de descifrar las respuestas más populares a las preguntas lanzadas por el conductor.</desc>
+	</programme>
+	<programme channel="104769" start="20261221200000 -0300" stop="20261221213000 -0300">
+		<title>Al extremo</title>
+		<desc>Un programa periodístico que compila varios segmentos de noticias, las cuales tienen una cosa en común, estas son impactantes y asombrosas, algunas de estas noticias que se presentan son controversiales y algunas algo amarillistas. Una serie entretenida que dejará con la boca abierta a más de uno de sus espectadores, las noticias que se incluyen son sobre temas criminales, de salud, religiosos en el que se incluyen milagros y notas curiosas que son de interés público, entre otras, también se informa al público sobre los famosos que están haciendo noticia e información interesante sobre el mundo del entretenimiento.</desc>
+	</programme>
 	<programme channel="104769" start="20261221213000 -0300" stop="20261221233000 -0300">
-		<title>Exatlón México</title>
-		<desc>Una competencia deportiva de alto rendimiento en donde veinte participantes se ponen a prueba.</desc>
+		<title>Acércate a Rocío</title>
+		<desc>Hablar de los problemas es el primer paso para superarlos y, por eso, Rocío trae un programa único para hablar de las preocupaciones de cada día y, en conjunto, encontrar una solución.</desc>
 	</programme>
 	<programme channel="104769" start="20261221233000 -0300" stop="20261222013000 -0300">
-		<title>La granja VIP</title>
-		<desc>Grandes figuras del espectáculo se someten a la dureza de la vida rural. Con retos físicos y mucha autenticidad.</desc>
+		<title>Exatlón México</title>
+		<desc>Una competencia deportiva de alto rendimiento en donde veinte participantes se ponen a prueba.</desc>
 	</programme>
 	<programme channel="104769" start="20261222013000 -0300" stop="20261222021500 -0300">
 		<title>Hechos noche</title>
@@ -401,33 +421,28 @@
 		<title>Los Protagonistas</title>
 		<desc>Los Protagonistas, el noticiero con la información más relevante en el mundo del deporte. De lunes a viernes al terminar Hechos Noche.</desc>
 	</programme>
-	<programme channel="104769" start="20261222033000 -0300" stop="20261222040000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
-	</programme>
-	<programme channel="104769" start="20261222040000 -0300" stop="20261222043000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+	<programme channel="104769" start="20261222033000 -0300" stop="20261222043000 -0300">
+		<title>Mis Joyas</title>
 	</programme>
 	<programme channel="104769" start="20261222043000 -0300" stop="20261222050000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Inova</title>
+		<desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
 	</programme>
 	<programme channel="104769" start="20261222050000 -0300" stop="20261222053000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Inova</title>
+		<desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
 	</programme>
 	<programme channel="104769" start="20261222053000 -0300" stop="20261222060000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Inova</title>
+		<desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
 	</programme>
 	<programme channel="104769" start="20261222060000 -0300" stop="20261222063000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Inova</title>
+		<desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
 	</programme>
 	<programme channel="104769" start="20261222063000 -0300" stop="20261222070000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Inova</title>
+		<desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
 	</programme>
 	<programme channel="104769" start="20261222070000 -0300" stop="20261222071500 -0300">
 		<title>Barras de ajuste</title>
@@ -438,12 +453,11 @@
 		<desc>Espacio del gobierno de México.</desc>
 	</programme>
 	<programme channel="104769" start="20261222073000 -0300" stop="20261222080000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Inova</title>
+		<desc>Un espacio en el que se muestra una variedad de productos que el televidente puede adquirir para su hogar.</desc>
 	</programme>
 	<programme channel="104769" start="20261222080000 -0300" stop="20261222090000 -0300">
-		<title>Programa pagado</title>
-		<desc>Programa que muestra diversos productos para la venta.</desc>
+		<title>Farmacias Similares</title>
 	</programme>
 	<programme channel="16461" start="20261219193000 -0300" stop="20261219223000 -0300">
 		<title>¿Quién es la máscara?</title>
@@ -1886,10 +1900,6 @@
 	<programme channel="15178" start="20261220043000 -0300" stop="20261220050000 -0300">
 		<title>Islas de México</title>
 	</programme>
-	<programme channel="15178" start="20261220050000 -0300" stop="20261220053000 -0300">
-		<title>Creación y oficio</title>
-		<desc>La filigrana surge del delicado trabajo de preparación del hilo de plata desde su fundición hasta el diseño de joyas.</desc>
-	</programme>
 	<programme channel="15178" start="20261220053000 -0300" stop="20261220083000 -0300">
 		<title>Aprender a envejecer</title>
 		<desc>Se exploran maneras de lograr una larga y placentera vida, ayudando a fomentar la cultura del envejecimiento activo y saludable. Además, se brindan herramientas y todo acerca de la atención y cuidados que requieren los adultos mayores.</desc>
@@ -1971,7 +1981,7 @@
 	</programme>
 	<programme channel="15178" start="20261220170000 -0300" stop="20261220175500 -0300">
 		<title>XI Festival Mundial del Bolero</title>
-		<desc>Desde el Teatro de la Ciudad Esperanza Iris.</desc>
+		<desc>La más destacada celebración del género. El XI Festival Mundial del Bolero se llevó a cabo en el Teatro de La Ciudad Esperanza Iris.</desc>
 	</programme>
 	<programme channel="15178" start="20261220175500 -0300" stop="20261220180000 -0300">
 		<title>Radio, Televisión, y Cinematografía</title>
@@ -2798,10 +2808,6 @@
 	<programme channel="114762" start="20261220050000 -0300" stop="20261220064000 -0300">
 		<title>Rusia 1917</title>
 		<desc>El viaje del periodista estadounidense John Reed a México durante la Revolución Mexicana y su entrevista con Francisco Villa, y se representa la Batalla de Cuautla, donde las tropas de Emiliano Zapata derrotaron al Ejército federal.</desc>
-	</programme>
-	<programme channel="114762" start="20261220064000 -0300" stop="20261220081500 -0300">
-		<title>Malditos polleros</title>
-		<desc>Lleno de ilusiones y en busca de una mejor vida, un grupo de familias viajan a la frontera y logran cruzar a los EE.UU.</desc>
 	</programme>
 	<programme channel="114762" start="20261220081500 -0300" stop="20261220103000 -0300">
 		<title>La oveja negra</title>
@@ -3976,10 +3982,6 @@
 	<programme channel="75785" start="20261220031500 -0300" stop="20261220053000 -0300">
 		<title>Uno mattina in famiglia</title>
 		<desc>Descubrimiento de recetas, consejos de salud y debates sobre las noticias del momento.</desc>
-	</programme>
-	<programme channel="75785" start="20261220053000 -0300" stop="20261220060000 -0300">
-		<title>Punto Europa</title>
-		<desc>El trabajo del Parlamento Europeo, entre Estrasburgo y Bruselas. El compromiso de los parlamentarios italianos. La influencia de la Unión Europea en la vida de los Estados miembros y los ciudadanos.</desc>
 	</programme>
 	<programme channel="75785" start="20261220060000 -0300" stop="20261220061500 -0300">
 		<title>Cristianità</title>
@@ -6669,49 +6671,45 @@
 		<title>Amar a muerte</title>
 		<desc>La historia de León Carvajal, el gran magnate de telecomunicaciones de México, quien murió asesinado el día de su boda al mismo tiempo que "El Chino" Valdés, un sicario a sueldo en Estados Unidos, es ejecutado en la silla eléctrica.</desc>
 	</programme>
-	<programme channel="16213" start="20261219181100 -0300" stop="20261219213700 -0300">
+	<programme channel="16213" start="20261219181100 -0300" stop="20261219214300 -0300">
 		<title>El señor de los anillos: La comunidad del anillo</title>
 		<desc>Frodo Bolsón es un hobbit al que su tío Bilbo hace portador del poderoso Anillo Único, capaz de otorgar un poder ilimitado al que lo posea, con la finalidad de destruirlo. Sin embargo, fuerzas malignas muy poderosas quieren arrebatárselo.</desc>
 	</programme>
-	<programme channel="16213" start="20261219213700 -0300" stop="20261220010000 -0300">
+	<programme channel="16213" start="20261219214300 -0300" stop="20261220010000 -0300">
 		<title>El señor de los anillos: Las dos torres</title>
 		<desc>Gollum guía a Frodo y Sam a Mordor mientras Aragorn y sus compañeros defienden a Rohan del bestial ejército de Saruman.</desc>
 	</programme>
-	<programme channel="16213" start="20261220010000 -0300" stop="20261220044300 -0300">
+	<programme channel="16213" start="20261220010000 -0300" stop="20261220043500 -0300">
 		<title>El señor de los anillos 3: El retorno del rey</title>
 		<desc>Gandalf y Aragorn lideran las fuerzas del bien en una última batalla contra Sauron, mientras los hobbits están cada vez más cerca de Mordor.</desc>
 	</programme>
-	<programme channel="16213" start="20261220044300 -0300" stop="20261220064300 -0300">
+	<programme channel="16213" start="20261220043500 -0300" stop="20261220062800 -0300">
 		<title>La monja 2</title>
 		<desc>Francia, 1956. El asesinato de un sacerdote provoca que un mal demoníaco se extienda sin control. La hermana Irene deberá enfrentarse, de nuevo, a la monja satánica Valak.</desc>
 	</programme>
-	<programme channel="16213" start="20261220064300 -0300" stop="20261220070200 -0300">
+	<programme channel="16213" start="20261220062800 -0300" stop="20261220064900 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>Se abre un puesto titular en la universidad, lo que desata una verdadera batalla entre los muchachos para convencer a los miembros del comité de que son los adecuados para ocupar el cargo.</desc>
 	</programme>
-	<programme channel="16213" start="20261220070200 -0300" stop="20261220072400 -0300">
+	<programme channel="16213" start="20261220064900 -0300" stop="20261220070800 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>Amy intenta ayudar a Sheldon a superar su deseo compulsivo de darle fin a todo. Por otro lado, Raj descubre un secreto de Lucy.</desc>
 	</programme>
-	<programme channel="16213" start="20261220072400 -0300" stop="20261220074700 -0300">
+	<programme channel="16213" start="20261220070800 -0300" stop="20261220073100 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>Leonard y Sheldon descubren que pueden contratar al profesor Protón, el anfitrión de un programa de ciencias que veían de pequeños.</desc>
 	</programme>
-	<programme channel="16213" start="20261220074700 -0300" stop="20261220080700 -0300">
+	<programme channel="16213" start="20261220073100 -0300" stop="20261220075300 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>La relación de Amy y Sheldon da un giro inesperado durante un juego de calabozos y dragones. Por otro lado, Lucy y Koothrappali tienen una cita muy incómoda.</desc>
 	</programme>
-	<programme channel="16213" start="20261220080700 -0300" stop="20261220082800 -0300">
+	<programme channel="16213" start="20261220075300 -0300" stop="20261220081400 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>Leonard recibe una emocionante oportunidad de empleo en el exterior y, mientras Penny hace lo posible para apoyarlo, Sheldon se muestra celoso y lo único que quiere es que rechace la oferta.</desc>
 	</programme>
-	<programme channel="16213" start="20261220082800 -0300" stop="20261220085000 -0300">
-		<title>Miracle Workers</title>
-		<desc>Al y el Príncipe Chauncley asisten a una clase de astronomía. Eddie conoce a un nuevo vecino.</desc>
-	</programme>
-	<programme channel="16213" start="20261220085000 -0300" stop="20261220090000 -0300">
-		<title>Hollywood One on One</title>
-		<desc>Interviews with celebrities.</desc>
+	<programme channel="16213" start="20261220081400 -0300" stop="20261220090000 -0300">
+		<title>All American</title>
+		<desc>Spencer y Olivia quieren empezar el año juntos, Jordan trata un tema delicado con Layla y Asher se sincera con Jaymee.</desc>
 	</programme>
 	<programme channel="16213" start="20261220090000 -0300" stop="20261220092000 -0300">
 		<title>Hollywood One on One</title>
@@ -7745,72 +7743,65 @@
 		<title>CSI</title>
 		<desc>Grissom regresa de su año sabático; Keppler intenta ocultar su relación con un caso de doble asesinato que él y sus colegas están investigando.</desc>
 	</programme>
-	<programme channel="107366" start="20261219212500 -0300" stop="20261219221800 -0300">
+	<programme channel="107366" start="20261219212500 -0300" stop="20261219214500 -0300">
 		<title>CSI</title>
 		<desc>Grissom recibe una miniatura escalofriante que le advierte que una mujer y su gato morirán el día siguiente.</desc>
 	</programme>
-	<programme channel="107366" start="20261219221800 -0300" stop="20261219231200 -0300">
+	<programme channel="107366" start="20261219214500 -0300" stop="20261219223500 -0300">
 		<title>CSI</title>
 		<desc>Mientras investigan la desaparición de una estrella del baloncesto preparatoriano y su novia, Grissom y el equipo descubren sangre cerca del lugar de estacionamiento del jugador.</desc>
 	</programme>
-	<programme channel="107366" start="20261219231200 -0300" stop="20261220000400 -0300">
+	<programme channel="107366" start="20261219223500 -0300" stop="20261219232500 -0300">
 		<title>CSI</title>
 		<desc>Los ojos aterrorizados y las palabras enigmáticas de una víctima de un asesinato obsesionan Sarah mientras ella procesa la casa donde varias coristas fueron asesinadas.</desc>
 	</programme>
-	<programme channel="107366" start="20261220000400 -0300" stop="20261220005300 -0300">
+	<programme channel="107366" start="20261219232500 -0300" stop="20261220001000 -0300">
 		<title>CSI</title>
 		<desc>El equipo toma el caso de un gamberro matado a tiros en una limusina, solamente pare descubrir la participación del hermano de un criminal Greg mató en defensa propia.</desc>
 	</programme>
-	<programme channel="107366" start="20261220005300 -0300" stop="20261220014600 -0300">
+	<programme channel="107366" start="20261220001000 -0300" stop="20261220010100 -0300">
 		<title>CSI</title>
 		<desc>Hodges consigue a sus colegas del laboratorio técnico para unirse en una operación secreta para resolver casos de asesinato en miniatura.</desc>
 	</programme>
-	<programme channel="107366" start="20261220014600 -0300" stop="20261220023800 -0300">
+	<programme channel="107366" start="20261220010100 -0300" stop="20261220015200 -0300">
 		<title>CSI</title>
 		<desc>Cuando un ex boxeador es asesinado, los CSI deben establecer cuál de varios actos que amenazan la vida realmente lo mató.</desc>
 	</programme>
-	<programme channel="107366" start="20261220023800 -0300" stop="20261220032700 -0300">
+	<programme channel="107366" start="20261220015200 -0300" stop="20261220023900 -0300">
 		<title>CSI</title>
 		<desc>Varios sospechosos en un caso de homicidio son miembros de OVNI-CLUB que creen que los alienígenas cambian de forma han estado trabajando para conquistar a la raza humana por siglos.</desc>
 	</programme>
-	<programme channel="107366" start="20261220032700 -0300" stop="20261220041800 -0300">
+	<programme channel="107366" start="20261220023900 -0300" stop="20261220032800 -0300">
 		<title>CSI</title>
 		<desc>Sara no quiere que Grissom se reúna con Lady Heather (Melinda Clarke) durante la investigación de un atentado contra su vida.</desc>
 	</programme>
-	<programme channel="107366" start="20261220041800 -0300" stop="20261220050900 -0300">
+	<programme channel="107366" start="20261220032800 -0300" stop="20261220041500 -0300">
 		<title>CSI</title>
 		<desc>Sara desaparece mientras el equipo intenta detener al asesino miniatura; la relación de Grissom y Sara es revelada.</desc>
 	</programme>
-	<programme channel="107366" start="20261220050900 -0300" stop="20261220055500 -0300">
+	<programme channel="107366" start="20261220041500 -0300" stop="20261220050000 -0300">
 		<title>CSI</title>
 		<desc>Grissom y Willows tienen que atrapar al asesino en serie de la autopista I-15 antes de que otra persona termine muerta. Mientras, Nick acude al rescate de Kristy, una estríper acusada de robar en una tienda.</desc>
 	</programme>
-	<programme channel="107366" start="20261220055500 -0300" stop="20261220064200 -0300">
+	<programme channel="107366" start="20261220050000 -0300" stop="20261220054700 -0300">
 		<title>CSI</title>
 		<desc>Un hombre declarado culpable del asesinato de su esposa y a su hijo a través de un incendio intencional, pide a Grissom ayuda para probar su inocencia. Mientras tanto, Catherine y Nick investigan el submundo de las apuestas deportivas cuando un adolescente es asesinado a quemarropa.</desc>
 	</programme>
-	<programme channel="107366" start="20261220064200 -0300" stop="20261220073000 -0300">
+	<programme channel="107366" start="20261220054700 -0300" stop="20261220063300 -0300">
 		<title>CSI: Crime Scene Investigation</title>
 		<desc>Grissom y Catherine se sorprenden al descubrir que el hombre que persiguen ha estado desaparecido durante 21 años. Mientras tanto, Warrick y Sara intercambias teorías para explicar por qué una mujer que murió carbonizada fue encontrada, sin embargo, con sus ropas intactas.</desc>
 	</programme>
-	<programme channel="107366" start="20261220073000 -0300" stop="20261220081400 -0300">
+	<programme channel="107366" start="20261220063300 -0300" stop="20261220072100 -0300">
 		<title>CSI</title>
 		<desc>Después de haber sido expulsado del caso por no estar de acuerdo con el FBI, Grissom secretamente trabaja con su equipo para seguir la pista de un estrangulador en serie que tiene asustadas a las mujeres.</desc>
 	</programme>
-	<programme channel="107366" start="20261220081400 -0300" stop="20261220085100 -0300">
-		<title>Hollywood One on One</title>
-		<desc>Interviews with celebrities.</desc>
+	<programme channel="107366" start="20261220072100 -0300" stop="20261220080700 -0300">
+		<title>CSI: Crime Scene Investigation</title>
+		<desc>Un perro descubre un hueso humano en el desierto, lo que envía a Grissom y a Catherine a una misión para identificar el cuerpo y la causa de la muerte. En tanto, Warrick y Sara investigan una agencia de contratación de strippers debido a un asesinato en una despedida de soltero.</desc>
 	</programme>
-	<programme channel="107366" start="20261220085100 -0300" stop="20261220085400 -0300">
-		<title>TNT Buzz</title>
-		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
-	</programme>
-	<programme channel="107366" start="20261220085400 -0300" stop="20261220085600 -0300">
-		<title>TNT Buzz</title>
-		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
-	</programme>
-	<programme channel="107366" start="20261220085600 -0300" stop="20261220090000 -0300">
-		<title>TNT Buzz</title>
+	<programme channel="107366" start="20261220080700 -0300" stop="20261220090000 -0300">
+		<title>CSI</title>
+		<desc>Catherine lleva una investigación de alto perfil para encontrar un modelo que lleva desaparecida casi una semana. Tras una extraña llamada al 911 Catherine está segura de que ha encontrado el autor, pero debe conseguir que les diga dónde está enterrado el cuerpo antes de que sea demasiado tarde.</desc>
 	</programme>
 	<programme channel="107366" start="20261220090000 -0300" stop="20261220094700 -0300">
 		<title>CSI: Crime Scene Investigation</title>
@@ -8229,85 +8220,181 @@
 		<title>TNT Buzz</title>
 		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
-	<programme channel="16794" start="20261219202000 -0300" stop="20261219220600 -0300">
+	<programme channel="16794" start="20261219202000 -0300" stop="20261219220700 -0300">
 		<title>Hotel Transylvania 3: monstruos de vacaciones</title>
 		<desc>Tu familia de monstruos favorita sube a bordo de un crucero de lujo para que Drácula pueda tomarse unas vacaciones de verano del hotel.</desc>
 	</programme>
-	<programme channel="16794" start="20261219220600 -0300" stop="20261220000000 -0300">
+	<programme channel="16794" start="20261219220700 -0300" stop="20261220000000 -0300">
 		<title>Dolittle</title>
 		<desc>Cuando la joven Reina Victoria se enferma, llama al famoso veterinario Dr. Dolittle, quien navega hacia una isla mítica para encontrar una cura. Una vez ahí el excéntrico médico descubre que tiene la capacidad de hablar con los animales.</desc>
 	</programme>
-	<programme channel="16794" start="20261220000000 -0300" stop="20261220020000 -0300">
+	<programme channel="16794" start="20261220000000 -0300" stop="20261220020500 -0300">
 		<title>Megalodón</title>
 		<desc>Una instalación científica de alta tecnología se encuentra cara a cara con un tiburón gigante, obligando a su tripulación a ingeniárselas para defenderse y detener a la monstruosa bestia.</desc>
 	</programme>
-	<programme channel="16794" start="20261220020000 -0300" stop="20261220041000 -0300">
+	<programme channel="16794" start="20261220020500 -0300" stop="20261220040000 -0300">
 		<title>Llaman a la puerta</title>
 		<desc>Cuatro desconocidos secuestran a una familia en una cabaña aislada. Los captores aseguran que tuvieron la misma premonición: si la familia no sacrifica a uno de sus miembros, el apocalipsis se desatará en forma de tsunamis, pandemia y oscuridad.</desc>
 	</programme>
-	<programme channel="16794" start="20261220041000 -0300" stop="20261220054200 -0300">
+	<programme channel="16794" start="20261220040000 -0300" stop="20261220053400 -0300">
 		<title>Irrupción</title>
 		<desc>Shaun y sus dos hijos están pasando el fin de semana en una aislada casa de campo, pero pronto reciben una visita indeseada cuando cuatro hombres allanan la morada. Después de escapar, Shaun debe encontrar la forma de luchar contra los ladrones y salvar a sus hijos rehenes.</desc>
 	</programme>
-	<programme channel="16794" start="20261220054200 -0300" stop="20261220074900 -0300">
+	<programme channel="16794" start="20261220053400 -0300" stop="20261220071500 -0300">
 		<title>Llaman a la puerta</title>
 		<desc>Cuatro desconocidos secuestran a una familia en una cabaña aislada. Los captores aseguran que tuvieron la misma premonición: si la familia no sacrifica a uno de sus miembros, el apocalipsis se desatará en forma de tsunamis, pandemia y oscuridad.</desc>
 	</programme>
-	<programme channel="16794" start="20261220074900 -0300" stop="20261220090000 -0300">
+	<programme channel="16794" start="20261220071500 -0300" stop="20261220083600 -0300">
 		<title>Regresando A Casa</title>
 		<desc>En 2004, el coronel Michael Strobl se ofreció a escoltar para Estados Unidos los restos de Chance Phelps, un joven soldado que murió en Irak. Pese a que Strobl no conoció a Phelps, antes de tomar esta misión, éste cambió su vida para siempre.</desc>
 	</programme>
-	<programme channel="16794" start="20261220090000 -0300" stop="20261220100700 -0300">
-		<title>Una Navidad única</title>
-		<desc>Bowyn, una cantante popular, desarrolla un romance inesperado con Drew, un jugador de fútbol americano. A medida que sus sentimientos crecen, pronto se enfrentan a una presión cada vez mayor por parte de la prensa, los paparazzi y los fanáticos.</desc>
+	<programme channel="16794" start="20261220083600 -0300" stop="20261220085000 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
 	</programme>
-	<programme channel="16794" start="20261220100700 -0300" stop="20261220113700 -0300">
+	<programme channel="16794" start="20261220085000 -0300" stop="20261220090000 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261220090000 -0300" stop="20261220093300 -0300">
+		<title>El traje nuevo del emperador</title>
+		<desc>Este musical animado es una nueva versión del cuento clásico de Hans Christian Andersen sobre un poderoso hombre demasiado vanidoso para darse cuenta que su nuevo traje no es real. ¿Quién tendrá el coraje (y la inteligencia) para decirle al emperador que él está totalmente desnudo?</desc>
+	</programme>
+	<programme channel="16794" start="20261220093300 -0300" stop="20261220110400 -0300">
 		<title>Shrek 2</title>
 		<desc>Shrek ya rescató a la princesa Fiona y se casó con ella. Ahora es tiempo de conocer a los padres. El ogro más famoso tendrá que apelar a su nulo encanto para llevarse bien con el rey, un hueso duro de roer.</desc>
 	</programme>
-	<programme channel="16794" start="20261220113700 -0300" stop="20261220135000 -0300">
+	<programme channel="16794" start="20261220110400 -0300" stop="20261220131800 -0300">
 		<title>Rápidos y furiosos: 5in control</title>
 		<desc>En Río de Janeiro, Dominic Toretto y Brian O'Conner reúnen a su pandilla de corredores callejeros para llevar a cabo un atraco, mientras están en la mira de un poderoso narcotraficante brasileño y un peligroso agente federal.</desc>
 	</programme>
-	<programme channel="16794" start="20261220135000 -0300" stop="20261220160200 -0300">
+	<programme channel="16794" start="20261220131800 -0300" stop="20261220153400 -0300">
 		<title>Rápidos y furiosos 6</title>
 		<desc>El agente Hobbs permite regresar a EUA a Dom, Brian y el resto del equipo, pero solo si lo ayudan a atrapar a un grupo de mercenarios.</desc>
 	</programme>
-	<programme channel="16794" start="20261220160200 -0300" stop="20261220175900 -0300">
+	<programme channel="16794" start="20261220153400 -0300" stop="20261220173900 -0300">
 		<title>Terremoto: La falla de San Andrés</title>
 		<desc>El piloto de Rescate Aéreo Ray Gaines debe rescatar a su hija después de temblor masivo en California, por la falla de San Andrés.</desc>
 	</programme>
-	<programme channel="16794" start="20261220175900 -0300" stop="20261220193000 -0300">
+	<programme channel="16794" start="20261220173900 -0300" stop="20261220191600 -0300">
 		<title>Shrek 2</title>
 		<desc>Shrek ya rescató a la princesa Fiona y se casó con ella. Ahora es tiempo de conocer a los padres. El ogro más famoso tendrá que apelar a su nulo encanto para llevarse bien con el rey, un hueso duro de roer.</desc>
 	</programme>
-	<programme channel="16794" start="20261220193000 -0300" stop="20261220214400 -0300">
+	<programme channel="16794" start="20261220191600 -0300" stop="20261220213400 -0300">
 		<title>Rápidos y furiosos: 5in control</title>
 		<desc>En Río de Janeiro, Dominic Toretto y Brian O'Conner reúnen a su pandilla de corredores callejeros para llevar a cabo un atraco, mientras están en la mira de un poderoso narcotraficante brasileño y un peligroso agente federal.</desc>
 	</programme>
-	<programme channel="16794" start="20261221221800 -0300" stop="20261222000000 -0300">
+	<programme channel="16794" start="20261220213400 -0300" stop="20261221000000 -0300">
+		<title>Rápidos y furiosos 6</title>
+		<desc>El agente Hobbs permite regresar a EUA a Dom, Brian y el resto del equipo, pero solo si lo ayudan a atrapar a un grupo de mercenarios.</desc>
+	</programme>
+	<programme channel="16794" start="20261221000000 -0300" stop="20261221020700 -0300">
+		<title>Terremoto: La falla de San Andrés</title>
+		<desc>El piloto de Rescate Aéreo Ray Gaines debe rescatar a su hija después de temblor masivo en California, por la falla de San Andrés.</desc>
+	</programme>
+	<programme channel="16794" start="20261221020700 -0300" stop="20261221041600 -0300">
+		<title>Asesinos de élite</title>
+		<desc>Un agente retirado de operaciones especiales debe enfrentarse a un equipo de asesinos para rescatar a su maestro secuestrado.</desc>
+	</programme>
+	<programme channel="16794" start="20261221041600 -0300" stop="20261221054700 -0300">
+		<title>Lucy</title>
+		<desc>Lucy (Scarlett Johansson) es obligada a transportar unas potentes drogas en su estómago, pero cuando la bolsa se rompe y los narcóticos entran en contacto con su cuerpo, adquiere poderes inimaginables.</desc>
+	</programme>
+	<programme channel="16794" start="20261221054700 -0300" stop="20261221074200 -0300">
+		<title>Asesinos de élite</title>
+		<desc>Un agente retirado de operaciones especiales debe enfrentarse a un equipo de asesinos para rescatar a su maestro secuestrado.</desc>
+	</programme>
+	<programme channel="16794" start="20261221074200 -0300" stop="20261221082100 -0300">
+		<title>Tour de fármacos</title>
+		<desc>Durante una oscura época en la historia del ciclismo en 1982, cinco corredores del Tour de Pharmacy cuentan un poco sobre la realidad de depravación moral que existe en esa competencia. Es un falso documental que muestra una gran cantidad de eventos notorios y controversiales como el dopaje, el soborno y otras actividades ilegales.</desc>
+	</programme>
+	<programme channel="16794" start="20261221082100 -0300" stop="20261221083800 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261221083800 -0300" stop="20261221084900 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261221084900 -0300" stop="20261221090000 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261221090000 -0300" stop="20261221094000 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261221094000 -0300" stop="20261221094300 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261221094300 -0300" stop="20261221094900 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261221094900 -0300" stop="20261221101700 -0300">
+		<title>El traje nuevo del emperador</title>
+		<desc>Este musical animado es una nueva versión del cuento clásico de Hans Christian Andersen sobre un poderoso hombre demasiado vanidoso para darse cuenta que su nuevo traje no es real. ¿Quién tendrá el coraje (y la inteligencia) para decirle al emperador que él está totalmente desnudo?</desc>
+	</programme>
+	<programme channel="16794" start="20261221101700 -0300" stop="20261221115400 -0300">
+		<title>Un amigo abominable</title>
+		<desc>Tres adolescentes deben ayudar a un Yeti a regresar con su familia mientras evitan que un hombre rico y un zoólogo lo atrapen para sus propias necesidades.</desc>
+	</programme>
+	<programme channel="16794" start="20261221115400 -0300" stop="20261221135700 -0300">
+		<title>E.T. The Extra-Terrestrial</title>
+		<desc>¡Este es un clásico imperdible! Checa la historia de un pequeño ser de otro planeta, abandonado en la Tierra cuando su nave lo olvida. Pronto encontrará la amistad de un niño, quien hará todo lo posible para ayudarlo a regresar a casa.</desc>
+	</programme>
+	<programme channel="16794" start="20261221135700 -0300" stop="20261221152400 -0300">
+		<title>El Grinch</title>
+		<desc>Cuando todos deciden hacer que la fiesta sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.</desc>
+	</programme>
+	<programme channel="16794" start="20261221152400 -0300" stop="20261221170800 -0300">
 		<title>Angry Birds: La película</title>
 		<desc>La historia se desarrolla en una isla poblada por aves felices que no vuelan. En este paraíso, Red, un pájaro con muy mal genio, el veloz Chuck y el volátil Bomb nunca encajaron. Todo cambia cuando llegan a la isla unos misteriosos cerditos verdes.</desc>
 	</programme>
-	<programme channel="16794" start="20261222000000 -0300" stop="20261222015200 -0300">
-		<title>En brazos de un asesino</title>
-		<desc>Víctor es un sicario que visita la casa de un narcotraficante para cobrar un trabajo. Allí se encuentra con Sarai, una joven que lleva los últimos 9 años secuestrada, e intentará rescatarla de las garras de su captor.</desc>
+	<programme channel="16794" start="20261221170800 -0300" stop="20261221184500 -0300">
+		<title>Mi novia Polly</title>
+		<desc>La vida de un recién casado se pone patas para arriba cuando se enamora de una antigua compañera de clase.</desc>
 	</programme>
-	<programme channel="16794" start="20261222015200 -0300" stop="20261222034100 -0300">
+	<programme channel="16794" start="20261221184500 -0300" stop="20261221204200 -0300">
 		<title>El alma de la fiesta</title>
 		<desc>Después de que su marido la deja, una mujer de edad media que nunca se graduó decide ingresar en la universidad y acaba en la misma clase que su hija. La experiencia universitaria cambiará su vida.</desc>
 	</programme>
-	<programme channel="16794" start="20261222034100 -0300" stop="20261222052700 -0300">
+	<programme channel="16794" start="20261221204200 -0300" stop="20261221221300 -0300">
+		<title>El Grinch</title>
+		<desc>Cuando todos deciden hacer que la fiesta sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.</desc>
+	</programme>
+	<programme channel="16794" start="20261221221300 -0300" stop="20261222000000 -0300">
+		<title>Angry Birds: La película</title>
+		<desc>La historia se desarrolla en una isla poblada por aves felices que no vuelan. En este paraíso, Red, un pájaro con muy mal genio, el veloz Chuck y el volátil Bomb nunca encajaron. Todo cambia cuando llegan a la isla unos misteriosos cerditos verdes.</desc>
+	</programme>
+	<programme channel="16794" start="20261222000000 -0300" stop="20261222015600 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261222015600 -0300" stop="20261222035000 -0300">
+		<title>El alma de la fiesta</title>
+		<desc>Después de que su marido la deja, una mujer de edad media que nunca se graduó decide ingresar en la universidad y acaba en la misma clase que su hija. La experiencia universitaria cambiará su vida.</desc>
+	</programme>
+	<programme channel="16794" start="20261222035000 -0300" stop="20261222053500 -0300">
 		<title>Borrar Historial</title>
 		<desc>Tras pelear con su jefe, Nathan decide vender sus acciones de la compañía de autos donde trabaja, justo antes de que esta logre el éxito. Frustrado, se muda a una isla y cambia de nombre, pero diez años después, su pasado perturbará su nueva vida.</desc>
 	</programme>
-	<programme channel="16794" start="20261222052700 -0300" stop="20261222070700 -0300">
+	<programme channel="16794" start="20261222053500 -0300" stop="20261222071700 -0300">
 		<title>No me las toquen</title>
 		<desc>Lisa, Hunter y Mitchell descubren que sus hijas adolescentes pretenden perder la virginidad la noche de su graduación. Preocupados, los tres se alían para vigilarlas y evitar que mantengan relaciones sexuales... pero no será fácil.</desc>
 	</programme>
-	<programme channel="16794" start="20261222070700 -0300" stop="20261222090000 -0300">
+	<programme channel="16794" start="20261222071700 -0300" stop="20261222084700 -0300">
 		<title>RKO 281: La batalla del ciudadano Kane</title>
 		<desc>El joven Orson Welles se dispone a dirigir una película inspirada en la vida del magnate de la prensa William Randolph Hearst, pero, cuando el acaudalado empresario se entera, monta en cólera y trata de sabotear la producción.</desc>
+	</programme>
+	<programme channel="16794" start="20261222084700 -0300" stop="20261222085600 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16794" start="20261222085600 -0300" stop="20261222090000 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
 	<programme channel="90605" start="20261219195000 -0300" stop="20261219213000 -0300">
 		<title>Conexión navideña</title>
@@ -9315,27 +9402,27 @@
 		<title>Cortometrajes</title>
 		<desc>Espacio para la emisión de producciones de corta duración.</desc>
 	</programme>
-	<programme channel="68140" start="20261219204100 -0300" stop="20261219222600 -0300">
+	<programme channel="68140" start="20261219204100 -0300" stop="20261219222700 -0300">
 		<title>Super Mario Galaxy: la película</title>
 		<desc>Mario y Luigi se embarcan en una aventura cósmica junto a Peach, Toad y su nuevo amigo Yoshi para salvar a la princesa Rosalina de Bowser Jr., quien planea robarle sus poderes para activar un cañón especial destructor de planetas.</desc>
 	</programme>
-	<programme channel="68140" start="20261219222600 -0300" stop="20261220010000 -0300">
+	<programme channel="68140" start="20261219222700 -0300" stop="20261220010000 -0300">
 		<title>Harry Potter y las reliquias de la muerte: Parte 1</title>
 		<desc>En una misión casi imposible, Harry Potter (Daniel Radcliffe) y sus amigos Ron (Rupert Grint) y Hermione (Emma Watson) emprenden un peligroso viaje para encontrar y destruir los horcruxes de Voldermort, fragmentos del alma del Señor Tenebroso sin los cuales se verá lo suficientemente debilitado para darle una pequeña oportunidad de victoria a los jóvenes magos.</desc>
 	</programme>
-	<programme channel="68140" start="20261220010000 -0300" stop="20261220031700 -0300">
+	<programme channel="68140" start="20261220010000 -0300" stop="20261220031800 -0300">
 		<title>Harry Potter y las reliquias de la muerte: Parte 2</title>
 		<desc>Harry Potter (Daniel Radcliffe), Ron (Rupert Grint) y Hermione (Emma Watson) buscan la espada de Gryffindor para encontrar los restantes Horcruxes de Voldemort (Ralph Fiennes) en una carrera contra el tiempo para derrotar al Amo Oscuro antes de que él se apodere de Hogwarts y lo destruya en una terrible batalla final.</desc>
 	</programme>
-	<programme channel="68140" start="20261220031700 -0300" stop="20261220053500 -0300">
+	<programme channel="68140" start="20261220031800 -0300" stop="20261220053600 -0300">
 		<title>Practical Magic 2</title>
 		<desc>Las hermanas Owens regresan después de que una maldición ancestral resurge, obligándolas a enfrentar magia peligrosa y secretos familiares que amenazan su vínculo para siempre.</desc>
 	</programme>
-	<programme channel="68140" start="20261220053500 -0300" stop="20261220075600 -0300">
+	<programme channel="68140" start="20261220053600 -0300" stop="20261220075800 -0300">
 		<title>El conjuro 4: Los ultimos ritos</title>
 		<desc>En 1986, los investigadores paranormales Ed y Lorraine Warren viajan a Pensilvania para vencer a un demonio de la casa de una familia.</desc>
 	</programme>
-	<programme channel="68140" start="20261220075600 -0300" stop="20261220090000 -0300">
+	<programme channel="68140" start="20261220075800 -0300" stop="20261220090000 -0300">
 		<title>Ten cuidado a quién llamas</title>
 		<desc>Durante la cuarentena, un grupo de amigos contrata a un médium para hacer una sesión a través Zoom. Las cosas parecían bien, hasta que un espíritu maligno comienza a invadir sus hogares y se dan cuenta de que tal vez no sobrevivan esa noche.</desc>
 	</programme>
@@ -9435,27 +9522,27 @@
 		<title>Identidad desconocida</title>
 		<desc>Una mujer ayuda a un amnésico con misteriosas habilidades y un pasado peligroso a evitar a unos asesinos profesionales mientras intenta recuperar la memoria.</desc>
 	</programme>
-	<programme channel="84823" start="20261219193700 -0300" stop="20261219222600 -0300">
+	<programme channel="84823" start="20261219193700 -0300" stop="20261219223000 -0300">
 		<title>Duna: parte dos</title>
 		<desc>Paul Atreides se une a Chani y a los Fremen mientras busca venganza contra los conspiradores que destruyeron a su familia. Paul se enfrenta a una elección entre el amor de su vida y el destino del universo, y debe evitar un futuro terrible.</desc>
 	</programme>
-	<programme channel="84823" start="20261219222600 -0300" stop="20261220010000 -0300">
+	<programme channel="84823" start="20261219223000 -0300" stop="20261220010000 -0300">
 		<title>Spider-Man: Un nuevo día</title>
 		<desc>Tras perderlo todo, Peter Parker se dedica a combatir el crimen como Spider-Man en una Nueva York que lo ha olvidado, mientras lidia con una transformación interna que podría destruirlo y una nueva amenaza imposible de ver.</desc>
 	</programme>
-	<programme channel="84823" start="20261220010000 -0300" stop="20261220031400 -0300">
+	<programme channel="84823" start="20261220010000 -0300" stop="20261220031500 -0300">
 		<title>Michael</title>
 		<desc>"Michael" retrata la vida y el legado de Michael Jackson, mostrando su ascenso a la fama y los momentos más importantes de su carrera. Protagonizada por su sobrino, Jaafar Jackson.</desc>
 	</programme>
-	<programme channel="84823" start="20261220031400 -0300" stop="20261220050000 -0300">
+	<programme channel="84823" start="20261220031500 -0300" stop="20261220050100 -0300">
 		<title>El final de la Calle Oak</title>
 		<desc>La familia Platt lucha por sobrevivir cuando un extraño fenómeno transporta su vecindario a un mundo prehistórico.</desc>
 	</programme>
-	<programme channel="84823" start="20261220050000 -0300" stop="20261220063600 -0300">
+	<programme channel="84823" start="20261220050100 -0300" stop="20261220063700 -0300">
 		<title>Inmaculada</title>
 		<desc>Protagonizada por Sydney Sweeney. Una monja aunque es virgen pronto se descubre embarazada, lo cual descubre un oscuro secreto del lugar.</desc>
 	</programme>
-	<programme channel="84823" start="20261220063600 -0300" stop="20261220090000 -0300">
+	<programme channel="84823" start="20261220063700 -0300" stop="20261220090000 -0300">
 		<title>Matrix</title>
 		<desc>El clásico que inició la revolución. Keanu Reeves es Neo, el elegido para detener a una inteligencia artificial en la guerra entre humanos y máquinas.</desc>
 	</programme>
@@ -10387,13 +10474,9 @@
 		<title>SportsCenter</title>
 		<desc>Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte, se presenta cada día en SportsCenter.</desc>
 	</programme>
-	<programme channel="19158" start="20261219213000 -0300" stop="20261220000000 -0300">
+	<programme channel="19158" start="20261219213000 -0300" stop="20261220010000 -0300">
 		<title>Futbol Americano Universitario</title>
 		<desc>Primera ronda del CFP 2026. Texas Tech (11-2) se enfrenta a Miami (11-2). Desde el Hard Rock Stadium, en Miami Gardens, Florida. El ganador del encuentro se enfrenta a Utah en el Fiesta Bowl.</desc>
-	</programme>
-	<programme channel="19158" start="20261220000000 -0300" stop="20261220010000 -0300">
-		<title>ESPN México</title>
-		<desc>Programación deportiva.</desc>
 	</programme>
 	<programme channel="19158" start="20261220010000 -0300" stop="20261220020000 -0300">
 		<title>SportsCenter</title>
@@ -10408,8 +10491,8 @@
 		<desc>Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte, se presenta cada día en SportsCenter.</desc>
 	</programme>
 	<programme channel="19158" start="20261220040000 -0300" stop="20261220050000 -0300">
-		<title>ESPN México</title>
-		<desc>Programación deportiva.</desc>
+		<title>SportsCenter</title>
+		<desc>Las últimas noticias, momentos destacados e información de todos los rincones del mundo del deporte, se presenta cada día en SportsCenter.</desc>
 	</programme>
 	<programme channel="19158" start="20261220050000 -0300" stop="20261220060000 -0300">
 		<title>Fútbol picante</title>
@@ -10911,7 +10994,7 @@
 	</programme>
 	<programme channel="65930" start="20261220152500 -0300" stop="20261220180000 -0300">
 		<title>Tenis</title>
-		<desc>Cobertura de la final masculina del Road to Australia 2026. Desde el Buenos Aires Lawn Tennis Club, en Argentina.</desc>
+		<desc>Cobertura de la final femenina del Road to Australia 2026. Desde el Buenos Aires Lawn Tennis Club, en Argentina.</desc>
 	</programme>
 	<programme channel="65930" start="20261220180000 -0300" stop="20261220200000 -0300">
 		<title>Tenis</title>
@@ -10935,7 +11018,7 @@
 	</programme>
 	<programme channel="65930" start="20261221000000 -0300" stop="20261221020000 -0300">
 		<title>Voleibol Universitario Femenino</title>
-		<desc>Cobertura de los partidos de voleibol femenino universitario.</desc>
+		<desc>Acción de voleibol universitario del Campeonato de la NCAA.</desc>
 	</programme>
 	<programme channel="65930" start="20261221020000 -0300" stop="20261221040000 -0300">
 		<title>Futbol Americano Universitario</title>
@@ -11003,7 +11086,7 @@
 	</programme>
 	<programme channel="65930" start="20261222050000 -0300" stop="20261222070000 -0300">
 		<title>Voleibol Universitario Femenino</title>
-		<desc>Cobertura de los partidos de voleibol femenino universitario.</desc>
+		<desc>Acción de voleibol universitario del Campeonato de la NCAA.</desc>
 	</programme>
 	<programme channel="65930" start="20261222070000 -0300" stop="20261222080000 -0300">
 		<title>Italian Serie A Highlights</title>
@@ -11011,7 +11094,7 @@
 	</programme>
 	<programme channel="65930" start="20261222080000 -0300" stop="20261222100000 -0300">
 		<title>Tenis</title>
-		<desc>Cobertura de la final masculina del Road to Australia 2026. Desde el Buenos Aires Lawn Tennis Club, en Argentina.</desc>
+		<desc>Cobertura de la final femenina del Road to Australia 2026. Desde el Buenos Aires Lawn Tennis Club, en Argentina.</desc>
 	</programme>
 	<programme channel="41677" start="20261219200000 -0300" stop="20261219223000 -0300">
 		<title>Fútbol Rápido MASL</title>
@@ -12635,10 +12718,6 @@
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
 	</programme>
-	<programme channel="34710" start="20261220023000 -0300" stop="20261220053000 -0300">
-		<title>NFL Football</title>
-		<desc>The Buffalo Bills host the Chicago Bears in NFL regular-season play at Highmark Stadium. Both teams arrive at 11-2, with Chicago riding eight straight wins and Buffalo owning the best record among AFC teams.</desc>
-	</programme>
 	<programme channel="34710" start="20261220053000 -0300" stop="20261220080000 -0300">
 		<title>NFL Football</title>
 		<desc>The Eagles host the Seahawks in Week 15 NFL action at Lincoln Financial Field. Philadelphia has won just four of 13 games, while Seattle arrives at 8-5 and winners of two straight.</desc>
@@ -13898,45 +13977,9 @@
 		<title>El show de Peabody y Sherman</title>
 		<desc>Una fan conduce el show cuando Peabody y Sherman quedan detenidos dentro de Orcoptitrón. La intromisión de Christine amenaza con modificar el destino de Mulán.</desc>
 	</programme>
-	<programme channel="123193" start="20261220044000 -0300" stop="20261220050500 -0300">
-		<title>Viva el rey Julien: En el exilio</title>
-		<desc>Para empezar su ceremonia nupcial Koto prepara un sacrificio. Mort, Maurice y Pancho traen refuerzos.</desc>
-	</programme>
-	<programme channel="123193" start="20261220050500 -0300" stop="20261220053000 -0300">
-		<title>Viva el rey Julien: En el exilio</title>
-		<desc>Julien traslada al ejército de Mort, a los caracoles, a los monos espaciales rusos, a Clover y a sus demás amigos leales para un último intento por destronar a Koto.</desc>
-	</programme>
-	<programme channel="123193" start="20261220053000 -0300" stop="20261220060000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper anima a Quasi a ir a una huelga, pero luego tiene que hacerse cargo del trabajo. Casper intenta sobrevivir a un entrenamiento agotador para la vida en el mar.</desc>
-	</programme>
 	<programme channel="123193" start="20261220060000 -0300" stop="20261220063000 -0300">
 		<title>El amanecer de los Croods</title>
 		<desc>Eep lleva a sus amigos al túnel del terror para ver si hacen honor a su nombre. Una misteriosa criatura salva a Thunk de ahogarse.</desc>
-	</programme>
-	<programme channel="123193" start="20261220063000 -0300" stop="20261220065500 -0300">
-		<title>El amanecer de los Croods</title>
-		<desc>Grug pierde su voz y la busca junto a Ugga. Eep se deja llevar mientras actúa como portavoz del líder del valle.</desc>
-	</programme>
-	<programme channel="123193" start="20261220065500 -0300" stop="20261220072500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Ra no se molesta en leer las instrucciones de su nuevo sarcófago.</desc>
-	</programme>
-	<programme channel="123193" start="20261220072500 -0300" stop="20261220075000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Ra se embarca en un aterrador viaje interdimensional. Los estudiantes plantan gloutches para un proyecto escolar.</desc>
-	</programme>
-	<programme channel="123193" start="20261220075000 -0300" stop="20261220080000 -0300">
-		<title>Osito Charley</title>
-		<desc>Charley y sus amigos pasan la noche acampando en el bosque.</desc>
-	</programme>
-	<programme channel="123193" start="20261220080000 -0300" stop="20261220081000 -0300">
-		<title>Osito Charley</title>
-		<desc>Charley tiene un par de botas de agua que lo ayudan a hacer de todo: bailar, deslizarse por las montañas, subir las paredes, etc. Sin embargo, pronto Charley no puede ya controlar sus nuevas botas.</desc>
-	</programme>
-	<programme channel="123193" start="20261220081000 -0300" stop="20261220083500 -0300">
-		<title>El reino de las rimas</title>
-		<desc>Desaparece la regadera de Mary y Daisy y Cole tratan de resolver el misterio. Los amigos encuentran una flor que necesita ayuda médica.</desc>
 	</programme>
 	<programme channel="123193" start="20261220083500 -0300" stop="20261220090000 -0300">
 		<title>VeggieTales: en casa</title>
