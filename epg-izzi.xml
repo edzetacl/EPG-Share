@@ -1965,9 +1965,17 @@
 		<title>Operación mamut</title>
 		<desc>Un programa de humor político donde las noticias de cada día son el material principal.</desc>
 	</programme>
+	<programme channel="15178" start="20261221020000 -0300" stop="20261221030000 -0300">
+		<title>Milagro en Milán</title>
+		<desc>Un huérfano tiene una paloma mágica que lo ayuda a salvar a su pueblo de un urbanizador cruel y avaricioso.</desc>
+	</programme>
 	<programme channel="15178" start="20261221030000 -0300" stop="20261221030200 -0300">
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
+	</programme>
+	<programme channel="15178" start="20261221030200 -0300" stop="20261221034500 -0300">
+		<title>Milagro en Milán</title>
+		<desc>Un huérfano tiene una paloma mágica que lo ayuda a salvar a su pueblo de un urbanizador cruel y avaricioso.</desc>
 	</programme>
 	<programme channel="15178" start="20261221034500 -0300" stop="20261221044500 -0300">
 		<title>La hora nacional</title>
@@ -1976,6 +1984,9 @@
 	<programme channel="15178" start="20261221044500 -0300" stop="20261221050000 -0300">
 		<title>Colores del fútbol</title>
 		<desc>Una producción que busca explorar la pasión por el fútbol mediante un análisis de su enorme popularidad a lo largo del mundo contemporáneo.</desc>
+	</programme>
+	<programme channel="15178" start="20261221050000 -0300" stop="20261221060000 -0300">
+		<title>Noche, boleros y son</title>
 	</programme>
 	<programme channel="15178" start="20261221060000 -0300" stop="20261221074500 -0300">
 		<title>Diálogos en confianza</title>
@@ -2062,7 +2073,11 @@
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
 	</programme>
-	<programme channel="15178" start="20261222090200 -0300" stop="20261222123000 -0300">
+	<programme channel="15178" start="20261222090200 -0300" stop="20261222090700 -0300">
+		<title>Radio, Televisión, y Cinematografía</title>
+		<desc>Radio, Televisión y Cinematografía.</desc>
+	</programme>
+	<programme channel="15178" start="20261222090700 -0300" stop="20261222123000 -0300">
 		<title>Once Noticias a las seis</title>
 		<desc>Espacio noticioso que se caracteriza por su prestigio informativo en temas de la agenda nacional e internacional.</desc>
 	</programme>
@@ -2091,9 +2106,13 @@
 	<programme channel="15178" start="20261222180000 -0300" stop="20261222183000 -0300">
 		<title>A + A (Amor y amistad)</title>
 	</programme>
-	<programme channel="15178" start="20261222183000 -0300" stop="20261222190000 -0300">
+	<programme channel="15178" start="20261222183000 -0300" stop="20261222185500 -0300">
 		<title>Aquí nos tocó vivir</title>
 		<desc>Emotivos retratos de hombres, mujeres y niños que comparten sus sueños y recuerdos. Conducido por Cristina Pacheco.</desc>
+	</programme>
+	<programme channel="15178" start="20261222185500 -0300" stop="20261222190000 -0300">
+		<title>Radio, Televisión, y Cinematografía</title>
+		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
 	<programme channel="15178" start="20261222190000 -0300" stop="20261222190800 -0300">
 		<title>Los cuentos de Yetili</title>
@@ -2186,6 +2205,17 @@
 	<programme channel="15178" start="20261223083000 -0300" stop="20261223090000 -0300">
 		<title>Actívate</title>
 		<desc>Técnicas de combate entrenamiento aeróbico que emplea Coreografías que incluyen movimientos a base de puños y patadas.</desc>
+	</programme>
+	<programme channel="115147" start="20261220200000 -0300" stop="20261220214500 -0300">
+		<title>Romance en el rodeo de navidad</title>
+	</programme>
+	<programme channel="115147" start="20261220214500 -0300" stop="20261220231500 -0300">
+		<title>12 días de regalos</title>
+		<desc>Baxter es un fotógrafo que recibe un premio por valor de una cantidad suficiente para pagar la boda con su novia. Sin embargo, el dinero empieza a mermar a medida que va surtiendo de regalos a la gente necesitada.</desc>
+	</programme>
+	<programme channel="115147" start="20261220231500 -0300" stop="20261221010000 -0300">
+		<title>Apuesta de muerte</title>
+		<desc>Un jugador es introducido a una vida de dinero y poder, pero rápidamente se da cuenta de que es parte de una organización que podría costarle su vida.</desc>
 	</programme>
 	<programme channel="115147" start="20261221023000 -0300" stop="20261221030000 -0300">
 		<title>CV directo</title>
@@ -3011,6 +3041,10 @@
 		<title>Debate público</title>
 		<desc>Una mesa con especialistas debate sobre cuestiones políticas y sociales de relevancia nacional e internacional.</desc>
 	</programme>
+	<programme channel="114762" start="20261221030500 -0300" stop="20261221044000 -0300">
+		<title>Puños de acero</title>
+		<desc>Un colombiano indocumentado quiere lograr su residencia y hacer fortuna en México, pero su objetivo final es ingresar a los EE. UU. Por ello, se ve obligado a aceptar trabajos deshonestos.</desc>
+	</programme>
 	<programme channel="114762" start="20261221061000 -0300" stop="20261221075500 -0300">
 		<title>Kino</title>
 		<desc>Un sacerdote jesuita explora la zona de la Nueva España, forma misiones e introduce la agricultura y la ganadería.</desc>
@@ -3031,18 +3065,9 @@
 		<title>Mañanera 360</title>
 		<desc>Análisis de los temas de mayor interés de la conferencia matutina presidencial, así como un balance informativo de lo que sucede en México.</desc>
 	</programme>
-	<programme channel="114762" start="20261221131500 -0300" stop="20261221134500 -0300">
-		<title>Mujeres haciendo historia</title>
-	</programme>
 	<programme channel="114762" start="20261221134500 -0300" stop="20261221143000 -0300">
 		<title>France 24</title>
 		<desc>Las noticias y otros contenidos en inglés desde Francia.</desc>
-	</programme>
-	<programme channel="114762" start="20261221143000 -0300" stop="20261221153000 -0300">
-		<title>Consulta directa</title>
-	</programme>
-	<programme channel="114762" start="20261221153000 -0300" stop="20261221160000 -0300">
-		<title>Misión salud</title>
 	</programme>
 	<programme channel="114762" start="20261221160000 -0300" stop="20261221173300 -0300">
 		<title>France 24</title>
@@ -3051,13 +3076,6 @@
 	<programme channel="114762" start="20261221173300 -0300" stop="20261221173500 -0300">
 		<title>Corte informativo</title>
 		<desc>Un sismo de 7.4 grados fue registrado en Coalcomán, Michoacán.</desc>
-	</programme>
-	<programme channel="114762" start="20261221173500 -0300" stop="20261221191500 -0300">
-		<title>Endgame 2050</title>
-		<desc>La humanidad ha retrocedido hacia un final ecológico a medida que se acerca el año 2050. Una exploración de las crisis existenciales que azotan el planeta y la dura realidad.</desc>
-	</programme>
-	<programme channel="114762" start="20261221191500 -0300" stop="20261221195800 -0300">
-		<title>Cartas para la libertad</title>
 	</programme>
 	<programme channel="114762" start="20261221195800 -0300" stop="20261221200000 -0300">
 		<title>Corte informativo</title>
@@ -3599,8 +3617,8 @@
 		<desc>This early morning show is for people who enjoy the information they get from "FOX and Friends" but want it earlier. Todd Piro and Carley Shimkus host the show that requires them to get up at the crack of dawn. They report on the day's headlines while offering viewers the latest information regarding health, legal, political and lifestyle topics. Consider this the pregame show for the main "FOX and Friends" show that follows it.</desc>
 	</programme>
 	<programme channel="16374" start="20261222080000 -0300" stop="20261222110000 -0300">
-		<title>Fox &amp; Friends Weekend</title>
-		<desc>FOX &amp; Friends Weekend, hosted by Rachel Campos-Duffy and Charlie Hurt, highlights the latest in news, entertainment, politics, and sports.</desc>
+		<title>FOX and Friends</title>
+		<desc>Co-hosts Steve Doocy, Ainsley Earhardt, Brian Kilmeade and Lawrence Jones highlight the latest in news, weather, sports and entertainment with a casual and spontaneous discourse.</desc>
 	</programme>
 	<programme channel="16374" start="20261222110000 -0300" stop="20261222130000 -0300">
 		<title>America's Newsroom</title>
@@ -4332,9 +4350,6 @@
 		<title>Rai News</title>
 		<desc>Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo.</desc>
 	</programme>
-	<programme channel="75785" start="20261221100000 -0300" stop="20261221113000 -0300">
-		<title>Veloce. La leggenda della Motor Valley</title>
-	</programme>
 	<programme channel="75785" start="20261221113000 -0300" stop="20261221123000 -0300">
 		<title>Paparazzi!</title>
 		<desc>Los dos presentadores narran con alegría, y en inglés, los principales acontecimientos que tienen lugar en Italia. La noticia se presenta con un corte accesible incluso para los que menos conocen el país.</desc>
@@ -4342,9 +4357,6 @@
 	<programme channel="75785" start="20261221123000 -0300" stop="20261221124500 -0300">
 		<title>Casa Italia</title>
 		<desc>El nuevo contenedor de noticias, deporte, cine, moda y música de Rai Italia para los italianos en el extranjero y para quienes en todo el mundo aman Italia y su gran riqueza cultural, paisajística y productiva.</desc>
-	</programme>
-	<programme channel="75785" start="20261221124500 -0300" stop="20261221134500 -0300">
-		<title>Cerimonia per lo scambio degli auguri di fine anno</title>
 	</programme>
 	<programme channel="75785" start="20261221134500 -0300" stop="20261221144500 -0300">
 		<title>Casa Italia</title>
@@ -7982,19 +7994,19 @@
 		<title>Castle</title>
 		<desc>Un astronauta es asesinado dentro de una simulación de Marte; Castle y Beckett hacen un descubrimiento que da como resultado un sorprendente giro en el caso.</desc>
 	</programme>
-	<programme channel="88534" start="20261222122600 -0300" stop="20261222133000 -0300">
+	<programme channel="88534" start="20261222122600 -0300" stop="20261222132600 -0300">
 		<title>Castle</title>
 		<desc>Un detective competitivo de Hong Kong con información sobre una víctima de asesinato se une a Beckett y Castillo; Beckett descubre información que implica que el detective - y la víctima del asesinato - pueden no ser lo que parecen.</desc>
 	</programme>
-	<programme channel="88534" start="20261222133000 -0300" stop="20261222152600 -0300">
+	<programme channel="88534" start="20261222132600 -0300" stop="20261222152100 -0300">
 		<title>Reefa</title>
 		<desc>Un joven artista talentoso busca reconocimiento por su arte mural en las violentas calles de Miami.</desc>
 	</programme>
-	<programme channel="88534" start="20261222152600 -0300" stop="20261222173800 -0300">
+	<programme channel="88534" start="20261222152100 -0300" stop="20261222173400 -0300">
 		<title>Un Día Muy Especial</title>
 		<desc>Dos enamorados desean dar lugar a su relación mientras enfrentan responsabilidades con los hijos y carreras de cada uno.</desc>
 	</programme>
-	<programme channel="88534" start="20261222173800 -0300" stop="20261222195800 -0300">
+	<programme channel="88534" start="20261222173400 -0300" stop="20261222195800 -0300">
 		<title>Un buen año</title>
 		<desc>El banquero Max Skinner (Russell Crowe) hereda el viñedo de su tío (Albert Finney) en Provence, pero luego conoce a Christie (Abbie Cornish), una prima estadounidense que alega que la propiedad es de ella.</desc>
 	</programme>
@@ -12982,7 +12994,11 @@
 		<title>NFL Football</title>
 		<desc>Detroit y Minnesota llegan igualados con diez triunfos y pelean por el Norte. Goff y St. Brown desafían a la mejor defensa de la NFL, liderada por Minnesota, que ya cayó ante Lions en noviembre.</desc>
 	</programme>
-	<programme channel="79042" start="20261221070000 -0300" stop="20261221090000 -0300">
+	<programme channel="79042" start="20261221070000 -0300" stop="20261221080000 -0300">
+		<title>Fútbol Copa de la Reina</title>
+		<desc>Acción de los octavos de final de la Copa de la Reina 2026-27. Desde el Estadio Las Gaunas, en Logroño.</desc>
+	</programme>
+	<programme channel="79042" start="20261221080000 -0300" stop="20261221090000 -0300">
 		<title>Fútbol Copa de la Reina</title>
 		<desc>Acción de los octavos de final de la Copa de la Reina 2026-27. Desde el Estadio Las Gaunas, en Logroño.</desc>
 	</programme>
@@ -13119,7 +13135,11 @@
 		<title>ESPN KnockOut</title>
 		<desc>Ciclo de boxeo con los mejores combates en directo y en español para toda Latinoamérica en ESPN.</desc>
 	</programme>
-	<programme channel="65930" start="20261221070000 -0300" stop="20261221090000 -0300">
+	<programme channel="65930" start="20261221070000 -0300" stop="20261221080000 -0300">
+		<title>Futbol Americano Universitario</title>
+		<desc>Cobertura de la semifinal del Campeonato FCS 2026-27. Stephen F. Austin State (13-1) se enfrenta a Montana State (13-1). Desde el Bobcat Stadium, en Bozeman, Montana. Los Bobcats lideran la serie histórica 5-2.</desc>
+	</programme>
+	<programme channel="65930" start="20261221080000 -0300" stop="20261221090000 -0300">
 		<title>Futbol Americano Universitario</title>
 		<desc>Cobertura de la semifinal del Campeonato FCS 2026-27. Stephen F. Austin State (13-1) se enfrenta a Montana State (13-1). Desde el Bobcat Stadium, en Bozeman, Montana. Los Bobcats lideran la serie histórica 5-2.</desc>
 	</programme>
@@ -13303,24 +13323,86 @@
 		<title>Fight Club</title>
 		<desc>Análisis de los grandes eventos de boxeo, así como entrevistas a figuras del pugilismo.</desc>
 	</programme>
-	<programme channel="41677" start="20261221103000 -0300" stop="20261221130000 -0300">
+	<programme channel="41677" start="20261221103000 -0300" stop="20261221110000 -0300">
 		<title>FIA TCR World Tour</title>
 		<desc>Cobertura, reportajes, análisis y resúmenes del campeonato internacional de automóviles de turismo: TCR World Tour.</desc>
 	</programme>
-	<programme channel="41677" start="20261221130000 -0300" stop="20261221170000 -0300">
-		<title>Nación Deportes</title>
+	<programme channel="41677" start="20261221110000 -0300" stop="20261221120000 -0300">
+		<title>Noticiero</title>
 	</programme>
-	<programme channel="41677" start="20261221170000 -0300" stop="20261221210000 -0300">
-		<title>Nación Deportes</title>
+	<programme channel="41677" start="20261221120000 -0300" stop="20261221130000 -0300">
+		<title>Debate</title>
+		<desc>Análisis deportivo en un panel de expertos.</desc>
 	</programme>
-	<programme channel="41677" start="20261221210000 -0300" stop="20261222010000 -0300">
-		<title>Nación Deportes</title>
+	<programme channel="41677" start="20261221130000 -0300" stop="20261221133000 -0300">
+		<title>FIBA Highlights</title>
+		<desc>Una recopilación con los mejores momentos de los partidos de la Federación Internacional de Baloncesto.</desc>
 	</programme>
-	<programme channel="41677" start="20261222010000 -0300" stop="20261222050000 -0300">
-		<title>Nación Deportes</title>
+	<programme channel="41677" start="20261221133000 -0300" stop="20261221180000 -0300">
+		<title>AEW Worlds End</title>
+		<desc>Cobertura de la cuarta edición del AEW World Ends. Desde el Target Center, en Minneapolis, Minnesota.</desc>
 	</programme>
-	<programme channel="41677" start="20261222050000 -0300" stop="20261222090000 -0300">
-		<title>Nación Deportes</title>
+	<programme channel="41677" start="20261221180000 -0300" stop="20261221190000 -0300">
+		<title>Análisis futbolístico</title>
+		<desc>Repaso a los partidos del equipo Cruz Azul rumbo a la conquista de su segundo título consecutivo en la Liga MX.</desc>
+	</programme>
+	<programme channel="41677" start="20261221190000 -0300" stop="20261221200000 -0300">
+		<title>Análisis Periodístico</title>
+	</programme>
+	<programme channel="41677" start="20261221200000 -0300" stop="20261221210000 -0300">
+		<title>Noticiero</title>
+	</programme>
+	<programme channel="41677" start="20261221210000 -0300" stop="20261221220000 -0300">
+		<title>Money Line Show</title>
+		<desc>El primer programa de apuestas en la televisión deportiva en México.</desc>
+	</programme>
+	<programme channel="41677" start="20261221220000 -0300" stop="20261221230000 -0300">
+		<title>Análisis Periodístico</title>
+	</programme>
+	<programme channel="41677" start="20261221230000 -0300" stop="20261221233000 -0300">
+		<title>Icarus Sports</title>
+		<desc>Exploramos el mundo a través de hazañas únicas, donde la aventura, la naturaleza y el esfuerzo se viven al máximo.</desc>
+	</programme>
+	<programme channel="41677" start="20261221233000 -0300" stop="20261222000000 -0300">
+		<title>Icarus Sports</title>
+		<desc>Exploramos el mundo a través de hazañas únicas, donde la aventura, la naturaleza y el esfuerzo se viven al máximo.</desc>
+	</programme>
+	<programme channel="41677" start="20261222000000 -0300" stop="20261222010000 -0300">
+		<title>+90</title>
+		<desc>Se analiza todo lo que sucede en las ligas más relevantes del fútbol internacional más allá de los 90 minutos de juego. Sin dejar de lado el fútbol mexicano.</desc>
+	</programme>
+	<programme channel="41677" start="20261222010000 -0300" stop="20261222020000 -0300">
+		<title>Noticiero</title>
+	</programme>
+	<programme channel="41677" start="20261222020000 -0300" stop="20261222030000 -0300">
+		<title>Debate</title>
+		<desc>Análisis deportivo en un panel de expertos.</desc>
+	</programme>
+	<programme channel="41677" start="20261222030000 -0300" stop="20261222040000 -0300">
+		<title>Noticiero</title>
+	</programme>
+	<programme channel="41677" start="20261222040000 -0300" stop="20261222050000 -0300">
+		<title>+90</title>
+		<desc>Se analiza todo lo que sucede en las ligas más relevantes del fútbol internacional más allá de los 90 minutos de juego. Sin dejar de lado el fútbol mexicano.</desc>
+	</programme>
+	<programme channel="41677" start="20261222050000 -0300" stop="20261222053000 -0300">
+		<title>Icarus Sports</title>
+		<desc>Exploramos el mundo a través de hazañas únicas, donde la aventura, la naturaleza y el esfuerzo se viven al máximo.</desc>
+	</programme>
+	<programme channel="41677" start="20261222053000 -0300" stop="20261222060000 -0300">
+		<title>Icarus Sports</title>
+		<desc>Exploramos el mundo a través de hazañas únicas, donde la aventura, la naturaleza y el esfuerzo se viven al máximo.</desc>
+	</programme>
+	<programme channel="41677" start="20261222060000 -0300" stop="20261222070000 -0300">
+		<title>Debate</title>
+		<desc>Análisis deportivo en un panel de expertos.</desc>
+	</programme>
+	<programme channel="41677" start="20261222070000 -0300" stop="20261222080000 -0300">
+		<title>Noticiero</title>
+	</programme>
+	<programme channel="41677" start="20261222080000 -0300" stop="20261222090000 -0300">
+		<title>Debate</title>
+		<desc>Análisis deportivo en un panel de expertos.</desc>
 	</programme>
 	<programme channel="41677" start="20261222090000 -0300" stop="20261222130000 -0300">
 		<title>Nación Deportes</title>
@@ -13970,8 +14052,8 @@
 		<desc>19/12/2026 Laliga hypermotion 2025-2026: jornada 19</desc>
 	</programme>
 	<programme channel="160997" start="20261221163000 -0300" stop="20261221183000 -0300">
-		<title>RC Celta Fortuna vs CD Eldense (v)</title>
-		<desc>Laliga hypermotion 2025-2026: jornada 19</desc>
+		<title>RC Celta Fortuna vs. CD Eldense</title>
+		<desc>Duelo directo por la permanencia entre  RC Celta Fortuna vs. CD Eldense  en el Estadio Abanca Balaídos (Vigo).</desc>
 	</programme>
 	<programme channel="160997" start="20261221183000 -0300" stop="20261221203000 -0300">
 		<title>Zamora FC vs Real Betis</title>
@@ -14218,8 +14300,8 @@
 		<desc>LaLiga Hypermotion 2026- 2027: Jornada 16</desc>
 	</programme>
 	<programme channel="160999" start="20261221140000 -0300" stop="20261221160000 -0300">
-		<title>Wolfsburg vs Unión Berlín (V)</title>
-		<desc>Google Pixel 2026-2027: VfL Jornada 13</desc>
+		<title>Wolfsburg vs. Unión Berlín</title>
+		<desc>Duelo que cierra la primera vuelta y el año en la Google Pixel Frauen-Bundesliga 2026-27 entre VfL Wolfsburg y 1. FC Union Berlin, correspondiente a la jornada 13 en el AOK Stadion.</desc>
 	</programme>
 	<programme channel="160999" start="20261221160000 -0300" stop="20261221180000 -0300">
 		<title>1. FC Köln vs RB Leipzig</title>
@@ -14818,7 +14900,8 @@
 		<desc>NFL media insiders Ian Rapoport, Mike Garafolo and Tom Pelissero deliver the inside scoop and storylines of the week.</desc>
 	</programme>
 	<programme channel="34710" start="20261222220000 -0300" stop="20261223010000 -0300">
-		<title>NFL Network</title>
+		<title>NFL Football</title>
+		<desc>Football action from around the National Football League.</desc>
 	</programme>
 	<programme channel="34710" start="20261223010000 -0300" stop="20261223020000 -0300">
 		<title>The Insiders</title>
@@ -14829,7 +14912,8 @@
 		<desc>Millions of NFL fans live in a fantasy world where survival depends on successfully navigating the twists and turns of a grueling season. After all, relying on a second-string quarterback or an untested wide receiver to come up big is usually foolhardy. Avoiding such predicaments takes plenty of preparation, and that's where "NFL Fantasy Live" comes into play. Host Marcas Grant provides the advice and analysis fantasy fans need to make winning lineup decisions. And being armed with the latest player updates, stats and trends goes a long way toward turning fantasies into championships.</desc>
 	</programme>
 	<programme channel="34710" start="20261223030000 -0300" stop="20261223060000 -0300">
-		<title>NFL Network</title>
+		<title>NFL Football</title>
+		<desc>Football action from around the National Football League.</desc>
 	</programme>
 	<programme channel="34710" start="20261223060000 -0300" stop="20261223070000 -0300">
 		<title>The Insiders</title>
@@ -15877,15 +15961,9 @@
 		<title>Deportes CNN</title>
 		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
 	</programme>
-	<programme channel="27773" start="20261221080000 -0300" stop="20261221090000 -0300">
-		<title>México opina</title>
-	</programme>
 	<programme channel="27773" start="20261221090000 -0300" stop="20261221093000 -0300">
 		<title>Deportes CNN</title>
 		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
-	</programme>
-	<programme channel="27773" start="20261221093000 -0300" stop="20261221100000 -0300">
-		<title>GloboEconomía</title>
 	</programme>
 	<programme channel="27773" start="20261221100000 -0300" stop="20261221110000 -0300">
 		<title>CNN América</title>
@@ -15895,12 +15973,6 @@
 	</programme>
 	<programme channel="27773" start="20261221120000 -0300" stop="20261221130000 -0300">
 		<title>CNN América</title>
-	</programme>
-	<programme channel="27773" start="20261221130000 -0300" stop="20261221133000 -0300">
-		<title>Conexión Global</title>
-	</programme>
-	<programme channel="27773" start="20261221133000 -0300" stop="20261221140000 -0300">
-		<title>GloboEconomía</title>
 	</programme>
 	<programme channel="27773" start="20261221140000 -0300" stop="20261221150000 -0300">
 		<title>Luigi Mangione: cuando un asesinato se convierte en un meme</title>
@@ -15921,9 +15993,6 @@
 	<programme channel="27773" start="20261221180000 -0300" stop="20261221183000 -0300">
 		<title>Deportes CNN</title>
 		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
-	</programme>
-	<programme channel="27773" start="20261221183000 -0300" stop="20261221190000 -0300">
-		<title>Conexión Global</title>
 	</programme>
 	<programme channel="27773" start="20261221190000 -0300" stop="20261221200000 -0300">
 		<title>Directo USA</title>
@@ -16161,121 +16230,9 @@
 		<title>El amanecer de los Croods</title>
 		<desc>A Eep le encanta competir y se une a su nueva amiga Lerk para ganar un examen de caza en la escuela, sin importar lo que tenga que realizar.</desc>
 	</programme>
-	<programme channel="123193" start="20261221083500 -0300" stop="20261221090000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Larry y Bob aprenden sobre el perdón tras arruinarse los planes mutuamente. Los amigos se visten de robot y descubren el peligro de engañar a las personas.</desc>
-	</programme>
-	<programme channel="123193" start="20261221090000 -0300" stop="20261221092500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Los celos regresan al ataque cuando Papá Uva contrata a Bill para ser compañero de Larry. Luego, Larry y Bob se meten en una terrible batalla de mascotas.</desc>
-	</programme>
-	<programme channel="123193" start="20261221092500 -0300" stop="20261221095000 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Herraptiles logran huir de sus captores y crean un Trux Rex falso. Chatarra quiere usarlo para espantar a D-Structor.</desc>
-	</programme>
-	<programme channel="123193" start="20261221095000 -0300" stop="20261221101500 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Dinotrux están atrapados en una montaña magnética. Ty tratará de liberarlos con la ayuda de Revvit.</desc>
-	</programme>
-	<programme channel="123193" start="20261221101500 -0300" stop="20261221104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>El padre de Chico Mosca planea convertirse en humano. Además, los estudiantes hacen que Alder y Dash sean despedidos.</desc>
-	</programme>
-	<programme channel="123193" start="20261221104000 -0300" stop="20261221110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Frankengymteacher está enamorado, pero es demasiado tímido para dar el primer paso. Por eso los chicos tratan de ayudarlo.</desc>
-	</programme>
-	<programme channel="123193" start="20261221110500 -0300" stop="20261221113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Lucy se va a trabajar a un restaurante elegante y deja a Tip a cargo de Garbáge.</desc>
-	</programme>
-	<programme channel="123193" start="20261221113000 -0300" stop="20261221115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Oh se va de campamento con Tip y se asusta cuando escucha una historia de terror sobre un Boov demente; Hielicioso siente celos de Tip cuando Oh lo reprograma.</desc>
-	</programme>
-	<programme channel="123193" start="20261221115500 -0300" stop="20261221122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Sherman se ha ofrecido a cuidar del bebé de los vecinos, pero accidentalmente se mete en la máquina del tiempo y se hace un hombre bebé.</desc>
-	</programme>
-	<programme channel="123193" start="20261221122000 -0300" stop="20261221124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Shelby, la mayor fan del programa y sobre todo de Sherman, se ve envuelta accidentalmente en el espectáculo. Peabody y Sherman ayudan a la Reina Isabel de España a encontrar su dinero para financiar el viaje de Colón.</desc>
-	</programme>
-	<programme channel="123193" start="20261221124500 -0300" stop="20261221131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Los perros de la familia de Peabody, que no hablan, le hacen una visita sorpresa. Además, El mundo queda sorprendido cuando la nave de Galileo choca con el sol.</desc>
-	</programme>
-	<programme channel="123193" start="20261221131000 -0300" stop="20261221133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Lotta se inscribe en un concurso para tratar de obtener una cita con su banda favorita, Crush for You. Dot busca al avispón que espanta a los niños del parque.</desc>
-	</programme>
-	<programme channel="123193" start="20261221133500 -0300" stop="20261221140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Audrey siente celos cuando Zoe invita a Lotta a unirse al equipo de animación. Dot cuenta su primer chiste e intenta hacer reír a la gente.</desc>
-	</programme>
-	<programme channel="123193" start="20261221140000 -0300" stop="20261221142500 -0300">
-		<title>Glitter Model</title>
-		<desc>La clienta más importante de Camille le pide que se reinvente y deje atrás el glamour. La diva acepta el reto y ahora busca su lado humilde.</desc>
-	</programme>
 	<programme channel="123193" start="20261221142500 -0300" stop="20261221145000 -0300">
 		<title>Glitter Model</title>
 		<desc>Clara está decidida a convencer a Jonathan de que ella está lista para competir en una de las convocatorias más importantes del año y, de paso, para lucirse en las pasarelas.</desc>
-	</programme>
-	<programme channel="123193" start="20261221145000 -0300" stop="20261221151500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Uli sostiene que conoce las debilidades del Lobo de Sangre, pero es capturado por el Rey Topo y Gato es el único que puede salvarlo.</desc>
-	</programme>
-	<programme channel="123193" start="20261221151500 -0300" stop="20261221153500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Para proteger a San Lorenzo, Gato recurre al consejo de El Guante Blanco y descubre que su antiguo mentor tiene una nueva pupila.</desc>
-	</programme>
-	<programme channel="123193" start="20261221153500 -0300" stop="20261221160000 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Al buscar la colaboración del monstruoso Golem para resguardar a San Lorenzo, Gato descubre que su condición física no está tan filosa como pensaba.</desc>
-	</programme>
-	<programme channel="123193" start="20261221160000 -0300" stop="20261221162500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Chiquilina y Diamantino idean un plan secreto para divertirse de noche. Satín y Sade llevan sus deberes como "gemelipracticantes" a un nuevo nivel.</desc>
-	</programme>
-	<programme channel="123193" start="20261221162500 -0300" stop="20261221165000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Poppy usa su astucia para compartir historias. Durante un día de actividades de guardabosques, CJ aprende una lección importante.</desc>
-	</programme>
-	<programme channel="123193" start="20261221165000 -0300" stop="20261221171500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>La doctora Lunarrosa realiza un curso intensivo en diversión. En el voluntariado, Branch espera redefinir su reputación.</desc>
-	</programme>
-	<programme channel="123193" start="20261221171500 -0300" stop="20261221174000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Jefe Bebé le declara la guerra a un popular programa de televisión protagonizado por una cabra enana, un tamandua y su manipulador humano.</desc>
-	</programme>
-	<programme channel="123193" start="20261221174000 -0300" stop="20261221180500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Jefe Bebé organiza una fiesta para combatir la baja moral de la empresa, luego envía a un gerente para ayudar a Tim a manejar algunos negocios familiares.</desc>
-	</programme>
-	<programme channel="123193" start="20261221180500 -0300" stop="20261221183000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Para incrementar el amor por los bebés, el Jefe Bebé planea cambiar el nombre del equipo de fútbol local.</desc>
-	</programme>
-	<programme channel="123193" start="20261221183000 -0300" stop="20261221185500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Un feroz juego de la trama de la patata da un giro inesperado cuando Gustavo desata una de sus creaciones más diabólicas y cargadas de carbohidratos hasta la fecha.</desc>
-	</programme>
-	<programme channel="123193" start="20261221185500 -0300" stop="20261221192000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>A pesar de ser terrible en el trabajo, el Sr. Carrasquilla quiere volver a ser el director del campamento el próximo verano. Beto y Jorge tratarán de impedirlo de todas las maneras posibles.</desc>
-	</programme>
-	<programme channel="123193" start="20261221192000 -0300" stop="20261221194500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Es el fin de semana en que los padres asisten al campamento y el Sr. Carrasquilla ha decidido arreglar las cosas con Berto y Jorge, o al menos eso es lo que él asegura.</desc>
-	</programme>
-	<programme channel="123193" start="20261221194500 -0300" stop="20261221201000 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Po y los niños son reclutados para actuar en el espectáculo teatral de Mei Mei, pero las cosas cambian cuando Jindiao arruina la obra para encontrar un pergamino místico.</desc>
-	</programme>
-	<programme channel="123193" start="20261221201000 -0300" stop="20261221203500 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Cuando Jindiao llega a la aldea, invita a los niños a participar en un partido de exhibición, pero tiene motivos ocultos.</desc>
 	</programme>
 	<programme channel="123193" start="20261221203500 -0300" stop="20261221210000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
@@ -16878,7 +16835,8 @@
 		<title>Foxmas</title>
 	</programme>
 	<programme channel="601334" start="20261222020000 -0300" stop="20261222040000 -0300">
-		<title>Foxmas</title>
+		<title>Futbol Inglés</title>
+		<desc>Jornada 16 de la temporada 2026-27 de la Premier League. Chelsea se enfrenta a Aston Villa. Desde el estadio Stamford Bridge.</desc>
 	</programme>
 	<programme channel="601334" start="20261222040000 -0300" stop="20261222060000 -0300">
 		<title>Futbol Inglés</title>
@@ -16891,13 +16849,22 @@
 	<programme channel="601334" start="20261222080000 -0300" stop="20261222100000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261222100000 -0300" stop="20261222140000 -0300">
+	<programme channel="601334" start="20261222100000 -0300" stop="20261222120000 -0300">
+		<title>Bundesliga</title>
+		<desc>Acción de la jornada 14 de la Bundesliga 2026-27. Leverkusen busca el liderato y Frankfurt puestos de UEFA Champions League.</desc>
+	</programme>
+	<programme channel="601334" start="20261222120000 -0300" stop="20261222140000 -0300">
+		<title>Bundesliga</title>
+		<desc>Dortmund lidera la Bundesliga con la mejor defensa y Nmecha como figura. Leipzig es quinto, viene de caer 4 a 1 ante Köln y necesita ganar para acercarse a puestos de Champions.</desc>
+	</programme>
+	<programme channel="601334" start="20261222140000 -0300" stop="20261222165000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261222140000 -0300" stop="20261222180000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261222165000 -0300" stop="20261222193000 -0300">
+		<title>Supercopa de Italia</title>
+		<desc>Inter y Lazio se enfrentan en el estadio Giuseppe Meazza para determinar el campeón de la Supercopa de Italia 2026.</desc>
 	</programme>
-	<programme channel="601334" start="20261222180000 -0300" stop="20261222220000 -0300">
+	<programme channel="601334" start="20261222193000 -0300" stop="20261222220000 -0300">
 		<title>Foxmas</title>
 	</programme>
 	<programme channel="601334" start="20261222220000 -0300" stop="20261223020000 -0300">
