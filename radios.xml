@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv date="20261223000014 " generator-info-name="Python XMLTV Generator">
+<tv date="20261223120011 " generator-info-name="Python XMLTV Generator">
   <channel id="ADNRadio.cl"><display-name>ADN</display-name></channel>
   <channel id="USACH.cl"><display-name>USACH</display-name></channel>
   <channel id="Agricultura.cl"><display-name>Agricultura</display-name></channel>
@@ -3998,97 +3998,9 @@
     <title lang="es">Coldplay - SXSW - Live in Austin</title>
     <desc lang="es">Filmed at The Moody Theater in Austin, Texas, this concert film will give all fans a spectacular Live experience from start to finish. Classic Coldplay featuring unforgettable version of their hits: &quot;Viva La Vida&quot;, &quot;Fix You&quot;, &quot;Clocks&quot; and many more…</desc>
   </programme>
-  <programme start="20261222204000 -0300" stop="20261222210500 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Run To You (Bryan Adams) / White Wedding (Billy Idol) / This Charming Man (The Smiths) / Atomic (Blondie) / Going Underground (The Jam) / You Shook Me All Night Long (AC/DC)</desc>
-  </programme>
-  <programme start="20261222210500 -0300" stop="20261222213000 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Walk This Way (Aerosmith Ft. Run D.M.C.) / Bark At The Moon (Ozzy Osbourne) / Crash (The Primitives) / Need You Tonight (INXS) / Paradise City (Guns N&apos; Roses)</desc>
-  </programme>
-  <programme start="20261222213000 -0300" stop="20261222215800 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Pride (U2) / Brass In Pocket (The Pretenders) / Beds Are Burning (Midnight Oil) / Living After Midnight (Judas Priest) / Looks That Kill (Mötley Crüe) / Animal (Def Leppard)</desc>
-  </programme>
-  <programme start="20261222215800 -0300" stop="20261222222600 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Holy Diver (Ronnie James Dio) / Eye Of The Tiger (Survivor) / Money For Nothing (Dire Straits) / I Want Your Love (Transvision Vamp) / Should I Stay Or Should I Go? (The Clash) / Don&apos;t You (Forget About Me) (Simple Minds)</desc>
-  </programme>
-  <programme start="20261222222600 -0300" stop="20261222225300 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">You Give Love A Bad Name (Bon Jovi) / Heaven (Bryan Adams) / The Final Countdown (Europe) / Run To The Hills (Iron Maiden) / For Those About To Rock (We Salute You) (AC/DC)</desc>
-  </programme>
-  <programme start="20261222225300 -0300" stop="20261222232300 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Born In The USA (Bruce Springsteen) / Pretty In Pink (Psychedelic Furs) / Walk Like An Egyptian (The Bangles) / Sharp Dressed Man (ZZ Top) / Rebel Yell (Billy Idol)</desc>
-  </programme>
-  <programme start="20261222232300 -0300" stop="20261222234800 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Let&apos;s Go Crazy (Prince &amp; The Revolution) / Love In An Elevator (Aerosmith) / Reason To Live (Kiss) / I Love Rock &apos;N&apos; Roll (Joan Jett) / Still Haven&apos;t Found What I&apos;m Looking For (U2)</desc>
-  </programme>
-  <programme start="20261222234800 -0300" stop="20261223001100 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Town Called Malice (Jam) / Jessie&apos;s Girl (Rick Springfield) / Don&apos;t Stop Believing (Journey) / Can&apos;t Fight This Feeling (Reo Speedwagon) / Rooms On Fire (Stevie Nicks)</desc>
-  </programme>
-  <programme start="20261223001100 -0300" stop="20261223003600 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Jump (Van Halen) / Master Of Puppets (Metallica) / Welcome To The Jungle (Guns N&apos; Roses) / Bad Medicine (Bon Jovi)</desc>
-  </programme>
-  <programme start="20261223003600 -0300" stop="20261223010600 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Mony Mony (Billy Idol) / Another One Bites The Dust (Queen) / Call Me (Blondie) / I Fought The Law (The Clash) / Burning Heart (Survivor) / With Or Without You (U2) / Carrie (Europe)</desc>
-  </programme>
-  <programme start="20261223010600 -0300" stop="20261223013300 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Nirvana / Soundgarden / Alanis Morissette / Smashing Pumpkins / Blur</title>
-    <desc lang="es">Smells Like Teen Spirit (Nirvana) / Black Hole Sun (Soundgarden) / Head Over Feet (Alanis Morissette) / Tonight, Tonight (Smashing Pumpkins) / Girls and Boys (Blur)</desc>
-  </programme>
-  <programme start="20261223013300 -0300" stop="20261223020000 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Smash Mouth / R.E.M. / Garbage / Foo Fighters / AC/DC</title>
-    <desc lang="es">All Star (Smash Mouth) / Losing My Religion (R.E.M.) / Stupid Girl (Garbage) / Everlong (Foo Fighters) / Thunderstruck (AC/DC)</desc>
-  </programme>
-  <programme start="20261223020000 -0300" stop="20261223022500 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Metallica / Beastie Boys / Limp Bizkit / Red Hot Chili Peppers / No Doubt</title>
-    <desc lang="es">Enter Sandman (Metallica) / Sabotage (Beastie Boys) / Nookie (Limp Bizkit) / Scar Tissue (Red Hot Chili Peppers) / Don&apos;t Speak (No Doubt)</desc>
-  </programme>
-  <programme start="20261223022500 -0300" stop="20261223025000 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Bush / Beck / Supergrass / Manic Street Preachers / Pearl Jam</title>
-    <desc lang="es">Swallowed (Bush) / Loser (Beck) / Pumping On Your Stereo (Supergrass) / If You Tolerate This Your Children Will Be Next (Manic Street Preachers) / Alive (Pearl Jam)</desc>
-  </programme>
-  <programme start="20261223025000 -0300" stop="20261223031600 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: U2 / The Cranberries / Rage Against The Machine / Muse / Pulp</title>
-    <desc lang="es">One (U2) / Zombie (The Cranberries) / Killing In The Name (Rage Against The Machine) / Muscle Museum (Muse) / Disco 2000 (Pulp)</desc>
-  </programme>
-  <programme start="20261223031600 -0300" stop="20261223034000 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Radiohead / Guns N&apos; Roses / Scorpions / Crash Test Dummies / The Lemonheads</title>
-    <desc lang="es">Street Spirit (Radiohead) / Knockin&apos; On Heaven&apos;s Door (Guns N&apos; Roses) / Wind Of Change (Scorpions) / Mmm Mmm Mmm Mmm (Crash Test Dummies) / Into Your Arms (The Lemonheads)</desc>
-  </programme>
-  <programme start="20261223034000 -0300" stop="20261223040400 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Green Day / The Offspring / Elastica / Nirvana / Weezer / Placebo</title>
-    <desc lang="es">When I Come Around (Green Day) / Pretty Fly (For A White Guy) (The Offspring) / Connection (Elastica) / Lithium (Nirvana) / Buddy Holly (Weezer) / Boy (Placebo)</desc>
-  </programme>
-  <programme start="20261223040400 -0300" stop="20261223043100 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems: Alanis Morissette / Blind Melon / Iggy Pop / Kula Shaker / Foo Fighters / R.E.M.</title>
-    <desc lang="es">You Oughta Know (Alanis Morissette) / No Rain (Blind Melon) / Lust For Life (Iggy Pop) / Hush (Kula Shaker) / Learn To Fly (Foo Fighters) / Shiny Happy People (R.E.M.)</desc>
-  </programme>
-  <programme start="20261223043100 -0300" stop="20261223045900 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems</title>
-    <desc lang="es">Where Is My Mind (Pixies) / Only Happy When It Rains (Garbage) / Song 2 (Blur) / Plush (Stone Temple Pilots) / Hard To Handle (The Black Crowes) / Let&apos;s Get Rocked (Def Leppard)</desc>
-  </programme>
-  <programme start="20261223045900 -0300" stop="20261223052700 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems</title>
-    <desc lang="es">Keep The Faith (Bon Jovi) / The Bartender And The Thief (Stereophonics) / Under The Bridge (Red Hot Chili Peppers) / Motorcycle Emptiness (Manic Street Preachers) / My Favourite Game (The Cardigans)</desc>
-  </programme>
-  <programme start="20261223052700 -0300" stop="20261223055500 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems</title>
-    <desc lang="es">Peaches (Presidents Of The U.S.A.) / November Rain (Guns N&apos; Roses) / 1979 (Smashing Pumpkins) / Nothing Else Matters (Metallica)</desc>
-  </programme>
-  <programme start="20261223055500 -0300" stop="20261223061900 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems</title>
-    <desc lang="es">Creep (Radiohead) / Pretend We&apos;re Dead (L7) / Basket Case (Green Day) / Love Spreads (The Stone Roses) / Mysterious Ways (U2)</desc>
-  </programme>
-  <programme start="20261223061900 -0300" stop="20261223064300 -0300" channel="mtv_rocks">
-    <title lang="es">90s Rock Anthems</title>
-    <desc lang="es">Two Princes (Spin Doctors) / Ironic (Alanis Morissette) / Even Flow (Pearl Jam) / Come As You Are (Nirvana) / Celebrity Skin (Hole)</desc>
+  <programme start="20261222210000 -0300" stop="20261223064300 -0300" channel="mtv_rocks">
+    <title lang="es">MTV Rocks</title>
+    <desc lang="es">no info available</desc>
   </programme>
   <programme start="20261223064300 -0300" stop="20261223070900 -0300" channel="mtv_rocks">
     <title lang="es">90s Rock Anthems</title>
@@ -4218,101 +4130,129 @@
     <title lang="es">80s Rock Anthems</title>
     <desc lang="es">Number Of The Beast (Iron Maiden) / Living On A Prayer (Bon Jovi) / Kayleigh (Marillion) / Youth Gone Wild (Skid Row) / Summer of &apos;69 (Bryan Adams)</desc>
   </programme>
-  <programme start="20261223200600 -0300" stop="20261223210000 -0300" channel="mtv_rocks">
+  <programme start="20261223200600 -0300" stop="20261223203000 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Never Tear Us Apart (INXS) / Love Will Tear Us Apart (Joy Division) / Don&apos;t Get Me Wrong (The Pretenders) / Every Rose Has It&apos;s Thorn (Poison) / Don&apos;t Stand So Close To Me (The Police)</desc>
+  </programme>
+  <programme start="20261223203000 -0300" stop="20261223205400 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Pour Some Sugar On Me (Def Leppard) / Crazy Crazy Nights (Kiss) / Free Fallin&apos; (Tom Petty) / Under Pressure (Queen Ft. David Bowie) / Dear Prudence (Siouxsie &amp; The Banshees)</desc>
+  </programme>
+  <programme start="20261223205400 -0300" stop="20261223211900 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Real Wild Child (Iggy Pop) / Rock The Casbah (The Clash) / Purple Rain (Prince &amp; The Revolution) / Keep On Loving You (Reo Speedwagon) / Panama (Van Halen)</desc>
+  </programme>
+  <programme start="20261223205400 -0300" stop="20261223211900 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Real Wild Child (Iggy Pop) / Rock The Casbah (The Clash) / Purple Rain (Prince &amp; The Revolution) / Keep On Loving You (Reo Speedwagon) / Panama (Van Halen)</desc>
+  </programme>
+  <programme start="20261223211900 -0300" stop="20261223214600 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Alive &amp; Kicking (Simple Minds) / Dancing In The Dark (Bruce Springsteen) / Walk Of Life (Dire Straits) / Breaking The Law (Judas Priest) / Fade To Black (Metallica)</desc>
+  </programme>
+  <programme start="20261223214600 -0300" stop="20261223221100 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Gimme All Your Lovin&apos; (ZZ Top) / Baby, I Don&apos;t Care (Transvision Vamp) / The Boys Of Summer (Don Henley) / Wanted Dead or Alive (Bon Jovi) / Any Way You Want It (Journey)</desc>
+  </programme>
+  <programme start="20261223221100 -0300" stop="20261223223600 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Run To You (Bryan Adams) / White Wedding (Billy Idol) / This Charming Man (The Smiths) / Atomic (Blondie) / Going Underground (The Jam) / You Shook Me All Night Long (AC/DC)</desc>
+  </programme>
+  <programme start="20261223223600 -0300" stop="20261223230100 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Walk This Way (Aerosmith Ft. Run D.M.C.) / Bark At The Moon (Ozzy Osbourne) / Crash (The Primitives) / Need You Tonight (INXS) / Paradise City (Guns N&apos; Roses)</desc>
+  </programme>
+  <programme start="20261223230100 -0300" stop="20261223232900 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Pride (U2) / Brass In Pocket (The Pretenders) / Beds Are Burning (Midnight Oil) / Living After Midnight (Judas Priest) / Looks That Kill (Mötley Crüe) / Animal (Def Leppard)</desc>
+  </programme>
+  <programme start="20261223232900 -0300" stop="20261223235700 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Holy Diver (Ronnie James Dio) / Eye Of The Tiger (Survivor) / Money For Nothing (Dire Straits) / I Want Your Love (Transvision Vamp) / Should I Stay Or Should I Go? (The Clash) / Don&apos;t You (Forget About Me) (Simple Minds)</desc>
+  </programme>
+  <programme start="20261223235700 -0300" stop="20261224002400 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">You Give Love A Bad Name (Bon Jovi) / Heaven (Bryan Adams) / The Final Countdown (Europe) / Run To The Hills (Iron Maiden) / For Those About To Rock (We Salute You) (AC/DC)</desc>
+  </programme>
+  <programme start="20261224002400 -0300" stop="20261224005400 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Born In The USA (Bruce Springsteen) / Pretty In Pink (Psychedelic Furs) / Walk Like An Egyptian (The Bangles) / Sharp Dressed Man (ZZ Top) / Rebel Yell (Billy Idol)</desc>
+  </programme>
+  <programme start="20261224005400 -0300" stop="20261224011900 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Let&apos;s Go Crazy (Prince &amp; The Revolution) / Love In An Elevator (Aerosmith) / Reason To Live (Kiss) / I Love Rock &apos;N&apos; Roll (Joan Jett) / Still Haven&apos;t Found What I&apos;m Looking For (U2)</desc>
+  </programme>
+  <programme start="20261224011900 -0300" stop="20261224014200 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Town Called Malice (Jam) / Jessie&apos;s Girl (Rick Springfield) / Don&apos;t Stop Believing (Journey) / Can&apos;t Fight This Feeling (Reo Speedwagon) / Rooms On Fire (Stevie Nicks)</desc>
+  </programme>
+  <programme start="20261224014200 -0300" stop="20261224020700 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Jump (Van Halen) / Master Of Puppets (Metallica) / Welcome To The Jungle (Guns N&apos; Roses) / Bad Medicine (Bon Jovi)</desc>
+  </programme>
+  <programme start="20261224020700 -0300" stop="20261224023700 -0300" channel="mtv_rocks">
+    <title lang="es">80s Rock Anthems</title>
+    <desc lang="es">Mony Mony (Billy Idol) / Another One Bites The Dust (Queen) / Call Me (Blondie) / I Fought The Law (The Clash) / Burning Heart (Survivor) / With Or Without You (U2) / Carrie (Europe)</desc>
+  </programme>
+  <programme start="20261224023700 -0300" stop="20261224030400 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Nirvana / Soundgarden / Alanis Morissette / Smashing Pumpkins / Blur</title>
+    <desc lang="es">Smells Like Teen Spirit (Nirvana) / Black Hole Sun (Soundgarden) / Head Over Feet (Alanis Morissette) / Tonight, Tonight (Smashing Pumpkins) / Girls and Boys (Blur)</desc>
+  </programme>
+  <programme start="20261224030400 -0300" stop="20261224033100 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Smash Mouth / R.E.M. / Garbage / Foo Fighters / AC/DC</title>
+    <desc lang="es">All Star (Smash Mouth) / Losing My Religion (R.E.M.) / Stupid Girl (Garbage) / Everlong (Foo Fighters) / Thunderstruck (AC/DC)</desc>
+  </programme>
+  <programme start="20261224033100 -0300" stop="20261224035600 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Metallica / Beastie Boys / Limp Bizkit / Red Hot Chili Peppers / No Doubt</title>
+    <desc lang="es">Enter Sandman (Metallica) / Sabotage (Beastie Boys) / Nookie (Limp Bizkit) / Scar Tissue (Red Hot Chili Peppers) / Don&apos;t Speak (No Doubt)</desc>
+  </programme>
+  <programme start="20261224035600 -0300" stop="20261224042100 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Bush / Beck / Supergrass / Manic Street Preachers / Pearl Jam</title>
+    <desc lang="es">Swallowed (Bush) / Loser (Beck) / Pumping On Your Stereo (Supergrass) / If You Tolerate This Your Children Will Be Next (Manic Street Preachers) / Alive (Pearl Jam)</desc>
+  </programme>
+  <programme start="20261224042100 -0300" stop="20261224044700 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: U2 / The Cranberries / Rage Against The Machine / Muse / Pulp</title>
+    <desc lang="es">One (U2) / Zombie (The Cranberries) / Killing In The Name (Rage Against The Machine) / Muscle Museum (Muse) / Disco 2000 (Pulp)</desc>
+  </programme>
+  <programme start="20261224044700 -0300" stop="20261224051100 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Radiohead / Guns N&apos; Roses / Scorpions / Crash Test Dummies / The Lemonheads</title>
+    <desc lang="es">Street Spirit (Radiohead) / Knockin&apos; On Heaven&apos;s Door (Guns N&apos; Roses) / Wind Of Change (Scorpions) / Mmm Mmm Mmm Mmm (Crash Test Dummies) / Into Your Arms (The Lemonheads)</desc>
+  </programme>
+  <programme start="20261224051100 -0300" stop="20261224053500 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Green Day / The Offspring / Elastica / Nirvana / Weezer / Placebo</title>
+    <desc lang="es">When I Come Around (Green Day) / Pretty Fly (For A White Guy) (The Offspring) / Connection (Elastica) / Lithium (Nirvana) / Buddy Holly (Weezer) / Boy (Placebo)</desc>
+  </programme>
+  <programme start="20261224053500 -0300" stop="20261224060200 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Alanis Morissette / Blind Melon / Iggy Pop / Kula Shaker / Foo Fighters / R.E.M.</title>
+    <desc lang="es">You Oughta Know (Alanis Morissette) / No Rain (Blind Melon) / Lust For Life (Iggy Pop) / Hush (Kula Shaker) / Learn To Fly (Foo Fighters) / Shiny Happy People (R.E.M.)</desc>
+  </programme>
+  <programme start="20261224060200 -0300" stop="20261224063000 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Where Is My Mind (Pixies) / Only Happy When It Rains (Garbage) / Song 2 (Blur) / Plush (Stone Temple Pilots) / Hard To Handle (The Black Crowes) / Let&apos;s Get Rocked (Def Leppard)</desc>
+  </programme>
+  <programme start="20261224063000 -0300" stop="20261224065800 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Keep The Faith (Bon Jovi) / The Bartender And The Thief (Stereophonics) / Under The Bridge (Red Hot Chili Peppers) / Motorcycle Emptiness (Manic Street Preachers) / My Favourite Game (The Cardigans)</desc>
+  </programme>
+  <programme start="20261224065800 -0300" stop="20261224072600 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Peaches (Presidents Of The U.S.A.) / November Rain (Guns N&apos; Roses) / 1979 (Smashing Pumpkins) / Nothing Else Matters (Metallica)</desc>
+  </programme>
+  <programme start="20261224072600 -0300" stop="20261224075000 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Creep (Radiohead) / Pretend We&apos;re Dead (L7) / Basket Case (Green Day) / Love Spreads (The Stone Roses) / Mysterious Ways (U2)</desc>
+  </programme>
+  <programme start="20261224075000 -0300" stop="20261224081400 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Two Princes (Spin Doctors) / Ironic (Alanis Morissette) / Even Flow (Pearl Jam) / Come As You Are (Nirvana) / Celebrity Skin (Hole)</desc>
+  </programme>
+  <programme start="20261224081400 -0300" stop="20261224210000 -0300" channel="mtv_rocks">
     <title lang="es">MTV Rocks</title>
     <desc lang="es">no info available</desc>
   </programme>
-  <programme start="20261223210000 -0300" stop="20261224210000 -0300" channel="mtv_rocks">
-    <title lang="es">MTV Rocks</title>
+  <programme start="20261222210000 -0300" stop="20261223064900 -0300" channel="mtv_classic">
+    <title lang="es">MTV Classic</title>
     <desc lang="es">no info available</desc>
-  </programme>
-  <programme start="20261222205900 -0300" stop="20261222212600 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Red Red Wine (UB40) / Running Up That Hill (Kate Bush) / Tainted Love (Soft Cell) / Walk This Way (Aerosmith Ft. Run-D.M.C.) / Tell It To My Heart (Taylor Dayne) / Don&apos;t You Want Me (Human League)</desc>
-  </programme>
-  <programme start="20261222212600 -0300" stop="20261222215200 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">La Isla Bonita (Madonna) / Careless Whisper (George Michael) / Fast Car (Tracy Chapman) / Everybody Wants To Rule The World (Tears For Fears) / Hungry Like The Wolf (Duran Duran)</desc>
-  </programme>
-  <programme start="20261222215200 -0300" stop="20261222221900 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Just Can&apos;t Get Enough (Depeche Mode) / When Doves Cry (Prince) / Eternal Flame (The Bangles) / Living On A Prayer (Bon Jovi) / In The Air Tonight (Phil Collins)</desc>
-  </programme>
-  <programme start="20261222221900 -0300" stop="20261222224400 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Eye Of The Tiger (Survivor) / Sweet Dreams (Eurythmics) / True (Spandau Ballet) / Don&apos;t You (Forget About Me) (Simple Minds) / Back To Life (Soul II Soul)</desc>
-  </programme>
-  <programme start="20261222224400 -0300" stop="20261222231100 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">I Want To Know What Love Is (Foreigner) / Money For Nothing (Dire Straits) / With Or Without You (U2) / Under Pressure (Queen Ft. David Bowie) / Jump (For My Love) (The Pointer Sisters)</desc>
-  </programme>
-  <programme start="20261222231100 -0300" stop="20261222234000 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Sweet Child O&apos; Mine (Guns N&apos; Roses) / Every Breath You Take (The Police) / Blue Monday 1988 (New Order) / Need You Tonight (Inxs) / Uptown Girl (Billy Joel) / Take My Breath Away (Berlin)</desc>
-  </programme>
-  <programme start="20261222234000 -0300" stop="20261223000400 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Ride On Time (Black Box) / Sexual Healing (Marvin Gaye) / Girls Just Want To Have Fun (Cyndi Lauper) / Ghostbusters (Ray Parker Jr.) / Everywhere (Fleetwood Mac)</desc>
-  </programme>
-  <programme start="20261223000400 -0300" stop="20261223003000 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Jump (Van Halen) / What&apos;s Love Got To Do With It (Tina Turner) / Africa (Toto) / Purple Rain (Prince &amp; The Revolution) / Pump Up The Jam (Technotronic)</desc>
-  </programme>
-  <programme start="20261223003000 -0300" stop="20261223005500 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Bette Davis Eyes (Kim Carnes) / Karma Chameleon (Culture Club) / A Little Respect (Erasure) / I Want To Break Free (Queen) / Like A Prayer (Madonna)</desc>
-  </programme>
-  <programme start="20261223005500 -0300" stop="20261223012300 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Dancing In The Dark (Bruce Springsteen) / Wake Me Up Before You Go Go (Wham) / The Final Countdown (Europe) / Push It (Salt-N-Pepa) / Don&apos;t Leave Me This Way (The Communards)</desc>
-  </programme>
-  <programme start="20261223012300 -0300" stop="20261223015900 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Come On Eileen (Dexys) / I Just Called To Say I Love You (Stevie Wonder) / The Power Of Love (Jennifer Rush) / Relax (Frankie Goes To Hollywood) / Hello (Lionel Richie) / Sledgehammer (Peter Gabriel) / Teardrops (Womack &amp; Womack)</desc>
-  </programme>
-  <programme start="20261223015900 -0300" stop="20261223022400 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">No Scrubs (TLC) / Don&apos;t Speak (No Doubt) / Everything I Do (I Do It For You) (Bryan Adams) / Finally (CeCe Peniston) / It Must Have Been Love (Roxette)</desc>
-  </programme>
-  <programme start="20261223022400 -0300" stop="20261223030700 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Ironic (Alanis Morissette) / Blue (Da Ba Dee) (Eiffel 65) / Truly, Madly, Deeply (Savage Garden) / I Will Always Love You (Whitney Houston) / Baby One More Time (Britney Spears) / Song 2 (Blur) / Wannabe (Spice Girls) / It&apos;s Like That (Run D.M.C....)</desc>
-  </programme>
-  <programme start="20261223030700 -0300" stop="20261223032900 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">My Name Is (Eminem) / I&apos;ll Be There For You (The Rembrandts) / Man! I Feel Like A Woman (Shania Twain) / Barbie Girl (Aqua) / Angels (Robbie Williams)</desc>
-  </programme>
-  <programme start="20261223032900 -0300" stop="20261223035700 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Baby One More Time (Britney Spears) / Song 2 (Blur) / Wannabe (Spice Girls) / It&apos;s Like That (Run D.M.C. Vs. Jason Nevins) / Losing My Religion (R.E.M.)</desc>
-  </programme>
-  <programme start="20261223035700 -0300" stop="20261223042100 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Waiting For Tonight (Jennifer Lopez) / Ice Ice Baby (Vanilla Ice) / Fantasy (Mariah Carey) / I Want It That Way (Backstreet Boys) / Bitter Sweet Symphony (The Verve)</desc>
-  </programme>
-  <programme start="20261223042100 -0300" stop="20261223044800 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Groove Is In The Heart (Deee-Lite) / Waterfalls (TLC) / Vogue (Madonna) / Gangsta&apos;s Paradise (Coolio Ft. Rico Bernasconi) / How Do I Live (Leann Rimes)</desc>
-  </programme>
-  <programme start="20261223044800 -0300" stop="20261223051300 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Together Again (Janet Jackson) / Virtual Insanity (Jamiroquai) / The Boy Is Mine (Brandy &amp; Monica) / I Don&apos;t Want To Miss A Thing (Aerosmith)</desc>
-  </programme>
-  <programme start="20261223051300 -0300" stop="20261223053700 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Return Of The Mack (Mark Morrison) / Unbreak My Heart (Toni Braxton) / Believe (Cher) / U Can&apos;t Touch This (MC Hammer)</desc>
-  </programme>
-  <programme start="20261223053700 -0300" stop="20261223060100 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Breakfast At Tiffany&apos;s (Deep Blue Something) / When You Say Nothing At All (Ronan Keating) / This Is How We Do It (Montell Jordan) / Dreams (Gabrielle) / My Heart Will Go On (Celine Dion)</desc>
-  </programme>
-  <programme start="20261223060100 -0300" stop="20261223062400 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">Genie In A Bottle (Christina Aguilera) / Miami (Will Smith) / Livin&apos; La Vida Loca (Ricky Martin) / Torn (Natalie Imbruglia) / California Love (2 Pac Ft. Dr. Dre)</desc>
-  </programme>
-  <programme start="20261223062400 -0300" stop="20261223064900 -0300" channel="mtv_classic">
-    <title lang="es">90s Hits</title>
-    <desc lang="es">What&apos;s Up? (4 Non Blondes) / Back For Good (Take That) / Smells Like Teen Spirit (Nirvana) / End Of The Road (Boyz II Men) / I Try (Macy Gray)</desc>
   </programme>
   <programme start="20261223064900 -0300" stop="20261223071400 -0300" channel="mtv_classic">
     <title lang="es">90s Hits</title>
@@ -4442,57 +4382,129 @@
     <title lang="es">10&apos;s Hits</title>
     <desc lang="es">All About That Bass (Meghan Trainor) / This Is What You Came For (Calvin Harris Ft. Rihanna) / Give Me Everything (Pitbull Ft. Ne-yo, Afrojack And Nayer) / Wrecking Ball (Miley Cyrus) / In The Name Of Love (Martin Garrix Ft. Bebe Rexha)</desc>
   </programme>
-  <programme start="20261223200400 -0300" stop="20261223210000 -0300" channel="mtv_classic">
+  <programme start="20261223200400 -0300" stop="20261223202600 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Firestone (Kygo Ft. Conrad Sewell), This is Me (The Greatest Showman), Chandelier (Sia), Cool Kids (Echosmith), Lush Life (Zara Larsson)</desc>
+  </programme>
+  <programme start="20261223202600 -0300" stop="20261223204800 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Cake By The Ocean (DNCE) / Shake It Off (Taylor Swift) / Want To Want Me (Jason Derulo) / X (Equis) (Nicky Jam ft. J Balvin) / Castle On The Hill (Ed Sheeran)</desc>
+  </programme>
+  <programme start="20261223204800 -0300" stop="20261223211200 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Faded (Alan Walker), Party Rock Anthem (LMFAO Ft. Lauren Bennett &amp; Goonrock), Moment 4 Life (Nicki Minaj Ft. Drake), Don&apos;t Let Me Down (The Chainsmokers Ft. Daya), Story Of My Life (One Direction)</desc>
+  </programme>
+  <programme start="20261223204800 -0300" stop="20261223211200 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Faded (Alan Walker), Party Rock Anthem (LMFAO Ft. Lauren Bennett &amp; Goonrock), Moment 4 Life (Nicki Minaj Ft. Drake), Don&apos;t Let Me Down (The Chainsmokers Ft. Daya), Story Of My Life (One Direction)</desc>
+  </programme>
+  <programme start="20261223211200 -0300" stop="20261223213400 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Beautiful People (Chris Brown Ft. Benny Benassi ) / Dark Horse (Katy Perry Ft. Juicy J) / The Lazy Song (Bruno Mars) / Despacito (Luis Fonsi Feat. Daddy Yankee) / The Middle (Zedd ft. Maren Morris, Grey)</desc>
+  </programme>
+  <programme start="20261223213400 -0300" stop="20261223215700 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Chantaje (Shakira ft. Maluma), Pillowtalk (ZAYN), Hey Brother (Avicii), Better Now (Post Malone), Radioactive (Imagine Dragons)</desc>
+  </programme>
+  <programme start="20261223215700 -0300" stop="20261223222500 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">bad guy (Billie Eilish) / Stitches (Shawn Mendes) / Starboy (The Weeknd ft. Daft Punk) / Middle (DJ Snake Ft. Bipolar Sunshine) / Heathens (Twenty Øne PilØts)</desc>
+  </programme>
+  <programme start="20261223222500 -0300" stop="20261223224800 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">2U (David Guetta ft. Justin Bieber), What About Us (P!nk), Be The One (Dua Lipa), Take Care (Drake Ft. Rihanna), Into You (Ariana Grande)</desc>
+  </programme>
+  <programme start="20261223224800 -0300" stop="20261223231200 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Sugar (Maroon 5) / Sorry (Justin Bieber) / One Kiss (Calvin Harris &amp; Dua Lipa) / Back To You (Selena Gomez) / Style (Taylor Swift)</desc>
+  </programme>
+  <programme start="20261223231200 -0300" stop="20261223233300 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Gangnam Style (Psy), Humble (Kendrick Lamar), Shape of You (Ed Sheeran), Mama (Jonas Blue ft. William Singe), That&apos;s What I Like (Bruno Mars)</desc>
+  </programme>
+  <programme start="20261223233300 -0300" stop="20261223235600 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Black Magic (Little Mix) / Prayer In C (Robin Schulz &amp; Lilly Wood) / 7 Years (Lukas Graham) / Royals (Lorde) / Scream &amp; Shout (Will.i.am Ft.Britney Spears )</desc>
+  </programme>
+  <programme start="20261223235600 -0300" stop="20261224002600 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Mi Gente (J Balvin ft. Willy William), The Edge Of Glory (Lady Gaga), I Will Never Let You Down (Rita Ora), Can&apos;t  Hold Us (Macklemore And Ryan Lewis Ft. Ray Dalton), Somebody I Used To Know (Gotye Ft. Kimbra), We Found Love (Rihanna Ft. Calvin Harris)</desc>
+  </programme>
+  <programme start="20261224002600 -0300" stop="20261224005000 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Gold (Spandau Ballet)</desc>
+  </programme>
+  <programme start="20261224005000 -0300" stop="20261224011500 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Total Eclipse Of The Heart (Bonnie Tyler) / Take On Me (A-Ha) / I Think We&apos;re Alone Now (Tiffany) / West End Girls (Pet Shop Boys) / You Spin Me Round (Like A Record ) (Dead Or Alive)</desc>
+  </programme>
+  <programme start="20261224011500 -0300" stop="20261224014200 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Red Red Wine (UB40) / Running Up That Hill (Kate Bush) / Tainted Love (Soft Cell) / Walk This Way (Aerosmith Ft. Run-D.M.C.) / Tell It To My Heart (Taylor Dayne) / Don&apos;t You Want Me (Human League)</desc>
+  </programme>
+  <programme start="20261224014200 -0300" stop="20261224020800 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">La Isla Bonita (Madonna) / Careless Whisper (George Michael) / Fast Car (Tracy Chapman) / Everybody Wants To Rule The World (Tears For Fears) / Hungry Like The Wolf (Duran Duran)</desc>
+  </programme>
+  <programme start="20261224020800 -0300" stop="20261224023500 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Just Can&apos;t Get Enough (Depeche Mode) / When Doves Cry (Prince) / Eternal Flame (The Bangles) / Living On A Prayer (Bon Jovi) / In The Air Tonight (Phil Collins)</desc>
+  </programme>
+  <programme start="20261224023500 -0300" stop="20261224030000 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Eye Of The Tiger (Survivor) / Sweet Dreams (Eurythmics) / True (Spandau Ballet) / Don&apos;t You (Forget About Me) (Simple Minds) / Back To Life (Soul II Soul)</desc>
+  </programme>
+  <programme start="20261224030000 -0300" stop="20261224032700 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">I Want To Know What Love Is (Foreigner) / Money For Nothing (Dire Straits) / With Or Without You (U2) / Under Pressure (Queen Ft. David Bowie) / Jump (For My Love) (The Pointer Sisters)</desc>
+  </programme>
+  <programme start="20261224032700 -0300" stop="20261224035600 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Sweet Child O&apos; Mine (Guns N&apos; Roses) / Every Breath You Take (The Police) / Blue Monday 1988 (New Order) / Need You Tonight (Inxs) / Uptown Girl (Billy Joel) / Take My Breath Away (Berlin)</desc>
+  </programme>
+  <programme start="20261224035600 -0300" stop="20261224042000 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Ride On Time (Black Box) / Sexual Healing (Marvin Gaye) / Girls Just Want To Have Fun (Cyndi Lauper) / Ghostbusters (Ray Parker Jr.) / Everywhere (Fleetwood Mac)</desc>
+  </programme>
+  <programme start="20261224042000 -0300" stop="20261224044600 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Jump (Van Halen) / What&apos;s Love Got To Do With It (Tina Turner) / Africa (Toto) / Purple Rain (Prince &amp; The Revolution) / Pump Up The Jam (Technotronic)</desc>
+  </programme>
+  <programme start="20261224044600 -0300" stop="20261224051100 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Bette Davis Eyes (Kim Carnes) / Karma Chameleon (Culture Club) / A Little Respect (Erasure) / I Want To Break Free (Queen) / Like A Prayer (Madonna)</desc>
+  </programme>
+  <programme start="20261224051100 -0300" stop="20261224053900 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Dancing In The Dark (Bruce Springsteen) / Wake Me Up Before You Go Go (Wham) / The Final Countdown (Europe) / Push It (Salt-N-Pepa) / Don&apos;t Leave Me This Way (The Communards)</desc>
+  </programme>
+  <programme start="20261224053900 -0300" stop="20261224061500 -0300" channel="mtv_classic">
+    <title lang="es">80s Hits</title>
+    <desc lang="es">Come On Eileen (Dexys) / I Just Called To Say I Love You (Stevie Wonder) / The Power Of Love (Jennifer Rush) / Relax (Frankie Goes To Hollywood) / Hello (Lionel Richie) / Sledgehammer (Peter Gabriel) / Teardrops (Womack &amp; Womack)</desc>
+  </programme>
+  <programme start="20261224061500 -0300" stop="20261224064000 -0300" channel="mtv_classic">
+    <title lang="es">90s Hits</title>
+    <desc lang="es">No Scrubs (TLC) / Don&apos;t Speak (No Doubt) / Everything I Do (I Do It For You) (Bryan Adams) / Finally (CeCe Peniston) / It Must Have Been Love (Roxette)</desc>
+  </programme>
+  <programme start="20261224064000 -0300" stop="20261224072300 -0300" channel="mtv_classic">
+    <title lang="es">90s Hits</title>
+    <desc lang="es">Ironic (Alanis Morissette) / Blue (Da Ba Dee) (Eiffel 65) / Truly, Madly, Deeply (Savage Garden) / I Will Always Love You (Whitney Houston) / Baby One More Time (Britney Spears) / Song 2 (Blur) / Wannabe (Spice Girls) / It&apos;s Like That (Run D.M.C....)</desc>
+  </programme>
+  <programme start="20261224072300 -0300" stop="20261224074500 -0300" channel="mtv_classic">
+    <title lang="es">90s Hits</title>
+    <desc lang="es">My Name Is (Eminem) / I&apos;ll Be There For You (The Rembrandts) / Man! I Feel Like A Woman (Shania Twain) / Barbie Girl (Aqua) / Angels (Robbie Williams)</desc>
+  </programme>
+  <programme start="20261224074500 -0300" stop="20261224081300 -0300" channel="mtv_classic">
+    <title lang="es">90s Hits</title>
+    <desc lang="es">Baby One More Time (Britney Spears) / Song 2 (Blur) / Wannabe (Spice Girls) / It&apos;s Like That (Run D.M.C. Vs. Jason Nevins) / Losing My Religion (R.E.M.)</desc>
+  </programme>
+  <programme start="20261224081300 -0300" stop="20261224210000 -0300" channel="mtv_classic">
     <title lang="es">MTV Classic</title>
     <desc lang="es">no info available</desc>
   </programme>
-  <programme start="20261223210000 -0300" stop="20261224210000 -0300" channel="mtv_classic">
-    <title lang="es">MTV Classic</title>
+  <programme start="20261222210000 -0300" stop="20261223062600 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Smithsonian Channel Pluto TV</title>
     <desc lang="es">no info available</desc>
-  </programme>
-  <programme start="20261222202100 -0300" stop="20261222211300 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Space Disasters LT</title>
-    <desc lang="es">Desde las tormentas solares de clase X en el espacio hasta severos rayos en la Tierra, vea por qué el clima representa una amenaza constante para la NASA.</desc>
-  </programme>
-  <programme start="20261222211300 -0300" stop="20261222220500 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Space Disasters LT</title>
-    <desc lang="es">Desde el Vanguard estadounidense en 1957 hasta el Vega europeo en 2019, analizaremos más de 60 años de vuelos espaciales que fracasaron sobre la plataforma de lanzamiento.</desc>
-  </programme>
-  <programme start="20261222220500 -0300" stop="20261222232900 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">The Accordion Kings</title>
-    <desc lang="es">Desde el detrás de escena, hasta el centro del escenario, sea parte de la celebración y la competencia de los mejores acordeonistas del mundo en el Festival Vallenato Kings.</desc>
-  </programme>
-  <programme start="20261222232900 -0300" stop="20261223002100 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">The Curious Life and Death of…. LT</title>
-    <desc lang="es">Examinaremos la misteriosa muerte de Brittany Murphy por medio de testimonios de testigos, análisis químico y una autopsia virtual.</desc>
-  </programme>
-  <programme start="20261223002100 -0300" stop="20261223011300 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">The Curious Life and Death of…. LT</title>
-    <desc lang="es">Siga a la Dra. Lindsey Fitzharris mientras investiga famosas muertes envueltas en misterio.</desc>
-  </programme>
-  <programme start="20261223011300 -0300" stop="20261223020500 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">The Curious Life and Death of…. LT</title>
-    <desc lang="es">¿Fue el fusilamiento de Pablo Escobar un acto de justicia, venganza o fue un suicidio? Únase a nosotros mientras damos nuestro veredicto.</desc>
-  </programme>
-  <programme start="20261223020500 -0300" stop="20261223030600 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">The Lockerbie Bombing</title>
-    <desc lang="es">Vea imágenes poco conocidas y escuche historias del atentado de Lockerbie contra el vuelo 103 de Pan Am, uno de los peores desastres aéreos de la historia sucedido en Lockerbie, Escocia.</desc>
-  </programme>
-  <programme start="20261223030600 -0300" stop="20261223040700 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">The Lost Tapes LT</title>
-    <desc lang="es">Reviva el ataque a Pearl Harbor por medio de documentos desclasificados, filmaciones rara vez vistas y transmisiones de noticias, muchas de las cuales no han sido emitidas desde 1941.</desc>
-  </programme>
-  <programme start="20261223040700 -0300" stop="20261223043800 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">World&apos;s Smallest Planes</title>
-    <desc lang="es">Vea a estos &quot;pilotos de pequeñines&quot; usar su extraordinario ingenio para crear máquinas voladoras notables con espacio para un solo hombre.</desc>
-  </programme>
-  <programme start="20261223043800 -0300" stop="20261223053000 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Million Dollar American Princesses LT</title>
-    <desc lang="es">A medida que otra princesa estadounidense ingresa a la aristocracia británica, compararemos la historia de Meghan con la de otras actrices y herederas que cruzaron el Atlántico para contraer matrimonio con la nobleza europea</desc>
-  </programme>
-  <programme start="20261223053000 -0300" stop="20261223062600 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Million Dollar American Princesses LT</title>
-    <desc lang="es">Cómo se conocieron el Príncipe Harry y Meghan Markle? ¿Cómo está cambiando la actriz la cara de la familia real? ¿Cómo la cambiarán a ella?</desc>
   </programme>
   <programme start="20261223062600 -0300" stop="20261223072200 -0300" channel="SmithsonianChannel.cl">
     <title lang="es">Million Dollar American Princesses LT</title>
@@ -4550,11 +4562,63 @@
     <title lang="es">Britain in Color LT</title>
     <desc lang="es">Imágenes a color de la realeza británica, incluyendo a la Reina Victoria, Eduardo VII y los Windsor.</desc>
   </programme>
-  <programme start="20261223202500 -0300" stop="20261223210000 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Smithsonian Channel Pluto TV</title>
-    <desc lang="es">no info available</desc>
+  <programme start="20261223202500 -0300" stop="20261223212300 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Britain in Color LT</title>
+    <desc lang="es">Por medio de videos caseros y transmisiones de noticias a color, echaremos un nuevo vistazo al Imperio Británico de principios del 1900.</desc>
   </programme>
-  <programme start="20261223210000 -0300" stop="20261224210000 -0300" channel="SmithsonianChannel.cl">
+  <programme start="20261223202500 -0300" stop="20261223212300 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Britain in Color LT</title>
+    <desc lang="es">Por medio de videos caseros y transmisiones de noticias a color, echaremos un nuevo vistazo al Imperio Británico de principios del 1900.</desc>
+  </programme>
+  <programme start="20261223212300 -0300" stop="20261223222100 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Britain in Color LT</title>
+    <desc lang="es">Un vistazo a la carrera de Winston Churchill, desde sus mayores fracasos a sus más grandes triunfos, presentados totalmente a color.</desc>
+  </programme>
+  <programme start="20261223222100 -0300" stop="20261223232200 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Adolf Island</title>
+    <desc lang="es">Descubra perturbadores secretos enterrados en la isla británica de Alderney, así como los métodos revolucionarios utilizados para develarlos.</desc>
+  </programme>
+  <programme start="20261223232200 -0300" stop="20261224001800 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Air Warriors LT</title>
+    <desc lang="es">Eche un vistazo dentro de un F-15 Eagle, el jet de combate por excelencia de la Fuerza Aérea de los Estados Unidos, y descubra los secretos de su éxito sin precedentes.</desc>
+  </programme>
+  <programme start="20261224001800 -0300" stop="20261224011900 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Air Warriors LT</title>
+    <desc lang="es">Súbase a bordo de un AH-64 Apache, uno de los helicópteros más fortificados y armados jamás construidos.</desc>
+  </programme>
+  <programme start="20261224011900 -0300" stop="20261224021500 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Air Warriors LT</title>
+    <desc lang="es">Siga el viaje del V-22 Osprey de la Marina de los Estados Unidos desde sus primeras fallas en la guerra hasta sus recientes triunfos.</desc>
+  </programme>
+  <programme start="20261224021500 -0300" stop="20261224031600 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Air Warriors LT</title>
+    <desc lang="es">Algunas de las batallas más duras del A-10 Warthog fueron contra las mismas personas que lo crearon.</desc>
+  </programme>
+  <programme start="20261224031600 -0300" stop="20261224041200 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Air Warriors LT</title>
+    <desc lang="es">Las guerras del mañana se ganarán y perderán utilizando aeronaves de guerra electrónicas y los Estados Unidos confían en dos aeronaves para ganarlas.</desc>
+  </programme>
+  <programme start="20261224041200 -0300" stop="20261224044300 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Picturing the President: George Washington</title>
+    <desc lang="es">Examinamos el retrato de George Washington de Gilbert Stuart en el que ilustró al primer baluarte presidencial de una nueva nación.</desc>
+  </programme>
+  <programme start="20261224044300 -0300" stop="20261224054400 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Real Jesus of Nazareth LT</title>
+    <desc lang="es">Robert Powell visita el pueblo donde vivió Jesús en Galilea y muestra las increíbles estructuras y objetos encontrados por arqueólogos a lo largo de los años.</desc>
+  </programme>
+  <programme start="20261224054400 -0300" stop="20261224064500 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Real Jesus of Nazareth LT</title>
+    <desc lang="es">Robert Powell cuenta sobre los últimos momentos de Jesús y de cómo logró pasar su mensaje al mayor número de personas posible.</desc>
+  </programme>
+  <programme start="20261224064500 -0300" stop="20261224074600 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Real Jesus of Nazareth LT</title>
+    <desc lang="es">Robert Powell dio vida a Jesús de Nazaret en una miniserie americana y se hizo conocido por ser el actor que mejor lo interpretó e inicia una jornada de descubrimientos y conocimientos.</desc>
+  </programme>
+  <programme start="20261224074600 -0300" stop="20261224084700 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Real Jesus of Nazareth LT</title>
+    <desc lang="es">Robert Powell sigue su búsqueda por respuestas sobre el surgimiento del Ministerio de Jesús, mostrando detalles de rituales antiguos que todavía son usados actualmente.</desc>
+  </programme>
+  <programme start="20261224084700 -0300" stop="20261224210000 -0300" channel="SmithsonianChannel.cl">
     <title lang="es">Smithsonian Channel Pluto TV</title>
     <desc lang="es">no info available</desc>
   </programme>
