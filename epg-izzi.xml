@@ -1957,6 +1957,10 @@
 		<title>Punto de referencia, tu noticiero</title>
 		<desc>Espacio que busca atender a las audiencias y su derecho a estar informado, con el objetivo que los mexicanos tengan un espacio diferente al que se ve y escucha en los medios corporativos.</desc>
 	</programme>
+	<programme channel="15178" start="20261223010000 -0300" stop="20261223020000 -0300">
+		<title>Espaldas mojadas</title>
+		<desc>Las vicisitudes del trabajador mexicano que emigra a los EE.UU. y enfrenta explotación y discriminación en el trabajo.</desc>
+	</programme>
 	<programme channel="15178" start="20261223020000 -0300" stop="20261223030000 -0300">
 		<title>Crímenes contra la humanidad</title>
 		<desc>En una época en la que la guerra lo devoraba todo, personas de destinos diversos se reúnen y atraviesan la esperanza y la desesperación, el amor y la despedida. Las decisiones que debieron tomar para sobrevivir conmueven profundamente.</desc>
@@ -1997,9 +2001,6 @@
 		<title>Once Noticias a las seis</title>
 		<desc>Espacio noticioso que se caracteriza por su prestigio informativo en temas de la agenda nacional e internacional.</desc>
 	</programme>
-	<programme channel="15178" start="20261223123000 -0300" stop="20261223143000 -0300">
-		<title>Diálogos en confianza</title>
-	</programme>
 	<programme channel="15178" start="20261223143000 -0300" stop="20261223150000 -0300">
 		<title>Aprender a envejecer</title>
 		<desc>Se exploran maneras de lograr una larga y placentera vida, ayudando a fomentar la cultura del envejecimiento activo y saludable. Además, se brindan herramientas y todo acerca de la atención y cuidados que requieren los adultos mayores.</desc>
@@ -2007,10 +2008,6 @@
 	<programme channel="15178" start="20261223150000 -0300" stop="20261223150300 -0300">
 		<title>Once Noticias al minuto</title>
 		<desc>Bicentenario del natalicio de Margarita Maza.</desc>
-	</programme>
-	<programme channel="15178" start="20261223150300 -0300" stop="20261223170000 -0300">
-		<title>Mamá Nos Quita los Novios</title>
-		<desc>Una viuda deslumbra a los amigos de sus hijos e incluso el novio de su hija se ve atraído por ella, quien lo rechaza.</desc>
 	</programme>
 	<programme channel="15178" start="20261223170000 -0300" stop="20261223180000 -0300">
 		<title>Once Noticias a las dos</title>
@@ -2038,10 +2035,6 @@
 	<programme channel="15178" start="20261223200000 -0300" stop="20261223200300 -0300">
 		<title>Once Noticias al minuto</title>
 		<desc>Bicentenario del natalicio de Margarita Maza.</desc>
-	</programme>
-	<programme channel="15178" start="20261223200300 -0300" stop="20261223203000 -0300">
-		<title>El libro rojo: Especies amenazadas</title>
-		<desc>Historia de supervivencia del berrendo y las diversas organizaciones que luchan por su conservación.</desc>
 	</programme>
 	<programme channel="15178" start="20261223203000 -0300" stop="20261223210000 -0300">
 		<title>México biocultural</title>
@@ -3751,6 +3744,7 @@
 	</programme>
 	<programme channel="16374" start="20261224220000 -0300" stop="20261224230000 -0300">
 		<title>The Great Christmas Showdown 2026</title>
+		<desc>A lighthearted and humorous Christmas game show in which Fox personalities face off in a family game night to debate the most controversial and entertaining holiday topics.</desc>
 	</programme>
 	<programme channel="16374" start="20261224230000 -0300" stop="20261225000000 -0300">
 		<title>America's Christmas Story</title>
@@ -3766,6 +3760,7 @@
 	</programme>
 	<programme channel="16374" start="20261225020000 -0300" stop="20261225030000 -0300">
 		<title>The Great Christmas Showdown 2026</title>
+		<desc>A lighthearted and humorous Christmas game show in which Fox personalities face off in a family game night to debate the most controversial and entertaining holiday topics.</desc>
 	</programme>
 	<programme channel="16374" start="20261225030000 -0300" stop="20261225040000 -0300">
 		<title>America's Christmas Story</title>
@@ -3781,6 +3776,7 @@
 	</programme>
 	<programme channel="16374" start="20261225060000 -0300" stop="20261225070000 -0300">
 		<title>The Great Christmas Showdown 2026</title>
+		<desc>A lighthearted and humorous Christmas game show in which Fox personalities face off in a family game night to debate the most controversial and entertaining holiday topics.</desc>
 	</programme>
 	<programme channel="16374" start="20261225070000 -0300" stop="20261225080000 -0300">
 		<title>America's Christmas Story</title>
@@ -4181,10 +4177,6 @@
 		<title>Vai que Cola</title>
 		<desc>Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.</desc>
 	</programme>
-	<programme channel="50798" start="20261223093000 -0300" stop="20261223100000 -0300">
-		<title>Os Suburbanos</title>
-		<desc>Jefinho, morador do subúrbio carioca, trabalha fazendo lotação em uma van e sonha em ser famoso. Apaixonado por pagode, Jefinho vê sua vida mudar radicalmente depois do sucesso do seu videoclipe postado na internet.</desc>
-	</programme>
 	<programme channel="50798" start="20261223100000 -0300" stop="20261223105500 -0300">
 		<title>Bom Dia Brasil</title>
 		<desc>Acompanhe as principais notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.</desc>
@@ -4454,9 +4446,6 @@
 		<title>Rai News</title>
 		<desc>Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo.</desc>
 	</programme>
-	<programme channel="75785" start="20261223100000 -0300" stop="20261223113000 -0300">
-		<title>Lato A. La storia della più grande casa discografica italiana</title>
-	</programme>
 	<programme channel="75785" start="20261223113000 -0300" stop="20261223123000 -0300">
 		<title>Paparazzi!</title>
 		<desc>Los dos presentadores narran con alegría, y en inglés, los principales acontecimientos que tienen lugar en Italia. La noticia se presenta con un corte accesible incluso para los que menos conocen el país.</desc>
@@ -4464,10 +4453,6 @@
 	<programme channel="75785" start="20261223123000 -0300" stop="20261223124500 -0300">
 		<title>Tg1</title>
 		<desc>TG1, experto en la información y las noticias, es el noticiero más visto de la televisión italiana.</desc>
-	</programme>
-	<programme channel="75785" start="20261223124500 -0300" stop="20261223144500 -0300">
-		<title>La Armada Brancaleone</title>
-		<desc>Una banda de pícaros roba un pergamino e intenta apoderarse de una tierra, con la ayuda de un caballero peludo.</desc>
 	</programme>
 	<programme channel="75785" start="20261223144500 -0300" stop="20261223160000 -0300">
 		<title>L'eredità</title>
@@ -7522,11 +7507,11 @@
 		<title>Mi casa en los suburbios</title>
 		<desc>Un chef y su esposa buscan mudarse al valle de Hudson y quieren un hogar con una gran cocina y espacio para crecer. Davina y Kristin enfrentan el desafío de un presupuesto modesto y espacios reducidos para entregar una casa que sea funcional.</desc>
 	</programme>
-	<programme channel="111055" start="20261225060000 -0300" stop="20261225062100 -0300">
+	<programme channel="111055" start="20261225060000 -0300" stop="20261225062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una pareja busca una casa en las montañas en Estes Park, Colorado; desafían al agente de bienes raíces para que encuentre una casa ideal con ventanas hacia el sur, un espacio abierto y una amplia cocina.</desc>
 	</programme>
-	<programme channel="111055" start="20261225062100 -0300" stop="20261225064400 -0300">
+	<programme channel="111055" start="20261225062200 -0300" stop="20261225064400 -0300">
 		<title>La mejor inversión</title>
 		<desc>Renovaciones del espacio poco convencionales en Los Ángeles; un spa en un resort de estilo marroquí; una casa sostenible construida entre árboles.</desc>
 	</programme>
@@ -7538,11 +7523,11 @@
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Tras un viaje al lago Tillery, en Carolina del Norte, una pareja decide comprar allí una casa de vacaciones frente al lago para escapar fácilmente de su ajetreado estilo de vida en la ciudad.</desc>
 	</programme>
-	<programme channel="111055" start="20261225074900 -0300" stop="20261225083200 -0300">
+	<programme channel="111055" start="20261225074900 -0300" stop="20261225083400 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Equipos de diseño transforman los espacios interiores y exteriores adyacentes.</desc>
 	</programme>
-	<programme channel="111055" start="20261225083200 -0300" stop="20261225091700 -0300">
+	<programme channel="111055" start="20261225083400 -0300" stop="20261225091600 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una casa en Nueva York; un conjunto de apartamentos en Dinamarca; una casa de vacaciones de lujo en España; una casa italiana se construye alrededor de unos olivos centenarios.</desc>
 	</programme>
@@ -7834,11 +7819,11 @@
 		<title>The Big Bang Theory</title>
 		<desc>Sheldon cree que la espontaneidad puede ser una buena idea, pero eso genera problemas para Penny, Bernadette y Amy. Por otro lado, Raj le pide ayuda a Howard para su cita con Emily.</desc>
 	</programme>
-	<programme channel="16213" start="20261224034900 -0300" stop="20261224041100 -0300">
+	<programme channel="16213" start="20261224034900 -0300" stop="20261224041000 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>El profesor Protón ayuda a Sheldon a lidiar con la aflicción. Por otro lado, Leonard y Penny compiten. Además, Bernadette y Amy preparan un presente del Día de Star Wars para los muchachos.</desc>
 	</programme>
-	<programme channel="16213" start="20261224041100 -0300" stop="20261224042900 -0300">
+	<programme channel="16213" start="20261224041000 -0300" stop="20261224042900 -0300">
 		<title>The Big Bang Theory</title>
 		<desc>Un mal día obliga a Penny a reevaluar sus opciones, Leonard incluido. Por otro lado, Bernadette y Howard deben cuidar a la Sra. Wolowitz. Además, Sheldon aconseja a Raj en temas de relaciones.</desc>
 	</programme>
@@ -7858,15 +7843,15 @@
 		<title>Two and a Half Men</title>
 		<desc>Alan niega haber robado un juguete durante su infancia y teme poseer un lado oscuro, hasta que Charlie admite que él plantó el juguete a Alan para evitarse problemas.</desc>
 	</programme>
-	<programme channel="16213" start="20261224055700 -0300" stop="20261224062000 -0300">
+	<programme channel="16213" start="20261224055700 -0300" stop="20261224061900 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Charlie y Alan contratan a la hermana de Berta para que atienda una fiesta que su madre les obligó a organizar para ella misma.</desc>
 	</programme>
-	<programme channel="16213" start="20261224062000 -0300" stop="20261224064300 -0300">
+	<programme channel="16213" start="20261224061900 -0300" stop="20261224064200 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Alan prueba cómo es la vida sexual de Charlie cuando conoce a una mujer en el supermercado que cumple todas sus fantasías sexuales.</desc>
 	</programme>
-	<programme channel="16213" start="20261224064300 -0300" stop="20261224070400 -0300">
+	<programme channel="16213" start="20261224064200 -0300" stop="20261224070400 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Charlie coincide con una antigua enamorada que en algún momento creyó que sería la mujer ideal, y se alegra al enterarse de que su matrimonio no ha funcionado.</desc>
 	</programme>
@@ -7882,11 +7867,11 @@
 		<title>Cobra Kai</title>
 		<desc>Miguel lucha por su vida, Robby está desaparecido y la reputación de Daniel y Johnny está arruinada. La comunidad reacciona a la pelea.</desc>
 	</programme>
-	<programme channel="16213" start="20261224084100 -0300" stop="20261224085000 -0300">
+	<programme channel="16213" start="20261224084100 -0300" stop="20261224084900 -0300">
 		<title>Hollywood One on One</title>
 		<desc>Interviews with celebrities.</desc>
 	</programme>
-	<programme channel="16213" start="20261224085000 -0300" stop="20261224090000 -0300">
+	<programme channel="16213" start="20261224084900 -0300" stop="20261224090000 -0300">
 		<title>Hollywood One on One</title>
 		<desc>Interviews with celebrities.</desc>
 	</programme>
@@ -9213,30 +9198,30 @@
 		<title>Hollywood One on One</title>
 		<desc>Interviews with celebrities.</desc>
 	</programme>
-	<programme channel="60801" start="20261223092200 -0300" stop="20261223105800 -0300">
+	<programme channel="60801" start="20261223092200 -0300" stop="20261223105700 -0300">
 		<title>Luchador legendario</title>
 		<desc>Un luchador callejero es más fuerte que todos los demás y se frustra cada vez más debido a la falta de un oponente adecuado así que decide trasladarse a Seolhan en busca de un oponente digno.</desc>
 	</programme>
-	<programme channel="60801" start="20261223105800 -0300" stop="20261223123200 -0300">
+	<programme channel="60801" start="20261223105700 -0300" stop="20261223123100 -0300">
 		<title>Un lugar en silencio</title>
 		<desc>En el año 2020, unas criaturas misteriosas con un sentido auditivo extraordinario han diezmado a la población mundial. Una familia se oculta en una cabaña y se comunica mediante la lengua de signos para no ser cazados por estos monstruos.</desc>
 	</programme>
-	<programme channel="60801" start="20261223123200 -0300" stop="20261223141600 -0300">
+	<programme channel="60801" start="20261223123100 -0300" stop="20261223141600 -0300">
 		<title>How the Grinch Stole Christmas</title>
 		<desc>La Navidad apesta, bueno, al menos según el Grinch. Un tipo verde lleno de rencor hacia los alegres habitantes de Villa Quién, que harto de luces, villancicos y celebraciones, planea hacerse pasar por Santa Claus para robarse las fiestas.</desc>
 	</programme>
-	<programme channel="60801" start="20261223141600 -0300" stop="20261223150900 -0300">
+	<programme channel="60801" start="20261223141600 -0300" stop="20261223150800 -0300">
 		<title>Lucha Mexicana 52</title>
 	</programme>
-	<programme channel="60801" start="20261223150900 -0300" stop="20261223171900 -0300">
+	<programme channel="60801" start="20261223150800 -0300" stop="20261223171800 -0300">
 		<title>La momia</title>
 		<desc>Cuando un grupo de expedicionarios despierta a la momia maldita de un sacerdote egipcio, una bibliotecaria y un alocado aventurero deberán usar todas sus habilidades para mandarla de vuelta a su tumba.</desc>
 	</programme>
-	<programme channel="60801" start="20261223171900 -0300" stop="20261223194300 -0300">
+	<programme channel="60801" start="20261223171800 -0300" stop="20261223194200 -0300">
 		<title>La momia regresa</title>
 		<desc>La momia de Imhotep es resucitada una vez más. Sólo Rick y Evelyn pueden vencerlo de nuevo, pero deberán darse prisa porque el enemigo ha secuestrado a su pequeño hijo Alex.</desc>
 	</programme>
-	<programme channel="60801" start="20261223194300 -0300" stop="20261223214100 -0300">
+	<programme channel="60801" start="20261223194200 -0300" stop="20261223214100 -0300">
 		<title>La momia: la tumba del emperador dragón</title>
 		<desc>Con poderes sobrenaturales, el Emperador Momia intentará despertar su ejército... a menos que los O'Connell puedan detenerlo antes.</desc>
 	</programme>
@@ -9252,11 +9237,11 @@
 		<title>Jumanji</title>
 		<desc>La historia de un juego mágico que libera una estampida de peligros de la selva contra sus jugadores y un hombre que desapareció en 1969 mientras jugaba.</desc>
 	</programme>
-	<programme channel="60801" start="20261224025400 -0300" stop="20261224050800 -0300">
+	<programme channel="60801" start="20261224025400 -0300" stop="20261224050900 -0300">
 		<title>El último gran héroe</title>
 		<desc>Un joven aficionado al cine es transportado dentro de una película con su héroe favorito tras recibir un boleto mágico.</desc>
 	</programme>
-	<programme channel="60801" start="20261224050800 -0300" stop="20261224065500 -0300">
+	<programme channel="60801" start="20261224050900 -0300" stop="20261224065500 -0300">
 		<title>Ted</title>
 		<desc>Treinta años después de que su deseo de la infancia le dio vida a su querido oso de peluche, un hombre tiene problemas para dar el salto emocional a la edad adulta.</desc>
 	</programme>
@@ -9371,57 +9356,61 @@
 		<title>Hollywood One on One</title>
 		<desc>Interviews with celebrities.</desc>
 	</programme>
-	<programme channel="16794" start="20261223090000 -0300" stop="20261223095300 -0300">
-		<title>El gran pez</title>
-		<desc>Tim Burton dirige esta historia sobre la reconciliación de un hijo y su padre, un hombre de relatos fantásticos afrontando sus últimos días.</desc>
+	<programme channel="16794" start="20261223090000 -0300" stop="20261223091800 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
 	</programme>
-	<programme channel="16794" start="20261223095300 -0300" stop="20261223121300 -0300">
+	<programme channel="16794" start="20261223091800 -0300" stop="20261223092100 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261223092100 -0300" stop="20261223114500 -0300">
 		<title>Jurassic World: El reino caído</title>
 		<desc>Tras la destrucción de Jurassic World, la Isla Nublar está abandonada. Pero cuando un volcán amenaza toda vida en ella, Owen y Claire van al rescate.</desc>
 	</programme>
-	<programme channel="16794" start="20261223121300 -0300" stop="20261223140400 -0300">
+	<programme channel="16794" start="20261223114500 -0300" stop="20261223134000 -0300">
 		<title>La leyenda de Tarzán</title>
 		<desc>Muchos años después de haber dejado África, Tarzán regresa al Congo para servir como un emisario comercial, sin saber que en realidad es un peón del malévolo plan que ha trazado un capitán belga.</desc>
 	</programme>
-	<programme channel="16794" start="20261223140400 -0300" stop="20261223154900 -0300">
+	<programme channel="16794" start="20261223134000 -0300" stop="20261223152500 -0300">
 		<title>Nanny McPhee: La nana mágica</title>
 		<desc>Un viudo contrata a una niñera misteriosa que usa la magia para controlar a sus siete niños desobedientes.</desc>
 	</programme>
-	<programme channel="16794" start="20261223154900 -0300" stop="20261223180700 -0300">
+	<programme channel="16794" start="20261223152500 -0300" stop="20261223175300 -0300">
 		<title>Jurassic World: El reino caído</title>
 		<desc>Tras la destrucción de Jurassic World, la Isla Nublar está abandonada. Pero cuando un volcán amenaza toda vida en ella, Owen y Claire van al rescate.</desc>
 	</programme>
-	<programme channel="16794" start="20261223180700 -0300" stop="20261223202100 -0300">
+	<programme channel="16794" start="20261223175300 -0300" stop="20261223200900 -0300">
 		<title>El gran pez</title>
 		<desc>Tim Burton dirige esta historia sobre la reconciliación de un hijo y su padre, un hombre de relatos fantásticos afrontando sus últimos días.</desc>
 	</programme>
-	<programme channel="16794" start="20261223202100 -0300" stop="20261223221400 -0300">
+	<programme channel="16794" start="20261223200900 -0300" stop="20261223220900 -0300">
 		<title>La leyenda de Tarzán</title>
 		<desc>Muchos años después de haber dejado África, Tarzán regresa al Congo para servir como un emisario comercial, sin saber que en realidad es un peón del malévolo plan que ha trazado un capitán belga.</desc>
 	</programme>
-	<programme channel="16794" start="20261223221400 -0300" stop="20261224000000 -0300">
+	<programme channel="16794" start="20261223220900 -0300" stop="20261224000000 -0300">
 		<title>Nanny McPhee: La nana mágica</title>
 		<desc>Un viudo contrata a una niñera misteriosa que usa la magia para controlar a sus siete niños desobedientes.</desc>
 	</programme>
-	<programme channel="16794" start="20261224000000 -0300" stop="20261224022600 -0300">
+	<programme channel="16794" start="20261224000000 -0300" stop="20261224023100 -0300">
 		<title>Jurassic World: El reino caído</title>
 		<desc>Tras la destrucción de Jurassic World, la Isla Nublar está abandonada. Pero cuando un volcán amenaza toda vida en ella, Owen y Claire van al rescate.</desc>
 	</programme>
-	<programme channel="16794" start="20261224022600 -0300" stop="20261224042100 -0300">
+	<programme channel="16794" start="20261224023100 -0300" stop="20261224042700 -0300">
 		<title>Barry Seal: Sólo en América</title>
 		<desc>Basada en la increíble, pero verdadera historia de Barry Seal, un piloto que fue reclutado por la CIA para realizar labores de inteligencia y acabó convirtiéndose en un importante corredor de drogas para el Cartel de Medellín.</desc>
 	</programme>
-	<programme channel="16794" start="20261224042100 -0300" stop="20261224061000 -0300">
+	<programme channel="16794" start="20261224042700 -0300" stop="20261224061700 -0300">
 		<title>12 horas para sobrevivir: El año de la elección</title>
 		<desc>Atrapados en las calles de Washington D.C., una candidata presidencial y su jefe de seguridad deben sobrevivir a una noche anual de terror, donde todos los delitos son legales durante 12 horas.</desc>
 	</programme>
-	<programme channel="16794" start="20261224061000 -0300" stop="20261224080200 -0300">
+	<programme channel="16794" start="20261224061700 -0300" stop="20261224081000 -0300">
 		<title>Barry Seal: Sólo en América</title>
 		<desc>Basada en la increíble, pero verdadera historia de Barry Seal, un piloto que fue reclutado por la CIA para realizar labores de inteligencia y acabó convirtiéndose en un importante corredor de drogas para el Cartel de Medellín.</desc>
 	</programme>
-	<programme channel="16794" start="20261224080200 -0300" stop="20261224090000 -0300">
-		<title>Hollywood One on One</title>
-		<desc>Interviews with celebrities.</desc>
+	<programme channel="16794" start="20261224081000 -0300" stop="20261224090000 -0300">
+		<title>7 días en el infierno</title>
+		<desc>Este “documental” deportivo da una mirada irreverente a las vidas y las carreras de dos archirrivales del tenis profesional, quienes jugaron el partido más largo de tenis de la historia; la final del campeonato Wimbledon, de 5 sets durante 7 días.    Andy Samberg y Kit Harrington estelarizan este especial de HBO.</desc>
 	</programme>
 	<programme channel="16794" start="20261224090000 -0300" stop="20261224101500 -0300">
 		<title>A Christmas Spark</title>
@@ -13292,7 +13281,8 @@
 		<desc>Noticias y momentos estelares de la English Football League.</desc>
 	</programme>
 	<programme channel="65930" start="20261224170000 -0300" stop="20261224180000 -0300">
-		<title>NBA Today</title>
+		<title>Fútbol Picante</title>
+		<desc>Análisis, entrevistas y comentarios sobre lo acontecido en el fútbol nacional e internacional.</desc>
 	</programme>
 	<programme channel="65930" start="20261224180000 -0300" stop="20261224200000 -0300">
 		<title>Baloncesto NBA</title>
@@ -13355,6 +13345,7 @@
 	</programme>
 	<programme channel="41677" start="20261222220000 -0300" stop="20261222230000 -0300">
 		<title>Análisis Futbolístico Femenil</title>
+		<desc>Todo sobre el bicampeonato del Club América en los torneos Apertura y Clausura 2026 de la Liga Femenil. Además, los logros de la Selección tricolor femenina de cara al Mundial 2027.</desc>
 	</programme>
 	<programme channel="41677" start="20261222230000 -0300" stop="20261223000000 -0300">
 		<title>Análisis Periodístico</title>
@@ -13379,6 +13370,7 @@
 	</programme>
 	<programme channel="41677" start="20261223040000 -0300" stop="20261223050000 -0300">
 		<title>Análisis Futbolístico Femenil</title>
+		<desc>Todo sobre el bicampeonato del Club América en los torneos Apertura y Clausura 2026 de la Liga Femenil. Además, los logros de la Selección tricolor femenina de cara al Mundial 2027.</desc>
 	</programme>
 	<programme channel="41677" start="20261223050000 -0300" stop="20261223053000 -0300">
 		<title>Baloncesto FIBA</title>
@@ -13418,7 +13410,8 @@
 		<desc>Análisis deportivo en un panel de expertos.</desc>
 	</programme>
 	<programme channel="41677" start="20261223130000 -0300" stop="20261223140000 -0300">
-		<title>Análisis Futbolístico Femenil</title>
+		<title>Lucha Libre CMLL</title>
+		<desc>Viaja a la época dorada de la lucha libre mexicana con combates legendarios, grandes rivalidades y los momentos que hicieron grande al CMLL.</desc>
 	</programme>
 	<programme channel="41677" start="20261223140000 -0300" stop="20261223150000 -0300">
 		<title>All Elite Show</title>
@@ -13433,7 +13426,8 @@
 		<desc>Los jinetes de salto más destacados y sus caballos durante su participación en el Rolex Grand Slam y su lucha por el Gran Premio con mayor dotación de la historia, en el torneo del 50.º aniversario de los Masters en Spruce Meadows.</desc>
 	</programme>
 	<programme channel="41677" start="20261223180000 -0300" stop="20261223190000 -0300">
-		<title>Análisis Futbolístico Femenil</title>
+		<title>Lucha Libre CMLL</title>
+		<desc>Viaja a la época dorada de la lucha libre mexicana con combates legendarios, grandes rivalidades y los momentos que hicieron grande al CMLL.</desc>
 	</programme>
 	<programme channel="41677" start="20261223190000 -0300" stop="20261223200000 -0300">
 		<title>Análisis Periodístico</title>
@@ -13446,7 +13440,8 @@
 		<desc>El primer programa de apuestas en la televisión deportiva en México.</desc>
 	</programme>
 	<programme channel="41677" start="20261223220000 -0300" stop="20261223230000 -0300">
-		<title>Análisis Futbolístico Femenil</title>
+		<title>Lucha Libre CMLL</title>
+		<desc>Viaja a la época dorada de la lucha libre mexicana con combates legendarios, grandes rivalidades y los momentos que hicieron grande al CMLL.</desc>
 	</programme>
 	<programme channel="41677" start="20261223230000 -0300" stop="20261224000000 -0300">
 		<title>The Fifth Quarter</title>
@@ -13794,7 +13789,8 @@
 		<desc>Recopilación de los mejores momentos de la semana del fútbol femenino.</desc>
 	</programme>
 	<programme channel="123582" start="20261223080000 -0300" stop="20261223090000 -0300">
-		<title>Análisis Futbolístico Femenil</title>
+		<title>Lucha Libre CMLL</title>
+		<desc>Viaja a la época dorada de la lucha libre mexicana con combates legendarios, grandes rivalidades y los momentos que hicieron grande al CMLL.</desc>
 	</programme>
 	<programme channel="123582" start="20261223090000 -0300" stop="20261223110000 -0300">
 		<title>AEW: Dynamite</title>
@@ -13873,7 +13869,8 @@
 		<desc>Los jinetes de salto más destacados y sus caballos durante su participación en el Rolex Grand Slam y su lucha por el Gran Premio con mayor dotación de la historia, en el torneo del 50.º aniversario de los Masters en Spruce Meadows.</desc>
 	</programme>
 	<programme channel="123582" start="20261224170000 -0300" stop="20261224180000 -0300">
-		<title>Análisis Futbolístico Femenil</title>
+		<title>Lucha Libre CMLL</title>
+		<desc>Viaja a la época dorada de la lucha libre mexicana con combates legendarios, grandes rivalidades y los momentos que hicieron grande al CMLL.</desc>
 	</programme>
 	<programme channel="123582" start="20261224180000 -0300" stop="20261224200000 -0300">
 		<title>Baloncesto Liga ACB</title>
@@ -14946,10 +14943,6 @@
 	<programme channel="34710" start="20261223140000 -0300" stop="20261223160000 -0300">
 		<title>NFL Total Access</title>
 		<desc>The NFL Network's flagship program airs six nights a week, churning out the day's top headlines and much more covering all 32 teams. The show also provides fans with exclusive footage from inside team facilities and interviews with players and coaches. Joining host MJ Acosta-Ruiz with analysis and insight are a deep roster of NFL Network personnel plus other former players as guest analysts throughout each week.</desc>
-	</programme>
-	<programme channel="34710" start="20261223160000 -0300" stop="20261223190000 -0300">
-		<title>NFL Football</title>
-		<desc>The Raiders host the Broncos in NFL regular-season play at Allegiant Stadium. At 10-3 and second in the AFC standings, Denver has won five of its last six, while Las Vegas sits at 5-8 and have dropped four of its last five.</desc>
 	</programme>
 	<programme channel="34710" start="20261223190000 -0300" stop="20261223200000 -0300">
 		<title>NFL Fantasy Live</title>
@@ -16332,114 +16325,6 @@
 		<title>VeggieTales: En la Ciudad</title>
 		<desc>Laura esquía contra Junior y descubre el verdadero significado de la victoria. Larry se distrae con comida.</desc>
 	</programme>
-	<programme channel="123193" start="20261223092500 -0300" stop="20261223095000 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Dinotrux se quedan atrapados en una capa de hielo muy frágil y se encuentran con un grupo que parece querer romper el hielo a su alrededor.</desc>
-	</programme>
-	<programme channel="123193" start="20261223095000 -0300" stop="20261223101500 -0300">
-		<title>Dinotrux</title>
-		<desc>Chatarra y Dom-Dom están en una situación peligrosa por haber peleado y ahora deben aprender a trabajar juntos si quieren salvarse.</desc>
-	</programme>
-	<programme channel="123193" start="20261223101500 -0300" stop="20261223104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper ordena un nuevo par de ojos para Cappy el pirata; después, Pumpkinhead pretende tener un amigo secreto llamado Veggieman.</desc>
-	</programme>
-	<programme channel="123193" start="20261223104000 -0300" stop="20261223110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>El profesor Burns quiere un día libre. Casper intenta ayudar fingiendo que Mosshead es el profesor y que ha cambiado de forma. Uno de los locos dispositivos para atrapar monstruos del padre de Jimmy absorbe a Stinky, el tío de Casper.</desc>
-	</programme>
-	<programme channel="123193" start="20261223110500 -0300" stop="20261223113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip aprende una dura lección durante el juego buv favorito de su amigo. Oh se muere de celos cuando ve a Krunkle con otro buv.</desc>
-	</programme>
-	<programme channel="123193" start="20261223113000 -0300" stop="20261223115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Los Destructores amenazan con estropear unas vacaciones soñadas en familia; Oh, Tip y Lucy intentan divertirse en la naturaleza cuando se avería la tecnología Buv.</desc>
-	</programme>
-	<programme channel="123193" start="20261223115500 -0300" stop="20261223122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Sherman accidentalmente encuentra la cura para una gripe de aves prehistórica convirtiendo a todos al azul. Además, Zeus y su equipo de titanes se enfrentan contra una escuadra "friki gawky".</desc>
-	</programme>
-	<programme channel="123193" start="20261223122000 -0300" stop="20261223124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>El mal funcionamiento de una máquina transporta a Peabody, Sherman y a toda la audiencia a la Luna. Sherman y Peabody viajan a Rusia para visitar a Catalina la Grande y montar en la montaña rusa que inventó.</desc>
-	</programme>
-	<programme channel="123193" start="20261223124500 -0300" stop="20261223131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Sherman y Mocos se convierten en padres de un huevo para un proyecto escolar. Además, el ingeniero George Stephenson necesita que Peabody y Sherman lo ayuden a detener un tren fuera de control.</desc>
-	</programme>
-	<programme channel="123193" start="20261223131000 -0300" stop="20261223133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Lucrecia trata de acercar a Lotta y a Gerald. Lotta se dispone a reunir a los Chicos Bloogey y piensa que se disolvieron por su culpa.</desc>
-	</programme>
-	<programme channel="123193" start="20261223133500 -0300" stop="20261223140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Lucrecia comparte historias sobre las Chicas Harvey en su programa de radio. Audrey y Zoe participan en un concurso de belleza para hermanos.</desc>
-	</programme>
-	<programme channel="123193" start="20261223140000 -0300" stop="20261223142500 -0300">
-		<title>Glitter Model</title>
-		<desc>Tras ganar un importante premio, Camille convoca un concurso para elegir a su mejor clon. Ahora, la diva tiene que lidiar con la chica elegida, que es casi perfecta.</desc>
-	</programme>
-	<programme channel="123193" start="20261223142500 -0300" stop="20261223145000 -0300">
-		<title>Glitter Model</title>
-		<desc>Camille ya no puede hacer nada sin mirar su celular y, al darse cuenta de esto, la profesora le propone un reto: ella y los alumnos tienen que pasar toda la semana sin conexión.</desc>
-	</programme>
-	<programme channel="123193" start="20261223145000 -0300" stop="20261223151500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>San Lorenzo está en peligro cuando todo el pueblo se obsesiona con los juegos de azar, y Dulcinea arma un plan para suprimir las apuestas.</desc>
-	</programme>
-	<programme channel="123193" start="20261223151500 -0300" stop="20261223153500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Para entusiasmar a Pepinillo en su cumpleaños, Gato inventa un documento que lo nombra rey de San Lorenzo, pero el poder es mucho para él.</desc>
-	</programme>
-	<programme channel="123193" start="20261223153500 -0300" stop="20261223160000 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Gato y un grupo de piratas se embarcan en la búsqueda de un tesoro que podría encerrar la clave para derrotar al Lobo de Sangre.</desc>
-	</programme>
-	<programme channel="123193" start="20261223160000 -0300" stop="20261223162500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Diamantino y Sky Toronto se enfrentan y cantan después de que Poppy intenta que sean amigos. Un mal día termina en una aventura para contar historias.</desc>
-	</programme>
-	<programme channel="123193" start="20261223162500 -0300" stop="20261223165000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Tipo Nube está tramando algo otra vez. Pero a Ramón ya no le molestan sus bromas. Los troles festejan el día de Acción de Divergracias.</desc>
-	</programme>
-	<programme channel="123193" start="20261223165000 -0300" stop="20261223171500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Ramón y Poppy se vuelven creativos para un apasionante juego de capturar la bandera. Por otro lado, Chiquilina lucha para salvar un romántico pícnic con Milton.</desc>
-	</programme>
-	<programme channel="123193" start="20261223171500 -0300" stop="20261223174000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Mientras el Jefe Bebé no está, el gerente interino Staci debe defenderse de tres desafíos.</desc>
-	</programme>
-	<programme channel="123193" start="20261223174000 -0300" stop="20261223180500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El Jefe Bebé descubre una vieja iniciativa de Mega Fat llamada "Proyecto Boom" que amenaza con arruinar los derechos de los bebés.</desc>
-	</programme>
-	<programme channel="123193" start="20261223180500 -0300" stop="20261223183000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Jefe Bebé utiliza los recursos de la compañía para recuperar el juguete preferido de Tim, que vendió por error.</desc>
-	</programme>
-	<programme channel="123193" start="20261223183000 -0300" stop="20261223185500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Inspirados en su programa de televisión favorito, Jorge, Berto y el director Krupp salen disparados hacia el espacio exterior.</desc>
-	</programme>
-	<programme channel="123193" start="20261223185500 -0300" stop="20261223192000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Dupe Licitous recluta a la tripulación para reparar un satélite rebelde, después de que George y Harold se enteren de la verdad.</desc>
-	</programme>
-	<programme channel="123193" start="20261223192000 -0300" stop="20261223194500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Todos los miembros de la tripulación han estado congelados criogénicamente durante tres meses excepto Carrasquilla, que está completamente despierto y alegremente a cargo.</desc>
-	</programme>
-	<programme channel="123193" start="20261223194500 -0300" stop="20261223201000 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Tras una sorprendente revelación, Po está más decidido que nunca a recuperar su chi. Mientras tanto, Jing decide enfrentar a Jindiao.</desc>
-	</programme>
-	<programme channel="123193" start="20261223201000 -0300" stop="20261223203500 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Los chicos van al Reino del Espíritu y se encuentran con las Cuatro Constelaciones Originales con el objetivo de aprender a derrotar a Jindiao.</desc>
-	</programme>
 	<programme channel="123193" start="20261223203500 -0300" stop="20261223210000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po y los niños son tomados como rehenes por Jindiao en la cueva de Bunnidharma, quien exige información sobre la ubicación de Wellspring.</desc>
@@ -17019,33 +16904,69 @@
 	<programme channel="601334" start="20261222213000 -0300" stop="20261223013000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261223013000 -0300" stop="20261223053000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223013000 -0300" stop="20261223033000 -0300">
+		<title>Futbol UEFA Liga de Campeones</title>
+		<desc>Real Madrid lidera la Champions con paso perfecto y Mbappé como goleador. Arsenal es séptimo, sigue invicto y busca revancha con Gyökeres tras cuatro empates seguidos.</desc>
 	</programme>
-	<programme channel="601334" start="20261223053000 -0300" stop="20261223093000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223033000 -0300" stop="20261223050000 -0300">
+		<title>E1 Series</title>
+		<desc>Cobertura de la primera carrera de la ronda 6 del E1 Series 2026 con el Gran de Premio de Miami.</desc>
 	</programme>
-	<programme channel="601334" start="20261223093000 -0300" stop="20261223133000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223050000 -0300" stop="20261223070000 -0300">
+		<title>Professional Fighters League</title>
+		<desc>Taylor Lapilus contra Mitch McKee por el título peso gallo. Boris Atangana contra Bryan Battle en pelea peso medio. Abdoul Abdouraguimov contra Andreeas Binder en peso wélter. Desde el LDLC Arena, en Lyon, Francia.</desc>
 	</programme>
-	<programme channel="601334" start="20261223133000 -0300" stop="20261223173000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223070000 -0300" stop="20261223090000 -0300">
+		<title>Futbol Saudi Pro League</title>
+		<desc>Partido reagendado de la jornada 9 de la Liga Profesional Saudí 2026-27. Al Ittihad se enfrenta a Al Shabab. Desde el Alinma Stadium, en Yeda.</desc>
 	</programme>
-	<programme channel="601334" start="20261223173000 -0300" stop="20261223213000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223090000 -0300" stop="20261223110000 -0300">
+		<title>Supercopa de Arabia Saudita</title>
+		<desc>Semifinal de la Saudi Super Cup 2026. Al Ahli se enfrenta a Al Qadsiah. El Real busca repetir la hazaña al llevarse el título de 2025 en ronda de penalties.</desc>
 	</programme>
-	<programme channel="601334" start="20261223213000 -0300" stop="20261224013000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223110000 -0300" stop="20261223125000 -0300">
+		<title>Supercopa de Arabia Saudita</title>
+		<desc>Semifinal de la Saudi Super Cup 2026. Al Nassr se enfrenta a Al Kholood. Los equipos vuelven a encontrarse tras su choque en la King Cup of Champions en diciembre 1 de 2026.</desc>
 	</programme>
-	<programme channel="601334" start="20261224013000 -0300" stop="20261224050000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261223125000 -0300" stop="20261223153000 -0300">
+		<title>Supercopa de Arabia Saudita</title>
+		<desc>Acción de la final de la Saudi Super Cup 2026. Desde el Estadio Internacional Jaber Al-Ahmad, en Kuwait City, Kuwait.</desc>
+	</programme>
+	<programme channel="601334" start="20261223153000 -0300" stop="20261223173000 -0300">
+		<title>Futbol UEFA Liga de Campeones</title>
+		<desc>Atlético busca hacerse fuerte en el Metropolitano tras empatar con Stuttgart. Bayern también llega de igualar ante Arsenal, pero presume diez goles en tres jornadas de Champions.</desc>
+	</programme>
+	<programme channel="601334" start="20261223173000 -0300" stop="20261223193000 -0300">
+		<title>Futbol UEFA Liga de Campeones</title>
+		<desc>Arsenal marcha tercero e invicto, con Eze y Gyokeres como figuras. Dortmund está un punto atrás y llega en gran momento, impulsado por los goles de Guirassy.</desc>
+	</programme>
+	<programme channel="601334" start="20261223193000 -0300" stop="20261223213000 -0300">
+		<title>Futbol UEFA Liga de Campeones</title>
+		<desc>Paris Saint Germain lidera con paso perfecto y viene de golear al Villarreal. Roma marcha vigésima y necesita reaccionar tras caer ante Manchester United.</desc>
+	</programme>
+	<programme channel="601334" start="20261223213000 -0300" stop="20261223222000 -0300">
+		<title>Fútbol UEFA Champions League</title>
+		<desc>Un vistazo a los momentos más destacados del año con jugadas, anotaciones y más que ocurrieron en la UEFA Champions League.</desc>
+	</programme>
+	<programme channel="601334" start="20261223222000 -0300" stop="20261223232000 -0300">
+		<title>Lucha libre AAA</title>
+		<desc>Guerra de Titanes cierra el año de AAA en la Arena Guadalajara. El Grande Americano defiende el Megacampeonato ante Dominik Mysterio en lucha de leñadores, sin el apoyo del Team México.</desc>
+	</programme>
+	<programme channel="601334" start="20261223232000 -0300" stop="20261224023000 -0300">
+		<title>Béisbol Liga Mexicana del Pacífico</title>
+		<desc>Segunda vuelta de la temporada regular 2026-27 de la Liga Mexicana del Pacífico. Tercer juego de la serie. Águilas de Mexicali visita a Naranjeros de Hermosillo. Desde el estadio Fernando Valenzuela, en Hermosillo, Sonora, México.</desc>
+	</programme>
+	<programme channel="601334" start="20261224023000 -0300" stop="20261224050000 -0300">
+		<title>Supercopa de Arabia Saudita</title>
+		<desc>Acción de la final de la Saudi Super Cup 2026. Desde el Estadio Internacional Jaber Al-Ahmad, en Kuwait City, Kuwait.</desc>
 	</programme>
 	<programme channel="601334" start="20261224050000 -0300" stop="20261224073000 -0300">
 		<title>Supercopa de Italia</title>
 		<desc>Inter y Lazio se enfrentan en el estadio Giuseppe Meazza para determinar el campeón de la Supercopa de Italia 2026.</desc>
 	</programme>
 	<programme channel="601334" start="20261224073000 -0300" stop="20261224103000 -0300">
-		<title>Foxmas</title>
+		<title>Professional Fighters League</title>
+		<desc>Vadim Nemkov y Sergey Bilostenniy se enfrentan por el campeonato mundial peso pesado de la PFL. Patrick Habirora contra Omar El Dafrawy. Oleg Popov contra Pouya Rahmani, y más combates. Desde el Coca-Cola Arena, en Dubái, Emiratos Árabes Unidos.</desc>
 	</programme>
 	<programme channel="601334" start="20261224103000 -0300" stop="20261224133000 -0300">
 		<title>Professional Fighters League</title>
