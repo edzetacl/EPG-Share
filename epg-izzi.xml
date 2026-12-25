@@ -1943,6 +1943,10 @@
 		<title>M/Aquí</title>
 		<desc>Entrevista a celebridades de diversos ámbitos, quienes muestran su gran creatividad para superar las dificultades.</desc>
 	</programme>
+	<programme channel="15178" start="20261223220000 -0300" stop="20261223230000 -0300">
+		<title>Conversando con Cristina Pacheco</title>
+		<desc>Entrevista con el luchador Perro Aguayo.</desc>
+	</programme>
 	<programme channel="15178" start="20261223233000 -0300" stop="20261224000000 -0300">
 		<title>Sacro y profano</title>
 		<desc>Bernardo Barranco, experto en temas de religión y sociedad, analiza temas actuales relacionados con la religión en México y el mundo, acompañado de sus invitados.</desc>
@@ -1950,6 +1954,10 @@
 	<programme channel="15178" start="20261224000000 -0300" stop="20261224020000 -0300">
 		<title>Punto de referencia, tu noticiero</title>
 		<desc>Espacio que busca atender a las audiencias y su derecho a estar informado, con el objetivo que los mexicanos tengan un espacio diferente al que se ve y escucha en los medios corporativos.</desc>
+	</programme>
+	<programme channel="15178" start="20261224020000 -0300" stop="20261224030000 -0300">
+		<title>Qué bello es vivir</title>
+		<desc>George Bailey es un modesto ciudadano que dirige un pequeño banco familiar, a pesar de los intentos de un poderoso banquero por arruinarlo. Abrumado por la desaparición de una importante suma de dinero, decide suicidarse, pero aparece un ángel.</desc>
 	</programme>
 	<programme channel="15178" start="20261224030000 -0300" stop="20261224030200 -0300">
 		<title>Himno nacional</title>
@@ -1979,35 +1987,13 @@
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
-	<programme channel="15178" start="20261224090700 -0300" stop="20261224093000 -0300">
-		<title>México biocultural</title>
-		<desc>Manglares e islotes con vegetación de selva mediana que esconden la arqueología de la cultura maya, hogar de peces, aves y reptiles endémicos. Arqueólogos, biólogos, artesanos y difusores culturales explican la simbiosis entre la naturaleza y la cultura maya ancestral, así como la importancia de conservarla.</desc>
-	</programme>
 	<programme channel="15178" start="20261224093000 -0300" stop="20261224100000 -0300">
 		<title>Perspectivas históricas</title>
 		<desc>Análisis del significado, impacto e interés por la justicia y reparación para las víctimas de desaparición forzada en la historia de México, así como el papel del Estado y las comisiones de la verdad en el proceso.</desc>
 	</programme>
-	<programme channel="15178" start="20261224100000 -0300" stop="20261224110000 -0300">
-		<title>Sabores de México</title>
-	</programme>
-	<programme channel="15178" start="20261224110000 -0300" stop="20261224123000 -0300">
-		<title>Festival Internacional Cervantino 2026</title>
-		<desc>Se dice que los reyes solo existen en los cuentos, pero México tiene uno que gobierna desde el sentimiento, y nadie como el tenor Arturo Chacón Cruz para dar voz al alma de Dolores Hidalgo: José Alfredo Jiménez. Cobijado por el virtuosismo del Mariachi Gama 1000, Chacón emprende un viaje por el cancionero que define la identidad mexicana, una travesía que transita de la gallardía de El Rey a la devoción de ese himno llamado Camino de Guanajuato.</desc>
-	</programme>
-	<programme channel="15178" start="20261224123000 -0300" stop="20261224143000 -0300">
-		<title>Diálogos en confianza</title>
-	</programme>
 	<programme channel="15178" start="20261224143000 -0300" stop="20261224150000 -0300">
 		<title>Aprender a envejecer</title>
 		<desc>Se exploran maneras de lograr una larga y placentera vida, ayudando a fomentar la cultura del envejecimiento activo y saludable. Además, se brindan herramientas y todo acerca de la atención y cuidados que requieren los adultos mayores.</desc>
-	</programme>
-	<programme channel="15178" start="20261224150000 -0300" stop="20261224163000 -0300">
-		<title>El Capitán Malacara</title>
-		<desc>Un capitán mujeriego seduce a una joven y parte a luchar con unos rebeldes, ella oculta su aventura y se casa con otro.</desc>
-	</programme>
-	<programme channel="15178" start="20261224163000 -0300" stop="20261224170000 -0300">
-		<title>Tu cocina</title>
-		<desc>Programas de cocina en los que un profesional orienta sobre la preparación de alimentos sencillos, equilibrados nutritivos y económicos.</desc>
 	</programme>
 	<programme channel="15178" start="20261224170000 -0300" stop="20261224173000 -0300">
 		<title>Once Lab</title>
@@ -2032,17 +2018,6 @@
 	<programme channel="15178" start="20261224190700 -0300" stop="20261224191500 -0300">
 		<title>Sam y Julia</title>
 		<desc>Julia se ha mudado a la misma casa que Sam. Las divertidas aventuras de los dos ratones ayudarán a Julia a integrarse mejor en este entorno diferente, que cada día es un poco más suyo.</desc>
-	</programme>
-	<programme channel="15178" start="20261224191500 -0300" stop="20261224193000 -0300">
-		<title>Edu y Lucy</title>
-		<desc>Mima cuenta la historia de un monstruo de nieve. Al día siguiente Edouard desaparece y los niños ven huellas raras. ¿Será real?</desc>
-	</programme>
-	<programme channel="15178" start="20261224193000 -0300" stop="20261224194500 -0300">
-		<title>Un día en ON</title>
-	</programme>
-	<programme channel="15178" start="20261224194500 -0300" stop="20261224200000 -0300">
-		<title>Un día en ON</title>
-		<desc>Cuando Alan quiere quedarse con todos los regalos, sus amigos buscan darle una lección.</desc>
 	</programme>
 	<programme channel="15178" start="20261224200000 -0300" stop="20261224203000 -0300">
 		<title>31 minutos</title>
@@ -3128,6 +3103,10 @@
 		<title>Malditos polleros</title>
 		<desc>Lleno de ilusiones y en busca de una mejor vida, un grupo de familias viajan a la frontera y logran cruzar a los EE.UU.</desc>
 	</programme>
+	<programme channel="114762" start="20261224030500 -0300" stop="20261224044000 -0300">
+		<title>La oveja negra</title>
+		<desc>Un padre (Fernando Soler) déspota se gana el desprecio de su hijo (Pedro Infante) y provoca la muerte de su esposa (Dalia Iñiguez).</desc>
+	</programme>
 	<programme channel="114762" start="20261224044000 -0300" stop="20261224061000 -0300">
 		<title>Altas horas</title>
 		<desc>Una selección de contenidos cortos y diversos, derivada de los programas diurnos y sazonada con nuevos contenidos propios y contribuciones de estudiantes universitarios.</desc>
@@ -3148,14 +3127,6 @@
 		<title>France 24</title>
 		<desc>Las noticias y otros contenidos en inglés desde Francia.</desc>
 	</programme>
-	<programme channel="114762" start="20261224113000 -0300" stop="20261224120000 -0300">
-		<title>Especiales 14</title>
-		<desc>Repaso de las principales tradiciones navideñas del país, su origen y significado.</desc>
-	</programme>
-	<programme channel="114762" start="20261224120000 -0300" stop="20261224130000 -0300">
-		<title>Nómadas</title>
-		<desc>César, Alonso y Juan comparten su amor por las ferias de pueblo. La música, la panadería y los juegos mecánicos son sus pasiones. Su trabajo los ha alejado de sus hijos, pero les ha dejado la satisfacción de darle felicidad a muchas personas.</desc>
-	</programme>
 	<programme channel="114762" start="20261224130000 -0300" stop="20261224145000 -0300">
 		<title>Rompe el Alba</title>
 		<desc>Inspirada en la vida real de Pedro J. González, un inmigrante mexicano cuya actividad política levantó polémica en 1930.</desc>
@@ -3167,15 +3138,6 @@
 	<programme channel="114762" start="20261224160000 -0300" stop="20261224170000 -0300">
 		<title>México cancha abierta</title>
 		<desc>En el cráter del volcán Teoca, en Xochimilco, cada domingo familias y amigos juegan fútbol uniendo a los pobladores. Con más de 50 años, esta cancha también ha evitado asentamientos irregulares, logrando conservar con éxito este territorio comunal.</desc>
-	</programme>
-	<programme channel="114762" start="20261224170000 -0300" stop="20261224180000 -0300">
-		<title>Salud y deporte</title>
-	</programme>
-	<programme channel="114762" start="20261224180000 -0300" stop="20261224190000 -0300">
-		<title>Imaginaria. Épica de la cultura mexicana</title>
-	</programme>
-	<programme channel="114762" start="20261224190000 -0300" stop="20261224195500 -0300">
-		<title>Encuadre iberoamericano</title>
 	</programme>
 	<programme channel="114762" start="20261224195500 -0300" stop="20261224205500 -0300">
 		<title>Quienes hacen nuestro cine</title>
@@ -3690,10 +3652,6 @@
 	<programme channel="16374" start="20261224180000 -0300" stop="20261224190000 -0300">
 		<title>The Will Cain Show</title>
 		<desc>Featuring Cain's signature podcast style and thoughtful perspective through conversations with newsmakers across politics, culture and sports.</desc>
-	</programme>
-	<programme channel="16374" start="20261224190000 -0300" stop="20261224200000 -0300">
-		<title>All American Christmas Tree Lighting</title>
-		<desc>"The Five" co-hosts Greg Gutfeld, Dana Perino, Judge Jeanine Pirro, Jessica Tarlov, Harold Ford Jr. and Jesse Watters light the tree on FOX Square outside the New York City headquarters.</desc>
 	</programme>
 	<programme channel="16374" start="20261224200000 -0300" stop="20261224210000 -0300">
 		<title>Special Report With Bret Baier</title>
@@ -4411,6 +4369,9 @@
 		<title>Un posto al sole</title>
 		<desc>Los sucesos del palacio Palladini, donde vecinos, amigos, enemigos y amantes llevan una vida interesante.</desc>
 	</programme>
+	<programme channel="75785" start="20261223220000 -0300" stop="20261224003000 -0300">
+		<title>Doc Celebration Show</title>
+	</programme>
 	<programme channel="75785" start="20261224020000 -0300" stop="20261224030000 -0300">
 		<title>Rai News</title>
 		<desc>Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo.</desc>
@@ -4454,9 +4415,6 @@
 		<title>Tg Sport</title>
 		<desc>Lo último de las noticias del mundo del deportivo.</desc>
 	</programme>
-	<programme channel="75785" start="20261224094500 -0300" stop="20261224113000 -0300">
-		<title>Lato A. La storia della più grande casa discografica italiana</title>
-	</programme>
 	<programme channel="75785" start="20261224113000 -0300" stop="20261224123000 -0300">
 		<title>Paparazzi!</title>
 		<desc>Los dos presentadores narran con alegría, y en inglés, los principales acontecimientos que tienen lugar en Italia. La noticia se presenta con un corte accesible incluso para los que menos conocen el país.</desc>
@@ -4464,9 +4422,6 @@
 	<programme channel="75785" start="20261224123000 -0300" stop="20261224124500 -0300">
 		<title>Tg1</title>
 		<desc>TG1, experto en la información y las noticias, es el noticiero más visto de la televisión italiana.</desc>
-	</programme>
-	<programme channel="75785" start="20261224124500 -0300" stop="20261224144500 -0300">
-		<title>Zecchino d'Oro: La magia della Vigilia</title>
 	</programme>
 	<programme channel="75785" start="20261224144500 -0300" stop="20261224160000 -0300">
 		<title>L'eredità</title>
@@ -4479,10 +4434,6 @@
 	<programme channel="75785" start="20261224163000 -0300" stop="20261224174500 -0300">
 		<title>Affari tuoi</title>
 		<desc>El famoso juego en el que los participantes compiten contra el banco.</desc>
-	</programme>
-	<programme channel="75785" start="20261224174500 -0300" stop="20261224194500 -0300">
-		<title>Misa de Gallo</title>
-		<desc>La tradicional Misa de Gallo oficiada por el Papa León XIV desde la Basílica de San Pedro en la Ciudad del Vaticano, un momento para celebrar el nacimiento del Niño Jesús.</desc>
 	</programme>
 	<programme channel="75785" start="20261224194500 -0300" stop="20261224210000 -0300">
 		<title>Nella memoria di Giovanni Paolo II</title>
@@ -6470,69 +6421,69 @@
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Ed conoce a los hamer, unos ganaderos etíopes que deben saltar una fila de toros para ser considerados hombres. Ed también debe controlar a estos enormes animales y saltar sobre ellos. Es realmente peligroso, sin exagerar.</desc>
 	</programme>
-	<programme channel="25788" start="20261225184600 -0300" stop="20261225193600 -0300">
+	<programme channel="25788" start="20261225184600 -0300" stop="20261225193800 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Ed soporta la ceremonia de las hormigas bala, lo más doloroso después del parto. Lo acompañan en estas 24 horas de agonía unos jóvenes brasileños, que lo hacen 20 veces para convertirse en hombres.</desc>
 	</programme>
-	<programme channel="25788" start="20261225193600 -0300" stop="20261225202700 -0300">
+	<programme channel="25788" start="20261225193800 -0300" stop="20261225203000 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Ed conoce a los hadzabes de Tanzania, quienes viven en equilibrio con su entorno. Recolectan miel de las abejas más agresivas del mundo, un rito de iniciación con una picadura peligrosa.</desc>
 	</programme>
-	<programme channel="25788" start="20261225202700 -0300" stop="20261225211800 -0300">
+	<programme channel="25788" start="20261225203000 -0300" stop="20261225212200 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Ed debe luchar contra los gigantes herederos de Genghis Khan para convertirse en hombre. Participa en el festival anual de iniciación, el Naadam.</desc>
 	</programme>
-	<programme channel="25788" start="20261225211800 -0300" stop="20261225220700 -0300">
+	<programme channel="25788" start="20261225212200 -0300" stop="20261225221100 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Ed viaja a la selva tropical ecuatoriana para conocer a los huaoranis, cazar monos y cocodrilos, fabricar dardos envenenados y descubrir cómo es la vida sin números mayores que el cinco.</desc>
 	</programme>
-	<programme channel="25788" start="20261225220700 -0300" stop="20261225225900 -0300">
+	<programme channel="25788" start="20261225221100 -0300" stop="20261225230300 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Para la mayoría de la gente, dominar el kung fu Shaolin lleva años. Ed solo tiene unos pocos días para aprender a controlar su Qi, o fuerza vital, antes de enfrentarse a un maestro de artes marciales.</desc>
 	</programme>
-	<programme channel="25788" start="20261225225900 -0300" stop="20261225235000 -0300">
+	<programme channel="25788" start="20261225230300 -0300" stop="20261225235600 -0300">
 		<title>Mexicánicos, la carrera Panamericana</title>
 		<desc>La historia y conmemoración de los 70 años de la Carrera Panamericana. Cuenta con la participación de Fercho Urquiza, Zaki Díaz y Xavier Lamadrid, copiloto de Martín Vaca en la Carrera Panamericana de 2017.</desc>
 	</programme>
-	<programme channel="25788" start="20261225235000 -0300" stop="20261226004100 -0300">
+	<programme channel="25788" start="20261225235600 -0300" stop="20261226004800 -0300">
 		<title>Mexicánicos</title>
 		<desc>El cantante Edén Muñoz confía en Martín Vaca para restaurar su Vocho, el primer carro que compró y que guarda un valor sentimental único. Mientras tanto, los Mexicanicos enfrentan un doble desafío para la Expo Funeraria.</desc>
 	</programme>
-	<programme channel="25788" start="20261226004100 -0300" stop="20261226013300 -0300">
+	<programme channel="25788" start="20261226004800 -0300" stop="20261226013900 -0300">
 		<title>Semana Navidad a la mexicanicos</title>
 	</programme>
-	<programme channel="25788" start="20261226013300 -0300" stop="20261226022400 -0300">
+	<programme channel="25788" start="20261226013900 -0300" stop="20261226023100 -0300">
 		<title>Mexicánicos</title>
 		<desc>Voz de Mando es un grupo regional norteño con raíces en Sinaloa, baja California. Los hermanos Jorge y Miguel, líderes del grupo, acuñan un sueño de la infancia: tener en su colección la réplica del auto fantástico de la serie televisiva.</desc>
 	</programme>
-	<programme channel="25788" start="20261226022400 -0300" stop="20261226031400 -0300">
+	<programme channel="25788" start="20261226023100 -0300" stop="20261226032300 -0300">
 		<title>Mexicánicos</title>
 		<desc>Martín Vaca recibe a José Eduardo Derbez, quien quiere transformar su querido Jeep. Aunque lo usa a diario en la Ciudad de México, lo considera algo aburrido y pide a los Mexicánicos una personalización inspirada en su estilo más excéntrico y gótico.</desc>
 	</programme>
-	<programme channel="25788" start="20261226031400 -0300" stop="20261226040400 -0300">
+	<programme channel="25788" start="20261226032300 -0300" stop="20261226041300 -0300">
 		<title>Mexicánicos celebridades</title>
 		<desc>Martín viaja a Los Ángeles y visita la casa de Omar Chaparro, un comediante apasionado del mundo del automóvil. Juntos planean remodelar la bicicleta que siempre soñó Omar. El equipo reconstruye un Chevrolet de 1953.</desc>
 	</programme>
-	<programme channel="25788" start="20261226040400 -0300" stop="20261226045100 -0300">
+	<programme channel="25788" start="20261226041300 -0300" stop="20261226045900 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Ed viaja a la selva tropical ecuatoriana para conocer a los huaoranis, cazar monos y cocodrilos, fabricar dardos envenenados y descubrir cómo es la vida sin números mayores que el cinco.</desc>
 	</programme>
-	<programme channel="25788" start="20261226045100 -0300" stop="20261226053900 -0300">
+	<programme channel="25788" start="20261226045900 -0300" stop="20261226054800 -0300">
 		<title>Ed Stafford: Rituales del mundo</title>
 		<desc>Para la mayoría de la gente, dominar el kung fu Shaolin lleva años. Ed solo tiene unos pocos días para aprender a controlar su Qi, o fuerza vital, antes de enfrentarse a un maestro de artes marciales.</desc>
 	</programme>
-	<programme channel="25788" start="20261226053900 -0300" stop="20261226062600 -0300">
+	<programme channel="25788" start="20261226054800 -0300" stop="20261226063500 -0300">
 		<title>Mexicánicos, la carrera Panamericana</title>
 		<desc>La historia y conmemoración de los 70 años de la Carrera Panamericana. Cuenta con la participación de Fercho Urquiza, Zaki Díaz y Xavier Lamadrid, copiloto de Martín Vaca en la Carrera Panamericana de 2017.</desc>
 	</programme>
-	<programme channel="25788" start="20261226062600 -0300" stop="20261226071400 -0300">
+	<programme channel="25788" start="20261226063500 -0300" stop="20261226072300 -0300">
 		<title>Mexicánicos</title>
 		<desc>El cantante Edén Muñoz confía en Martín Vaca para restaurar su Vocho, el primer carro que compró y que guarda un valor sentimental único. Mientras tanto, los Mexicanicos enfrentan un doble desafío para la Expo Funeraria.</desc>
 	</programme>
-	<programme channel="25788" start="20261226071400 -0300" stop="20261226080200 -0300">
+	<programme channel="25788" start="20261226072300 -0300" stop="20261226081100 -0300">
 		<title>Semana Navidad a la mexicanicos</title>
 	</programme>
-	<programme channel="25788" start="20261226080200 -0300" stop="20261226090000 -0300">
+	<programme channel="25788" start="20261226081100 -0300" stop="20261226090000 -0300">
 		<title>Mexicánicos</title>
 		<desc>Voz de Mando es un grupo regional norteño con raíces en Sinaloa, baja California. Los hermanos Jorge y Miguel, líderes del grupo, acuñan un sueño de la infancia: tener en su colección la réplica del auto fantástico de la serie televisiva.</desc>
 	</programme>
@@ -7028,27 +6979,27 @@
 		<title>Pesadilla en la cocina de Ramsay</title>
 		<desc>Gordon Ramsay ayuda al propietario de Blakes Place, un pequeño restaurante.</desc>
 	</programme>
-	<programme channel="59582" start="20261225160600 -0300" stop="20261225165700 -0300">
+	<programme channel="59582" start="20261225160600 -0300" stop="20261225165600 -0300">
 		<title>Competencia de galletas de Navidad</title>
 		<desc>Ree Drummond y Eddie Jackson se divierten al pedirles a cinco alegres cocineros de galletas que creen tiras cómicas navideñas comestibles. Luego, deben realizar galletas gigantes decoradas e incorporar pequeños ingredientes extra.</desc>
 	</programme>
-	<programme channel="59582" start="20261225165700 -0300" stop="20261225174600 -0300">
+	<programme channel="59582" start="20261225165600 -0300" stop="20261225174600 -0300">
 		<title>100 cocineros</title>
 		<desc>Quince cocineros compiten, y el presentador Terry Crews comienza con un desafío por equipos. Los concursantes se enfrentan en una noche de tacos y preparan su mejor plato con queso para los jueces Alex Guarnaschelli y Nick DiGiovanni.</desc>
 	</programme>
-	<programme channel="59582" start="20261225174600 -0300" stop="20261225183500 -0300">
+	<programme channel="59582" start="20261225174600 -0300" stop="20261225183600 -0300">
 		<title>100 cocineros</title>
 		<desc>El presentador Terry Crews invita a los 14 cocineros restantes a competir en tres desafíos. Una batalla de cenas de lujo, un duelo de pizzas y un desafío de equipo con comida compartida veraniega.</desc>
 	</programme>
-	<programme channel="59582" start="20261225183500 -0300" stop="20261225192200 -0300">
+	<programme channel="59582" start="20261225183600 -0300" stop="20261225192300 -0300">
 		<title>Crímenes de las chicas pesadas</title>
 		<desc>Tina Stewart y Shanterrica Madden no podrían ser más diferentes. Las compañeras de cuarto de la universidad canalizan a su chica mala interna, con la esperanza de superar a la otra. Las cosas se salen de control y solo queda una chica en pie.</desc>
 	</programme>
-	<programme channel="59582" start="20261225192200 -0300" stop="20261225201000 -0300">
+	<programme channel="59582" start="20261225192300 -0300" stop="20261225201100 -0300">
 		<title>Crímenes de las chicas pesadas</title>
 		<desc>Cheyenne Clough, una mamá adolescente, superó los dramas y los celos de la escuela secundaria. Ella se muda con dos chicas y sus novios. Pero después de que Cheyenne consigue su propio novio, la desconfianza conduce a la muerte.</desc>
 	</programme>
-	<programme channel="59582" start="20261225201000 -0300" stop="20261225205700 -0300">
+	<programme channel="59582" start="20261225201100 -0300" stop="20261225205700 -0300">
 		<title>Rescata mi restaurante</title>
 		<desc>El chef Robert Irvine viene al rescate de Foxfire Grill, en Alexandria, Virginia, donde los propietarios, Terri y Jackie, simplemente no pueden entender por qué no producen ganancias.</desc>
 	</programme>
@@ -7062,49 +7013,49 @@
 	<programme channel="59582" start="20261225224400 -0300" stop="20261225233500 -0300">
 		<title>Pesadilla en la cocina: México</title>
 	</programme>
-	<programme channel="59582" start="20261225233500 -0300" stop="20261226002700 -0300">
+	<programme channel="59582" start="20261225233500 -0300" stop="20261226002600 -0300">
 		<title>Pesadilla en la cocina: México</title>
 		<desc>El Chef Benito visita La Furia, una taquería al borde de la quiebra, donde las peleas entre sus dueños, la falta de liderazgo y los problemas en la cocina amenazan el negocio. ¿Logrará ayudarlos?</desc>
 	</programme>
-	<programme channel="59582" start="20261226002700 -0300" stop="20261226011800 -0300">
+	<programme channel="59582" start="20261226002600 -0300" stop="20261226011700 -0300">
 		<title>Pesadilla en la cocina: México</title>
-		<desc>Javier, dueño de La Farfalla, quiere hacerlo todo, pero el caos y las largas esperas ponen en riesgo su negocio y su vida familiar. Benito llega para poner orden. ¿Logrará Javier soltar el control y hacer despegar su restaurante?</desc>
+		<desc>Don Totopo apostó por los chilaquiles rellenos para salvar el negocio, pero César, su dueño, se niega a reconocer los problemas. Benito llega para poner orden. ¿Logrará César dejar atrás su terquedad y rescatar su sueño?</desc>
 	</programme>
-	<programme channel="59582" start="20261226011800 -0300" stop="20261226020800 -0300">
+	<programme channel="59582" start="20261226011700 -0300" stop="20261226020700 -0300">
 		<title>Pesadilla en la cocina: México</title>
-		<desc>Javier, dueño de La Farfalla, quiere hacerlo todo, pero el caos y las largas esperas ponen en riesgo su negocio y su vida familiar. Benito llega para poner orden. ¿Logrará Javier soltar el control y hacer despegar su restaurante?</desc>
+		<desc>Don Totopo apostó por los chilaquiles rellenos para salvar el negocio, pero César, su dueño, se niega a reconocer los problemas. Benito llega para poner orden. ¿Logrará César dejar atrás su terquedad y rescatar su sueño?</desc>
 	</programme>
-	<programme channel="59582" start="20261226020800 -0300" stop="20261226025900 -0300">
+	<programme channel="59582" start="20261226020700 -0300" stop="20261226025800 -0300">
 		<title>Pesadilla en la cocina: México</title>
 		<desc>La Ramona está al borde del caos. Los problemas de higiene, desorganización y la falta de liderazgo amenazan su futuro. Benito llega para poner orden y hacer que el equipo tome las riendas. ¿Lograrán salvar el restaurante antes de que sea demasiado tarde?</desc>
 	</programme>
-	<programme channel="59582" start="20261226025900 -0300" stop="20261226035300 -0300">
+	<programme channel="59582" start="20261226025800 -0300" stop="20261226035200 -0300">
 		<title>Pesadilla en la cocina: México</title>
 	</programme>
-	<programme channel="59582" start="20261226035300 -0300" stop="20261226043900 -0300">
+	<programme channel="59582" start="20261226035200 -0300" stop="20261226043900 -0300">
 		<title>Pesadilla en la cocina de Ramsay</title>
 		<desc>Gordon Ramsay visita "3 Southern Girls", un restaurante de cocina sureña que cerró por una tragedia familiar y ahora busca recuperarse.</desc>
 	</programme>
-	<programme channel="59582" start="20261226043900 -0300" stop="20261226052800 -0300">
+	<programme channel="59582" start="20261226043900 -0300" stop="20261226052700 -0300">
 		<title>Pesadilla en la cocina: México</title>
 	</programme>
-	<programme channel="59582" start="20261226052800 -0300" stop="20261226061700 -0300">
+	<programme channel="59582" start="20261226052700 -0300" stop="20261226061600 -0300">
 		<title>Pesadilla en la cocina: México</title>
 		<desc>El Chef Benito visita La Furia, una taquería al borde de la quiebra, donde las peleas entre sus dueños, la falta de liderazgo y los problemas en la cocina amenazan el negocio. ¿Logrará ayudarlos?</desc>
 	</programme>
-	<programme channel="59582" start="20261226061700 -0300" stop="20261226070200 -0300">
+	<programme channel="59582" start="20261226061600 -0300" stop="20261226070100 -0300">
 		<title>Pesadilla en la cocina: México</title>
-		<desc>Javier, dueño de La Farfalla, quiere hacerlo todo, pero el caos y las largas esperas ponen en riesgo su negocio y su vida familiar. Benito llega para poner orden. ¿Logrará Javier soltar el control y hacer despegar su restaurante?</desc>
+		<desc>Don Totopo apostó por los chilaquiles rellenos para salvar el negocio, pero César, su dueño, se niega a reconocer los problemas. Benito llega para poner orden. ¿Logrará César dejar atrás su terquedad y rescatar su sueño?</desc>
 	</programme>
-	<programme channel="59582" start="20261226070200 -0300" stop="20261226075000 -0300">
+	<programme channel="59582" start="20261226070100 -0300" stop="20261226074900 -0300">
 		<title>Pesadilla en la cocina: México</title>
-		<desc>Javier, dueño de La Farfalla, quiere hacerlo todo, pero el caos y las largas esperas ponen en riesgo su negocio y su vida familiar. Benito llega para poner orden. ¿Logrará Javier soltar el control y hacer despegar su restaurante?</desc>
+		<desc>Don Totopo apostó por los chilaquiles rellenos para salvar el negocio, pero César, su dueño, se niega a reconocer los problemas. Benito llega para poner orden. ¿Logrará César dejar atrás su terquedad y rescatar su sueño?</desc>
 	</programme>
-	<programme channel="59582" start="20261226075000 -0300" stop="20261226083800 -0300">
+	<programme channel="59582" start="20261226074900 -0300" stop="20261226083700 -0300">
 		<title>Pesadilla en la cocina: México</title>
 		<desc>La Ramona está al borde del caos. Los problemas de higiene, desorganización y la falta de liderazgo amenazan su futuro. Benito llega para poner orden y hacer que el equipo tome las riendas. ¿Lograrán salvar el restaurante antes de que sea demasiado tarde?</desc>
 	</programme>
-	<programme channel="59582" start="20261226083800 -0300" stop="20261226090000 -0300">
+	<programme channel="59582" start="20261226083700 -0300" stop="20261226090000 -0300">
 		<title>Primos al rescate: cocinas asombrosas</title>
 		<desc>Un chef quiere que la cocina se su hogar sea más eficiente.</desc>
 	</programme>
@@ -7520,27 +7471,27 @@
 		<title>Mi casa en los suburbios</title>
 		<desc>Una pareja está lista para cambiar su apartamento por una casa con mucho terreno para disfrutar con su perro. Davina y Kristin tienen la tarea de encontrar una casa antigua con carácter y ofrecer la combinación adecuada de actualizaciones modernas.</desc>
 	</programme>
-	<programme channel="111055" start="20261226060000 -0300" stop="20261226062100 -0300">
+	<programme channel="111055" start="20261226060000 -0300" stop="20261226062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una pareja aficionada a las actividades al aire libre busca una vivienda en Durango, Colorado, con la intención de huir del calor de Phoenix. La pareja desea una casa con vistas a las montañas que, a la vez, esté cerca de restaurantes y tiendas.</desc>
 	</programme>
-	<programme channel="111055" start="20261226062100 -0300" stop="20261226064400 -0300">
+	<programme channel="111055" start="20261226062200 -0300" stop="20261226064500 -0300">
 		<title>La mejor inversión</title>
 		<desc>Renovación de una gran sala costera en Annapolis, conocida por su rica historia, la navegación de recreo y las vistas de la bahía de Chesapeake.</desc>
 	</programme>
-	<programme channel="111055" start="20261226064400 -0300" stop="20261226070400 -0300">
+	<programme channel="111055" start="20261226064500 -0300" stop="20261226070500 -0300">
 		<title>Carpas hawaianas</title>
 		<desc>Una joven pareja diseña una yurta, una tienda de campaña, de estructura modular. Se esfuerzan porque cada pieza tenga un toque único.</desc>
 	</programme>
-	<programme channel="111055" start="20261226070400 -0300" stop="20261226074900 -0300">
+	<programme channel="111055" start="20261226070500 -0300" stop="20261226075100 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una familia de cinco miembros de Nueva Jersey busca una escapada a orillas de un lago en las montañas Pocono de Pensilvania. Quieren una propiedad en la que puedan poner su sello personal.</desc>
 	</programme>
-	<programme channel="111055" start="20261226074900 -0300" stop="20261226083200 -0300">
+	<programme channel="111055" start="20261226075100 -0300" stop="20261226083600 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Los diseñadores deben crear un salón de fiestas que rinda un homenaje a las épocas de Hollywood.</desc>
 	</programme>
-	<programme channel="111055" start="20261226083200 -0300" stop="20261226091700 -0300">
+	<programme channel="111055" start="20261226083600 -0300" stop="20261226091800 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Un pabellón de cristal; una casa se asemeja a un cristal de hielo; una casa da nueva vida a un viejo ferrocarril; una casa francesa se ve como el chocolate, pero es de hormigón; un rancho remoto en Idaho.</desc>
 	</programme>
@@ -7744,253 +7695,298 @@
 		<title>All American</title>
 		<desc>Un viaje de novios no sale según lo planeado. Coop se la juega y Jordan y Layla tienen noticias del lugar donde se celebrará su boda.</desc>
 	</programme>
-	<programme channel="16213" start="20261224090000 -0300" stop="20261224111900 -0300">
+	<programme channel="16213" start="20261224090000 -0300" stop="20261224093400 -0300">
 		<title>Cobra Kai</title>
 		<desc>La imagen pública de Daniel afecta sus ventas, lo que conduce a una oferta de adquisición. Johnny intenta recaudar dinero para la cirugía de Miguel.</desc>
 	</programme>
-	<programme channel="16213" start="20261224111900 -0300" stop="20261224124800 -0300">
-		<title>Hotel Transylvania: Transformania</title>
-		<desc>El nuevo y misterioso invento de Van Helsing transforma a Drac y sus amigos en humanos, y a Johnny en un monstruo. Con sus nuevos cuerpos, Drac y la manada deben encontrar la manera de revertirlo antes de que se vuelva permanente.</desc>
-	</programme>
-	<programme channel="16213" start="20261224124800 -0300" stop="20261224130800 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Howard decide asistir a la clase de Sheldon. Por otro lado, Amy se aprovecha de la tensión entre Penny y Bernadette.</desc>
-	</programme>
-	<programme channel="16213" start="20261224130800 -0300" stop="20261224132900 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Wolowitz está muy nervioso por tener que lanzar la primera bola en un partido de béisbol. Por otro lado, Penny y Leonard intentan probar que Sheldon está equivocado.</desc>
-	</programme>
-	<programme channel="16213" start="20261224132900 -0300" stop="20261224135000 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>La nueva novia de Raj se muestra distante con Penny. Por otro lado, los chicos consideran la posibilidad de hacerse socios de Stuart y ser dueños de la tienda de cómics.</desc>
-	</programme>
-	<programme channel="16213" start="20261224135000 -0300" stop="20261224140900 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Los muchachos se reúnen para inventar algo asombroso, pero no logran concentrarse. Por otro lado, las chicas viajan a Las Vegas, pero Penny debe estudiar y no tiene tiempo para divertirse.</desc>
-	</programme>
-	<programme channel="16213" start="20261224140900 -0300" stop="20261224143300 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Sheldon y Raj intentan simular una expedición para investigar materia oscura. Por otro lado, Penny y Leonard pelean por dinero y deciden recurrir a Bernadette y Howard en busca de consejos.</desc>
-	</programme>
-	<programme channel="16213" start="20261224143300 -0300" stop="20261224145500 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Los chicos intentan ayudar a Penny con el dilema que le surge en el trabajo. Por otro lado, Bernadette y Amy hablan sobre sexualidad y mujeres científicas.</desc>
-	</programme>
-	<programme channel="16213" start="20261224145500 -0300" stop="20261224151800 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Jake descubre un sitio de Internet dedicado a desenmascarar las artimañas de Charlie con las mujeres. Charlie no puede creerlo.</desc>
-	</programme>
-	<programme channel="16213" start="20261224151800 -0300" stop="20261224153900 -0300">
-		<title>Two and a Half Men</title>
-		<desc>La poca agraciada amiga escolar de Alan regresa como una mujer preciosa y los hermanos inmediatamente compiten por sus atenciones.</desc>
-	</programme>
-	<programme channel="16213" start="20261224153900 -0300" stop="20261224160200 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Cuando la casa de Judith resulta dañada por un terremoto, Alan la invita a quedarse con él en la casa de Charlie.</desc>
-	</programme>
-	<programme channel="16213" start="20261224160200 -0300" stop="20261224162500 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Luego de que Evelyn sacudiera la confianza de Jake al menospreciar su alta calificación en una prueba, Alan decide sacarla de sus vidas.</desc>
-	</programme>
-	<programme channel="16213" start="20261224162500 -0300" stop="20261224164900 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Charlie intenta distraer a Alan de su próxima intervención quirúrgica planeando un viaje a Las Vegas.</desc>
-	</programme>
-	<programme channel="16213" start="20261224164900 -0300" stop="20261224171000 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Judith deja a Jake con Alan y Charlie para irse a Hawái por una semana, y los chicos descubren que cuidar diariamente a Jake es muy diferente a las visitas de fin de semana.</desc>
-	</programme>
-	<programme channel="16213" start="20261224171000 -0300" stop="20261224174400 -0300">
+	<programme channel="16213" start="20261224093400 -0300" stop="20261224101500 -0300">
 		<title>Cobra Kai</title>
-		<desc>Daniel intenta ayudar a un nuevo estudiante a aprender, Miguel establece una conexión y Johnny intenta reparar una relación. La tensión entre los dos dojos llega a un punto de ruptura.</desc>
+		<desc>En Okinawa, Japón, Daniel pasa tiempo con una vieja amiga y un viejo enemigo que tiene mucho que enseñarle. La rivalidad del dojo llega a un punto crítico.</desc>
 	</programme>
-	<programme channel="16213" start="20261224174400 -0300" stop="20261224192200 -0300">
-		<title>Cómo entrenar a tu dragón</title>
-		<desc>Un pequeño vikingo que aspira a cazar dragones se convierte en el amigo de un pequeño dragón, y aprende una gran lección de vida: no todo es lo que parece.</desc>
-	</programme>
-	<programme channel="16213" start="20261224192200 -0300" stop="20261224210400 -0300">
-		<title>Cómo entrenar a tu dragón 2</title>
-		<desc>Han pasado cinco aos desde que Hipo y Thoothless unieron con éxito dragones y vikingos en la isla de Berk.</desc>
-	</programme>
-	<programme channel="16213" start="20261224210400 -0300" stop="20261224230300 -0300">
-		<title>How to Train Your Dragon: The Hidden World</title>
-		<desc>Hipo descubre que Chimuelo no es la única Furia Nocturna y debe buscar el Mundo Oculto, una utopía secreta para descubrir finalmente sus destinos como dragón y jinete.</desc>
-	</programme>
-	<programme channel="16213" start="20261224230300 -0300" stop="20261225010000 -0300">
-		<title>Puss in Boots: The Last Wish</title>
-		<desc>El Gato con Botas descubre que, debido a su pasión por la aventura, ha gastado ya 8 de sus 9 vidas. Por tanto, emprende un peligroso viaje en busca del legendario Último Deseo para solicitar que le restauren las vidas que ya perdió.</desc>
-	</programme>
-	<programme channel="16213" start="20261225010000 -0300" stop="20261225030900 -0300">
-		<title>The 40 Year-Old Virgin</title>
-		<desc>Tres compañeros de trabajo emprenden una misión de ayuda para que un nuevo amigo pierda la virginidad.</desc>
-	</programme>
-	<programme channel="16213" start="20261225030900 -0300" stop="20261225033100 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Howard decide asistir a la clase de Sheldon. Por otro lado, Amy se aprovecha de la tensión entre Penny y Bernadette.</desc>
-	</programme>
-	<programme channel="16213" start="20261225033100 -0300" stop="20261225035200 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Wolowitz está muy nervioso por tener que lanzar la primera bola en un partido de béisbol. Por otro lado, Penny y Leonard intentan probar que Sheldon está equivocado.</desc>
-	</programme>
-	<programme channel="16213" start="20261225035200 -0300" stop="20261225041000 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>La nueva novia de Raj se muestra distante con Penny. Por otro lado, los chicos consideran la posibilidad de hacerse socios de Stuart y ser dueños de la tienda de cómics.</desc>
-	</programme>
-	<programme channel="16213" start="20261225041000 -0300" stop="20261225043100 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Los muchachos se reúnen para inventar algo asombroso, pero no logran concentrarse. Por otro lado, las chicas viajan a Las Vegas, pero Penny debe estudiar y no tiene tiempo para divertirse.</desc>
-	</programme>
-	<programme channel="16213" start="20261225043100 -0300" stop="20261225045400 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Sheldon y Raj intentan simular una expedición para investigar materia oscura. Por otro lado, Penny y Leonard pelean por dinero y deciden recurrir a Bernadette y Howard en busca de consejos.</desc>
-	</programme>
-	<programme channel="16213" start="20261225045400 -0300" stop="20261225051400 -0300">
-		<title>The Big Bang Theory</title>
-		<desc>Los chicos intentan ayudar a Penny con el dilema que le surge en el trabajo. Por otro lado, Bernadette y Amy hablan sobre sexualidad y mujeres científicas.</desc>
-	</programme>
-	<programme channel="16213" start="20261225051400 -0300" stop="20261225053600 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Jake descubre un sitio de Internet dedicado a desenmascarar las artimañas de Charlie con las mujeres. Charlie no puede creerlo.</desc>
-	</programme>
-	<programme channel="16213" start="20261225053600 -0300" stop="20261225055900 -0300">
-		<title>Two and a Half Men</title>
-		<desc>La poca agraciada amiga escolar de Alan regresa como una mujer preciosa y los hermanos inmediatamente compiten por sus atenciones.</desc>
-	</programme>
-	<programme channel="16213" start="20261225055900 -0300" stop="20261225062200 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Cuando la casa de Judith resulta dañada por un terremoto, Alan la invita a quedarse con él en la casa de Charlie.</desc>
-	</programme>
-	<programme channel="16213" start="20261225062200 -0300" stop="20261225064400 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Luego de que Evelyn sacudiera la confianza de Jake al menospreciar su alta calificación en una prueba, Alan decide sacarla de sus vidas.</desc>
-	</programme>
-	<programme channel="16213" start="20261225064400 -0300" stop="20261225070500 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Charlie intenta distraer a Alan de su próxima intervención quirúrgica planeando un viaje a Las Vegas.</desc>
-	</programme>
-	<programme channel="16213" start="20261225070500 -0300" stop="20261225072800 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Judith deja a Jake con Alan y Charlie para irse a Hawái por una semana, y los chicos descubren que cuidar diariamente a Jake es muy diferente a las visitas de fin de semana.</desc>
-	</programme>
-	<programme channel="16213" start="20261225072800 -0300" stop="20261225090000 -0300">
-		<title>All American</title>
-		<desc>El Día del Draft está cerca. Olivia presenta su libro a su familia. Jordan se estresa al elegir a su padrino y el futuro de Asher es incierto.</desc>
-	</programme>
-	<programme channel="16213" start="20261225090000 -0300" stop="20261225101700 -0300">
+	<programme channel="16213" start="20261224101500 -0300" stop="20261224104800 -0300">
 		<title>Cobra Kai</title>
 		<desc>Miguel ayuda a Johnny a formular el mensaje perfecto en las redes sociales. Kreese busca nuevos reclutas, mientras que Daniel y Amanda intentan acabar con Cobra Kai.</desc>
 	</programme>
-	<programme channel="16213" start="20261225101700 -0300" stop="20261225103800 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Charlie no hace caso al consejo médico de Alan y va a consultarse con una hermosa doctora después de que se lastima su espalda teniendo relaciones sexuales.</desc>
+	<programme channel="16213" start="20261224104800 -0300" stop="20261224105100 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
-	<programme channel="16213" start="20261225103800 -0300" stop="20261225110100 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Cuando un publicista homosexual invita a Charlie a una fiesta, Charlie hace que Alan lo acompañe como su pareja.</desc>
+	<programme channel="16213" start="20261224105100 -0300" stop="20261224122400 -0300">
+		<title>Hotel Transilvania 4: Transformanía</title>
+		<desc>El nuevo y misterioso invento de Van Helsing transforma a Drac y sus amigos en humanos, y a Johnny en un monstruo. Con sus nuevos cuerpos, Drac y la manada deben encontrar la manera de revertirlo antes de que se vuelva permanente.</desc>
 	</programme>
-	<programme channel="16213" start="20261225110100 -0300" stop="20261225112400 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Alan invita a una cita a una hermosa exnovia de Charlie. Pero, durante el encuentro, Alan está atormentado con pensamientos de ella junto a Charlie.</desc>
+	<programme channel="16213" start="20261224122400 -0300" stop="20261224124600 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Howard decide asistir a la clase de Sheldon. Por otro lado, Amy se aprovecha de la tensión entre Penny y Bernadette.</desc>
 	</programme>
-	<programme channel="16213" start="20261225112400 -0300" stop="20261225114700 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Cuando Charlie y Alan muestran sus frustraciones personales, Rose intenta ayudar a los hermanos a resolver sus emociones.</desc>
+	<programme channel="16213" start="20261224124600 -0300" stop="20261224130800 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Wolowitz está muy nervioso por tener que lanzar la primera bola en un partido de béisbol. Por otro lado, Penny y Leonard intentan probar que Sheldon está equivocado.</desc>
 	</programme>
-	<programme channel="16213" start="20261225114700 -0300" stop="20261225120700 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Cuando Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto, ella asiste al funeral con Alan, y se pone furiosa al descubrir que Alan y Harry tenían contacto tras su divorcio.</desc>
+	<programme channel="16213" start="20261224130800 -0300" stop="20261224132900 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>La nueva novia de Raj se muestra distante con Penny. Por otro lado, los chicos consideran la posibilidad de hacerse socios de Stuart y ser dueños de la tienda de cómics.</desc>
 	</programme>
-	<programme channel="16213" start="20261225120700 -0300" stop="20261225123000 -0300">
-		<title>Two and a Half Men</title>
-		<desc>Después de aceptar un préstamo de Evelyn, Alan tiene problemas para salir con ella, su nuevo enamorado y su hija.</desc>
+	<programme channel="16213" start="20261224132900 -0300" stop="20261224135100 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Los muchachos se reúnen para inventar algo asombroso, pero no logran concentrarse. Por otro lado, las chicas viajan a Las Vegas, pero Penny debe estudiar y no tiene tiempo para divertirse.</desc>
 	</programme>
-	<programme channel="16213" start="20261225123000 -0300" stop="20261225130400 -0300">
+	<programme channel="16213" start="20261224135100 -0300" stop="20261224141500 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Sheldon y Raj intentan simular una expedición para investigar materia oscura. Por otro lado, Penny y Leonard pelean por dinero y deciden recurrir a Bernadette y Howard en busca de consejos.</desc>
+	</programme>
+	<programme channel="16213" start="20261224141500 -0300" stop="20261224143600 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Los chicos intentan ayudar a Penny con el dilema que le surge en el trabajo. Por otro lado, Bernadette y Amy hablan sobre sexualidad y mujeres científicas.</desc>
+	</programme>
+	<programme channel="16213" start="20261224143600 -0300" stop="20261224150000 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Jake descubre un sitio de Internet dedicado a desenmascarar las artimañas de Charlie con las mujeres. Charlie no puede creerlo.</desc>
+	</programme>
+	<programme channel="16213" start="20261224150000 -0300" stop="20261224152600 -0300">
+		<title>Two and a Half Men</title>
+		<desc>La poca agraciada amiga escolar de Alan regresa como una mujer preciosa y los hermanos inmediatamente compiten por sus atenciones.</desc>
+	</programme>
+	<programme channel="16213" start="20261224152600 -0300" stop="20261224155000 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Cuando la casa de Judith resulta dañada por un terremoto, Alan la invita a quedarse con él en la casa de Charlie.</desc>
+	</programme>
+	<programme channel="16213" start="20261224155000 -0300" stop="20261224161400 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Luego de que Evelyn sacudiera la confianza de Jake al menospreciar su alta calificación en una prueba, Alan decide sacarla de sus vidas.</desc>
+	</programme>
+	<programme channel="16213" start="20261224161400 -0300" stop="20261224163700 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Charlie intenta distraer a Alan de su próxima intervención quirúrgica planeando un viaje a Las Vegas.</desc>
+	</programme>
+	<programme channel="16213" start="20261224163700 -0300" stop="20261224170100 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Judith deja a Jake con Alan y Charlie para irse a Hawái por una semana, y los chicos descubren que cuidar diariamente a Jake es muy diferente a las visitas de fin de semana.</desc>
+	</programme>
+	<programme channel="16213" start="20261224170100 -0300" stop="20261224173700 -0300">
 		<title>Cobra Kai</title>
-		<desc>Los estudiantes de Daniel reciben una lección sobre cómo superar sus rencores. Johnny pasa un tiempo fuera del dojo y Kreese ejerce su influencia.</desc>
+		<desc>Daniel intenta ayudar a un nuevo estudiante a aprender, Miguel establece una conexión y Johnny intenta reparar una relación. La tensión entre los dos dojos llega a un punto de ruptura.</desc>
 	</programme>
-	<programme channel="16213" start="20261225130400 -0300" stop="20261225144300 -0300">
+	<programme channel="16213" start="20261224173700 -0300" stop="20261224191700 -0300">
 		<title>Cómo entrenar a tu dragón</title>
 		<desc>Un pequeño vikingo que aspira a cazar dragones se convierte en el amigo de un pequeño dragón, y aprende una gran lección de vida: no todo es lo que parece.</desc>
 	</programme>
-	<programme channel="16213" start="20261225144300 -0300" stop="20261225162500 -0300">
+	<programme channel="16213" start="20261224191700 -0300" stop="20261224210500 -0300">
 		<title>Cómo entrenar a tu dragón 2</title>
 		<desc>Han pasado cinco aos desde que Hipo y Thoothless unieron con éxito dragones y vikingos en la isla de Berk.</desc>
 	</programme>
-	<programme channel="16213" start="20261225162500 -0300" stop="20261225181900 -0300">
-		<title>How to Train Your Dragon: The Hidden World</title>
-		<desc>Hipo descubre que Chimuelo no es la única Furia Nocturna y debe buscar el Mundo Oculto, una utopía secreta para descubrir finalmente sus destinos como dragón y jinete.</desc>
+	<programme channel="16213" start="20261224210500 -0300" stop="20261224230200 -0300">
+		<title>Un jefe en pañales</title>
+		<desc>Hay algo que no cuadra con el hermano bebé de Tim, pues es un bebé que viste traje y... ¡habla! Descubre qué aventuras les esperan a ambos.</desc>
 	</programme>
-	<programme channel="16213" start="20261225181900 -0300" stop="20261225201000 -0300">
-		<title>Puss in Boots: The Last Wish</title>
+	<programme channel="16213" start="20261224230200 -0300" stop="20261225010000 -0300">
+		<title>El gato con botas: El último deseo</title>
 		<desc>El Gato con Botas descubre que, debido a su pasión por la aventura, ha gastado ya 8 de sus 9 vidas. Por tanto, emprende un peligroso viaje en busca del legendario Último Deseo para solicitar que le restauren las vidas que ya perdió.</desc>
 	</programme>
-	<programme channel="16213" start="20261225201000 -0300" stop="20261225214400 -0300">
-		<title>Shrek</title>
-		<desc>La princesa Fiona, espera  en un castillo a que su príncipe azul la rescate. En cambio, llega Shrek y un burro parlanchín. Éste es el comienzo del cuento de hadas más peculiar a la fecha.</desc>
+	<programme channel="16213" start="20261225010000 -0300" stop="20261225031600 -0300">
+		<title>Virgen a los 40</title>
+		<desc>Tres compañeros de trabajo emprenden una misión de ayuda para que un nuevo amigo pierda la virginidad.</desc>
 	</programme>
-	<programme channel="16213" start="20261225214400 -0300" stop="20261225232300 -0300">
-		<title>Shrek 2</title>
-		<desc>Shrek ya rescató a la princesa Fiona y se casó con ella. Ahora es tiempo de conocer a los padres. El ogro más famoso tendrá que apelar a su nulo encanto para llevarse bien con el rey, un hueso duro de roer.</desc>
-	</programme>
-	<programme channel="16213" start="20261225232300 -0300" stop="20261226010000 -0300">
-		<title>Shrek tercero</title>
-		<desc>Cuando el Rey Harold enferma, Shrek y la Princesa Fiona descubren que tendrán que dirigir la Tierra Muy Muy Lejana a menos que puedan encontrar al Príncipe Artie, el verdadero heredero, y llevarlo a casa. Desafortunadamente, no tiene interés en ser rey; no obstante, Shrek, Burro y el Gato con Botas planean recuperarlo.</desc>
-	</programme>
-	<programme channel="16213" start="20261226010000 -0300" stop="20261226023700 -0300">
-		<title>Shrek para siempre</title>
-		<desc>Shrek extraña sentirse como un ogro real, por lo que firma un pacto con un embaucador que lo lleva a una retorcida versión alterna de su mundo. Ahora debe salvar a sus amigos, y recuperar a su único y verdadero amor.</desc>
-	</programme>
-	<programme channel="16213" start="20261226023700 -0300" stop="20261226030000 -0300">
+	<programme channel="16213" start="20261225031600 -0300" stop="20261225033800 -0300">
 		<title>The Big Bang Theory</title>
-		<desc>El grupo decide recrear el baile de graduación de la escuela, pero Sheldon se siente presionado a formar parte de tradiciones románticas.</desc>
+		<desc>Howard decide asistir a la clase de Sheldon. Por otro lado, Amy se aprovecha de la tensión entre Penny y Bernadette.</desc>
 	</programme>
-	<programme channel="16213" start="20261226030000 -0300" stop="20261226032200 -0300">
+	<programme channel="16213" start="20261225033800 -0300" stop="20261225035900 -0300">
 		<title>The Big Bang Theory</title>
-		<desc>Sheldon está preocupado porque Leonard debe someterse a cirugía. Por otro lado, Raj descubre que sus padres quieren divorciarse.</desc>
+		<desc>Wolowitz está muy nervioso por tener que lanzar la primera bola en un partido de béisbol. Por otro lado, Penny y Leonard intentan probar que Sheldon está equivocado.</desc>
 	</programme>
-	<programme channel="16213" start="20261226032200 -0300" stop="20261226034200 -0300">
+	<programme channel="16213" start="20261225035900 -0300" stop="20261225041900 -0300">
 		<title>The Big Bang Theory</title>
-		<desc>Sheldon se despide de sus videos sobre banderas. Por otro lado, los chicos repasan la investigación de un profesor fallecido.</desc>
+		<desc>La nueva novia de Raj se muestra distante con Penny. Por otro lado, los chicos consideran la posibilidad de hacerse socios de Stuart y ser dueños de la tienda de cómics.</desc>
 	</programme>
-	<programme channel="16213" start="20261226034200 -0300" stop="20261226040200 -0300">
+	<programme channel="16213" start="20261225041900 -0300" stop="20261225044000 -0300">
 		<title>The Big Bang Theory</title>
-		<desc>Leonard y Wolowitz se enfrentan por una emergencia en el trabajo. Por otro lado, Amy hace una fiesta de Navidad estilo victoriano.</desc>
+		<desc>Los muchachos se reúnen para inventar algo asombroso, pero no logran concentrarse. Por otro lado, las chicas viajan a Las Vegas, pero Penny debe estudiar y no tiene tiempo para divertirse.</desc>
 	</programme>
-	<programme channel="16213" start="20261226040200 -0300" stop="20261226042400 -0300">
+	<programme channel="16213" start="20261225044000 -0300" stop="20261225050300 -0300">
 		<title>The Big Bang Theory</title>
-		<desc>Los chicos acceden a hacer algo que las muchachas quieran, pero Leonard y Sheldon acaban teniendo una pelea.</desc>
+		<desc>Sheldon y Raj intentan simular una expedición para investigar materia oscura. Por otro lado, Penny y Leonard pelean por dinero y deciden recurrir a Bernadette y Howard en busca de consejos.</desc>
 	</programme>
-	<programme channel="16213" start="20261226042400 -0300" stop="20261226044500 -0300">
+	<programme channel="16213" start="20261225050300 -0300" stop="20261225052500 -0300">
 		<title>The Big Bang Theory</title>
-		<desc>Sheldon necesita desafíos para hacer un descubrimiento científico. Por otro lado, Howard inventa un juego sobre Raj.</desc>
+		<desc>Los chicos intentan ayudar a Penny con el dilema que le surge en el trabajo. Por otro lado, Bernadette y Amy hablan sobre sexualidad y mujeres científicas.</desc>
 	</programme>
-	<programme channel="16213" start="20261226044500 -0300" stop="20261226050600 -0300">
+	<programme channel="16213" start="20261225052500 -0300" stop="20261225054800 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Jake descubre un sitio de Internet dedicado a desenmascarar las artimañas de Charlie con las mujeres. Charlie no puede creerlo.</desc>
+	</programme>
+	<programme channel="16213" start="20261225054800 -0300" stop="20261225061100 -0300">
+		<title>Two and a Half Men</title>
+		<desc>La poca agraciada amiga escolar de Alan regresa como una mujer preciosa y los hermanos inmediatamente compiten por sus atenciones.</desc>
+	</programme>
+	<programme channel="16213" start="20261225061100 -0300" stop="20261225063400 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Cuando la casa de Judith resulta dañada por un terremoto, Alan la invita a quedarse con él en la casa de Charlie.</desc>
+	</programme>
+	<programme channel="16213" start="20261225063400 -0300" stop="20261225065700 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Luego de que Evelyn sacudiera la confianza de Jake al menospreciar su alta calificación en una prueba, Alan decide sacarla de sus vidas.</desc>
+	</programme>
+	<programme channel="16213" start="20261225065700 -0300" stop="20261225071900 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Charlie intenta distraer a Alan de su próxima intervención quirúrgica planeando un viaje a Las Vegas.</desc>
+	</programme>
+	<programme channel="16213" start="20261225071900 -0300" stop="20261225074200 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Judith deja a Jake con Alan y Charlie para irse a Hawái por una semana, y los chicos descubren que cuidar diariamente a Jake es muy diferente a las visitas de fin de semana.</desc>
+	</programme>
+	<programme channel="16213" start="20261225074200 -0300" stop="20261225082700 -0300">
+		<title>All American</title>
+		<desc>El Día del Draft está cerca. Olivia presenta su libro a su familia. Jordan se estresa al elegir a su padrino y el futuro de Asher es incierto.</desc>
+	</programme>
+	<programme channel="16213" start="20261225082700 -0300" stop="20261225090000 -0300">
+		<title>Cobra Kai</title>
+		<desc>La imagen pública de Daniel afecta sus ventas, lo que conduce a una oferta de adquisición. Johnny intenta recaudar dinero para la cirugía de Miguel.</desc>
+	</programme>
+	<programme channel="16213" start="20261225090000 -0300" stop="20261225094100 -0300">
+		<title>Cobra Kai</title>
+		<desc>En Okinawa, Japón, Daniel pasa tiempo con una vieja amiga y un viejo enemigo que tiene mucho que enseñarle. La rivalidad del dojo llega a un punto crítico.</desc>
+	</programme>
+	<programme channel="16213" start="20261225094100 -0300" stop="20261225094600 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16213" start="20261225094600 -0300" stop="20261225094700 -0300">
+		<title>TNT Buzz</title>
+	</programme>
+	<programme channel="16213" start="20261225094700 -0300" stop="20261225095300 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16213" start="20261225095300 -0300" stop="20261225095500 -0300">
+		<title>TNT Buzz</title>
+	</programme>
+	<programme channel="16213" start="20261225095500 -0300" stop="20261225095700 -0300">
+		<title>TNT Buzz</title>
+	</programme>
+	<programme channel="16213" start="20261225095700 -0300" stop="20261225102000 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Charlie no hace caso al consejo médico de Alan y va a consultarse con una hermosa doctora después de que se lastima su espalda teniendo relaciones sexuales.</desc>
 	</programme>
-	<programme channel="16213" start="20261226050600 -0300" stop="20261226052900 -0300">
+	<programme channel="16213" start="20261225102000 -0300" stop="20261225104300 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Cuando un publicista homosexual invita a Charlie a una fiesta, Charlie hace que Alan lo acompañe como su pareja.</desc>
 	</programme>
-	<programme channel="16213" start="20261226052900 -0300" stop="20261226055200 -0300">
+	<programme channel="16213" start="20261225104300 -0300" stop="20261225110700 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Alan invita a una cita a una hermosa exnovia de Charlie. Pero, durante el encuentro, Alan está atormentado con pensamientos de ella junto a Charlie.</desc>
 	</programme>
-	<programme channel="16213" start="20261226055200 -0300" stop="20261226061400 -0300">
+	<programme channel="16213" start="20261225110700 -0300" stop="20261225113000 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Cuando Charlie y Alan muestran sus frustraciones personales, Rose intenta ayudar a los hermanos a resolver sus emociones.</desc>
 	</programme>
-	<programme channel="16213" start="20261226061400 -0300" stop="20261226063600 -0300">
+	<programme channel="16213" start="20261225113000 -0300" stop="20261225115400 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Cuando Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto, ella asiste al funeral con Alan, y se pone furiosa al descubrir que Alan y Harry tenían contacto tras su divorcio.</desc>
 	</programme>
-	<programme channel="16213" start="20261226063600 -0300" stop="20261226065900 -0300">
+	<programme channel="16213" start="20261225115400 -0300" stop="20261225121700 -0300">
 		<title>Two and a Half Men</title>
 		<desc>Después de aceptar un préstamo de Evelyn, Alan tiene problemas para salir con ella, su nuevo enamorado y su hija.</desc>
 	</programme>
-	<programme channel="16213" start="20261226065900 -0300" stop="20261226090000 -0300">
+	<programme channel="16213" start="20261225121700 -0300" stop="20261225125300 -0300">
+		<title>Cobra Kai</title>
+		<desc>Los estudiantes de Daniel reciben una lección sobre cómo superar sus rencores. Johnny pasa un tiempo fuera del dojo y Kreese ejerce su influencia.</desc>
+	</programme>
+	<programme channel="16213" start="20261225125300 -0300" stop="20261225143400 -0300">
+		<title>Cómo entrenar a tu dragón</title>
+		<desc>Un pequeño vikingo que aspira a cazar dragones se convierte en el amigo de un pequeño dragón, y aprende una gran lección de vida: no todo es lo que parece.</desc>
+	</programme>
+	<programme channel="16213" start="20261225143400 -0300" stop="20261225161800 -0300">
+		<title>Cómo entrenar a tu dragón 2</title>
+		<desc>Han pasado cinco aos desde que Hipo y Thoothless unieron con éxito dragones y vikingos en la isla de Berk.</desc>
+	</programme>
+	<programme channel="16213" start="20261225161800 -0300" stop="20261225181000 -0300">
+		<title>Un jefe en pañales</title>
+		<desc>Hay algo que no cuadra con el hermano bebé de Tim, pues es un bebé que viste traje y... ¡habla! Descubre qué aventuras les esperan a ambos.</desc>
+	</programme>
+	<programme channel="16213" start="20261225181000 -0300" stop="20261225200000 -0300">
+		<title>El gato con botas: El último deseo</title>
+		<desc>El Gato con Botas descubre que, debido a su pasión por la aventura, ha gastado ya 8 de sus 9 vidas. Por tanto, emprende un peligroso viaje en busca del legendario Último Deseo para solicitar que le restauren las vidas que ya perdió.</desc>
+	</programme>
+	<programme channel="16213" start="20261225200000 -0300" stop="20261225213900 -0300">
+		<title>Shrek</title>
+		<desc>La princesa Fiona, espera  en un castillo a que su príncipe azul la rescate. En cambio, llega Shrek y un burro parlanchín. Éste es el comienzo del cuento de hadas más peculiar a la fecha.</desc>
+	</programme>
+	<programme channel="16213" start="20261225213900 -0300" stop="20261225231900 -0300">
+		<title>Shrek 2</title>
+		<desc>Shrek ya rescató a la princesa Fiona y se casó con ella. Ahora es tiempo de conocer a los padres. El ogro más famoso tendrá que apelar a su nulo encanto para llevarse bien con el rey, un hueso duro de roer.</desc>
+	</programme>
+	<programme channel="16213" start="20261225231900 -0300" stop="20261226010000 -0300">
+		<title>Shrek tercero</title>
+		<desc>Cuando el Rey Harold enferma, Shrek y la Princesa Fiona descubren que tendrán que dirigir la Tierra Muy Muy Lejana a menos que puedan encontrar al Príncipe Artie, el verdadero heredero, y llevarlo a casa. Desafortunadamente, no tiene interés en ser rey; no obstante, Shrek, Burro y el Gato con Botas planean recuperarlo.</desc>
+	</programme>
+	<programme channel="16213" start="20261226010000 -0300" stop="20261226024000 -0300">
+		<title>Shrek para siempre</title>
+		<desc>Shrek extraña sentirse como un ogro real, por lo que firma un pacto con un embaucador que lo lleva a una retorcida versión alterna de su mundo. Ahora debe salvar a sus amigos, y recuperar a su único y verdadero amor.</desc>
+	</programme>
+	<programme channel="16213" start="20261226024000 -0300" stop="20261226030400 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>El grupo decide recrear el baile de graduación de la escuela, pero Sheldon se siente presionado a formar parte de tradiciones románticas.</desc>
+	</programme>
+	<programme channel="16213" start="20261226030400 -0300" stop="20261226032700 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Sheldon está preocupado porque Leonard debe someterse a cirugía. Por otro lado, Raj descubre que sus padres quieren divorciarse.</desc>
+	</programme>
+	<programme channel="16213" start="20261226032700 -0300" stop="20261226035000 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Sheldon se despide de sus videos sobre banderas. Por otro lado, los chicos repasan la investigación de un profesor fallecido.</desc>
+	</programme>
+	<programme channel="16213" start="20261226035000 -0300" stop="20261226041100 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Leonard y Wolowitz se enfrentan por una emergencia en el trabajo. Por otro lado, Amy hace una fiesta de Navidad estilo victoriano.</desc>
+	</programme>
+	<programme channel="16213" start="20261226041100 -0300" stop="20261226043300 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Los chicos acceden a hacer algo que las muchachas quieran, pero Leonard y Sheldon acaban teniendo una pelea.</desc>
+	</programme>
+	<programme channel="16213" start="20261226043300 -0300" stop="20261226045500 -0300">
+		<title>The Big Bang Theory</title>
+		<desc>Sheldon necesita desafíos para hacer un descubrimiento científico. Por otro lado, Howard inventa un juego sobre Raj.</desc>
+	</programme>
+	<programme channel="16213" start="20261226045500 -0300" stop="20261226051800 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Charlie no hace caso al consejo médico de Alan y va a consultarse con una hermosa doctora después de que se lastima su espalda teniendo relaciones sexuales.</desc>
+	</programme>
+	<programme channel="16213" start="20261226051800 -0300" stop="20261226054100 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Cuando un publicista homosexual invita a Charlie a una fiesta, Charlie hace que Alan lo acompañe como su pareja.</desc>
+	</programme>
+	<programme channel="16213" start="20261226054100 -0300" stop="20261226060400 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Alan invita a una cita a una hermosa exnovia de Charlie. Pero, durante el encuentro, Alan está atormentado con pensamientos de ella junto a Charlie.</desc>
+	</programme>
+	<programme channel="16213" start="20261226060400 -0300" stop="20261226062700 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Cuando Charlie y Alan muestran sus frustraciones personales, Rose intenta ayudar a los hermanos a resolver sus emociones.</desc>
+	</programme>
+	<programme channel="16213" start="20261226062700 -0300" stop="20261226065000 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Cuando Evelyn lee en los obituarios que su segundo marido, Harry, ha muerto, ella asiste al funeral con Alan, y se pone furiosa al descubrir que Alan y Harry tenían contacto tras su divorcio.</desc>
+	</programme>
+	<programme channel="16213" start="20261226065000 -0300" stop="20261226071300 -0300">
+		<title>Two and a Half Men</title>
+		<desc>Después de aceptar un préstamo de Evelyn, Alan tiene problemas para salir con ella, su nuevo enamorado y su hija.</desc>
+	</programme>
+	<programme channel="16213" start="20261226071300 -0300" stop="20261226075700 -0300">
+		<title>All American</title>
+		<desc>Mientras se preparan para la boda, Layla le admite a Jordan que extraña la presencia de su madre. Spencer cambia su atención del draft de la NFL al gran día de Layla y Jordan. Patience está en conflicto después de recibir una oportunidad inesperada.</desc>
+	</programme>
+	<programme channel="16213" start="20261226075700 -0300" stop="20261226083700 -0300">
 		<title>Cobra Kai</title>
 		<desc>En Okinawa, Japón, Daniel pasa tiempo con una vieja amiga y un viejo enemigo que tiene mucho que enseñarle. La rivalidad del dojo llega a un punto crítico.</desc>
+	</programme>
+	<programme channel="16213" start="20261226083700 -0300" stop="20261226085000 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16213" start="20261226085000 -0300" stop="20261226090000 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
 	</programme>
 	<programme channel="88534" start="20261223204700 -0300" stop="20261223225500 -0300">
 		<title>Una noche en el museo</title>
@@ -9315,61 +9311,85 @@
 		<title>TNT Buzz</title>
 		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
-	<programme channel="16794" start="20261225090000 -0300" stop="20261225095300 -0300">
-		<title>Una Navidad única</title>
-		<desc>Bowyn, una cantante popular, desarrolla un romance inesperado con Drew, un jugador de fútbol americano. A medida que sus sentimientos crecen, pronto se enfrentan a una presión cada vez mayor por parte de la prensa, los paparazzi y los fanáticos.</desc>
+	<programme channel="16794" start="20261225090000 -0300" stop="20261225092100 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
 	</programme>
-	<programme channel="16794" start="20261225095300 -0300" stop="20261225111800 -0300">
+	<programme channel="16794" start="20261225092100 -0300" stop="20261225092300 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261225092300 -0300" stop="20261225092400 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261225092400 -0300" stop="20261225105200 -0300">
 		<title>El Grinch</title>
 		<desc>Cuando todos deciden hacer que la fiesta sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas.</desc>
 	</programme>
-	<programme channel="16794" start="20261225111800 -0300" stop="20261225130400 -0300">
+	<programme channel="16794" start="20261225105200 -0300" stop="20261225124200 -0300">
 		<title>How the Grinch Stole Christmas</title>
 		<desc>La Navidad apesta, bueno, al menos según el Grinch. Un tipo verde lleno de rencor hacia los alegres habitantes de Villa Quién, que harto de luces, villancicos y celebraciones, planea hacerse pasar por Santa Claus para robarse las fiestas.</desc>
 	</programme>
-	<programme channel="16794" start="20261225130400 -0300" stop="20261225145400 -0300">
+	<programme channel="16794" start="20261225124200 -0300" stop="20261225143300 -0300">
 		<title>2 Fast 2 Furious</title>
 		<desc>Brian O'Conner es llamado por la policía para infiltrarse de nuevo entre los conductores ilegales, y así detener a un narcotraficante de Miami, a cambio de borrar su récord criminal.</desc>
 	</programme>
-	<programme channel="16794" start="20261225145400 -0300" stop="20261225163900 -0300">
+	<programme channel="16794" start="20261225143300 -0300" stop="20261225162400 -0300">
 		<title>Fast and The Furious: Tokyo Drift</title>
 		<desc>Sean, un chavo fanático de los autos, es enviado por su madre a Tokio para evitar que vaya a prisión. Sin embargo, en vez de alejarse de los problemas, se involucra de inmediato al emocionante pero peligroso mundo de las carreras clandestinas.</desc>
 	</programme>
-	<programme channel="16794" start="20261225163900 -0300" stop="20261225182900 -0300">
+	<programme channel="16794" start="20261225162400 -0300" stop="20261225181500 -0300">
 		<title>Rápidos y furiosos</title>
 		<desc>Brian O'Conner, quien ahora trabaja para el FBI, une fuerzas de nuevo con Dom Toretto para atrapar a un poderoso narcotraficante. ¡Tal y como en los viejos tiempos!</desc>
 	</programme>
-	<programme channel="16794" start="20261225182900 -0300" stop="20261225201900 -0300">
+	<programme channel="16794" start="20261225181500 -0300" stop="20261225200700 -0300">
 		<title>Rápido y furioso</title>
 		<desc>Una misteriosa banda de delincuentes roba camiones a bordo de vehículos deportivos. Es turno del oficial Brian O'Conner infiltrarse y detenerla.</desc>
 	</programme>
-	<programme channel="16794" start="20261225201900 -0300" stop="20261225220900 -0300">
+	<programme channel="16794" start="20261225200700 -0300" stop="20261225220300 -0300">
 		<title>2 Fast 2 Furious</title>
 		<desc>Brian O'Conner es llamado por la policía para infiltrarse de nuevo entre los conductores ilegales, y así detener a un narcotraficante de Miami, a cambio de borrar su récord criminal.</desc>
 	</programme>
-	<programme channel="16794" start="20261225220900 -0300" stop="20261226000000 -0300">
+	<programme channel="16794" start="20261225220300 -0300" stop="20261226000000 -0300">
 		<title>Fast and The Furious: Tokyo Drift</title>
 		<desc>Sean, un chavo fanático de los autos, es enviado por su madre a Tokio para evitar que vaya a prisión. Sin embargo, en vez de alejarse de los problemas, se involucra de inmediato al emocionante pero peligroso mundo de las carreras clandestinas.</desc>
 	</programme>
-	<programme channel="16794" start="20261226000000 -0300" stop="20261226015300 -0300">
+	<programme channel="16794" start="20261226000000 -0300" stop="20261226015900 -0300">
 		<title>Rápidos y furiosos</title>
 		<desc>Brian O'Conner, quien ahora trabaja para el FBI, une fuerzas de nuevo con Dom Toretto para atrapar a un poderoso narcotraficante. ¡Tal y como en los viejos tiempos!</desc>
 	</programme>
-	<programme channel="16794" start="20261226015300 -0300" stop="20261226034200 -0300">
+	<programme channel="16794" start="20261226015900 -0300" stop="20261226035200 -0300">
 		<title>Rápido y furioso</title>
 		<desc>Una misteriosa banda de delincuentes roba camiones a bordo de vehículos deportivos. Es turno del oficial Brian O'Conner infiltrarse y detenerla.</desc>
 	</programme>
-	<programme channel="16794" start="20261226034200 -0300" stop="20261226055000 -0300">
+	<programme channel="16794" start="20261226035200 -0300" stop="20261226054600 -0300">
 		<title>Noche sin paz</title>
 		<desc>Protagonizada por David Harbour (Stranger Things, Hellboy). Un grupo de mercenarios de élite irrumpe en la casa de una familia rica en Navidad. Sin embargo, se topan con el enemigo más improbable y violento posible: Santa Claus.</desc>
 	</programme>
-	<programme channel="16794" start="20261226055000 -0300" stop="20261226073700 -0300">
+	<programme channel="16794" start="20261226054600 -0300" stop="20261226073500 -0300">
 		<title>Masacre en la cárcel 13</title>
 		<desc>Un policía (Ethan Hawke) debe armar a los prisioneros de una cárcel para enfrentar el ataque de unos pistoleros que quieren matar a un gángster (Laurence Fishburne) recluido en una aislada celda.</desc>
 	</programme>
-	<programme channel="16794" start="20261226073700 -0300" stop="20261226090000 -0300">
+	<programme channel="16794" start="20261226073500 -0300" stop="20261226082100 -0300">
 		<title>7 días en el infierno</title>
 		<desc>Este “documental” deportivo da una mirada irreverente a las vidas y las carreras de dos archirrivales del tenis profesional, quienes jugaron el partido más largo de tenis de la historia; la final del campeonato Wimbledon, de 5 sets durante 7 días.    Andy Samberg y Kit Harrington estelarizan este especial de HBO.</desc>
+	</programme>
+	<programme channel="16794" start="20261226082100 -0300" stop="20261226085200 -0300">
+		<title>El traje nuevo del emperador</title>
+		<desc>Este musical animado es una nueva versión del cuento clásico de Hans Christian Andersen sobre un poderoso hombre demasiado vanidoso para darse cuenta que su nuevo traje no es real. ¿Quién tendrá el coraje (y la inteligencia) para decirle al emperador que él está totalmente desnudo?</desc>
+	</programme>
+	<programme channel="16794" start="20261226085200 -0300" stop="20261226085300 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261226085300 -0300" stop="20261226085600 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
+	</programme>
+	<programme channel="16794" start="20261226085600 -0300" stop="20261226090000 -0300">
+		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
 	<programme channel="90605" start="20261223194500 -0300" stop="20261223212000 -0300">
 		<title>Three Wiser Men and a Boy</title>
@@ -16314,8 +16334,8 @@
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
 	</programme>
 	<programme channel="27773" start="20261225040000 -0300" stop="20261225050000 -0300">
-		<title>Conclusiones</title>
-		<desc>Un programa de análisis que monitorea los acontecimientos claves del día, que combina un análisis profundo con expertos, los protagonistas de los sucesos más destacados de la jornada y conclusiones que ayudan a evaluar el impacto de las noticias.</desc>
+		<title>Héroes de CNN: un tributo estelar</title>
+		<desc>Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton ?premio Legacy?, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de "CNN Hero of the Year" elegido por el público.</desc>
 	</programme>
 	<programme channel="27773" start="20261225050000 -0300" stop="20261225060000 -0300">
 		<title>Deportes CNN</title>
@@ -16330,12 +16350,11 @@
 		<desc>Analizando los temas que más conciernen e impactan al país.</desc>
 	</programme>
 	<programme channel="27773" start="20261225080000 -0300" stop="20261225090000 -0300">
-		<title>CNN negocios</title>
-		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
+		<title>Héroes de CNN: un tributo estelar</title>
+		<desc>Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton ?premio Legacy?, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de "CNN Hero of the Year" elegido por el público.</desc>
 	</programme>
 	<programme channel="27773" start="20261225090000 -0300" stop="20261225100000 -0300">
-		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
+		<title>Especial de Deportes CNN: 2026 y un Mundial de Fútbol tan grande como polémico</title>
 	</programme>
 	<programme channel="27773" start="20261225100000 -0300" stop="20261225110000 -0300">
 		<title>CNN América</title>
@@ -16347,12 +16366,15 @@
 		<title>CNN América</title>
 	</programme>
 	<programme channel="27773" start="20261225130000 -0300" stop="20261225140000 -0300">
-		<title>Conclusiones</title>
-		<desc>Un programa de análisis que monitorea los acontecimientos claves del día, que combina un análisis profundo con expertos, los protagonistas de los sucesos más destacados de la jornada y conclusiones que ayudan a evaluar el impacto de las noticias.</desc>
+		<title>Héroes de CNN: un tributo estelar</title>
+		<desc>Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton ?premio Legacy?, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de "CNN Hero of the Year" elegido por el público.</desc>
 	</programme>
-	<programme channel="27773" start="20261225140000 -0300" stop="20261225150000 -0300">
-		<title>La historia completa con Anderson Cooper</title>
-		<desc>Una colección de historias impulsadas por personajes, entrevistas especiales, perfiles e inmersiones profundas de investigación de presentadores y corresponsales de CNN que van más allá de los titulares hasta el centro de los sucesos.</desc>
+	<programme channel="27773" start="20261225140000 -0300" stop="20261225143000 -0300">
+		<title>Palmarito: el rincón de las tortugas</title>
+	</programme>
+	<programme channel="27773" start="20261225143000 -0300" stop="20261225150000 -0300">
+		<title>El mundo maravilloso de Quest</title>
+		<desc>El trotamundos Richard Quest viaja a diferentes ciudades para descubrir curiosidades que resultan imposibles de ver para los turistas.</desc>
 	</programme>
 	<programme channel="27773" start="20261225150000 -0300" stop="20261225160000 -0300">
 		<title>Redacción con Nacho Girón</title>
@@ -16367,62 +16389,74 @@
 		<desc>Noticias de última hora, temas de actualidad y los titulares de todo el mundo, con énfasis especial en el contenido regional de Sudamérica y México.</desc>
 	</programme>
 	<programme channel="27773" start="20261225180000 -0300" stop="20261225190000 -0300">
-		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
+		<title>Fiebre por la realeza: por qué EE.UU. no logra desvincularse de la Corona</title>
+		<desc>Rechazaron la monarquía británica hace 250 años. Entonces, ¿por qué los estadounidenses mantienen interés en la familia real, desde la coronación de la reina Isabel y la muerte de Diana hasta el #Megxit?</desc>
 	</programme>
 	<programme channel="27773" start="20261225190000 -0300" stop="20261225200000 -0300">
-		<title>Directo USA</title>
-		<desc>Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.</desc>
+		<title>K-todo</title>
+		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
 	</programme>
 	<programme channel="27773" start="20261225200000 -0300" stop="20261225210000 -0300">
-		<title>Perspectivas con Mario González</title>
-		<desc>Analizando los temas que más conciernen e impactan al país.</desc>
+		<title>K-todo</title>
+		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
 	</programme>
 	<programme channel="27773" start="20261225210000 -0300" stop="20261225220000 -0300">
-		<title>Directo USA</title>
-		<desc>Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.</desc>
+		<title>K-todo</title>
+		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
 	</programme>
 	<programme channel="27773" start="20261225220000 -0300" stop="20261225230000 -0300">
-		<title>CNN negocios</title>
-		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
+		<title>K-todo</title>
+		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
 	</programme>
 	<programme channel="27773" start="20261225230000 -0300" stop="20261226000000 -0300">
 		<title>Dolly Parton: Las canciones que nos marcaron</title>
 	</programme>
 	<programme channel="27773" start="20261226000000 -0300" stop="20261226010000 -0300">
-		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
+		<title>Latinos 2026: Un año en primer plano</title>
 	</programme>
-	<programme channel="27773" start="20261226010000 -0300" stop="20261226020000 -0300">
-		<title>Perspectivas con Mario González</title>
-		<desc>Analizando los temas que más conciernen e impactan al país.</desc>
+	<programme channel="27773" start="20261226010000 -0300" stop="20261226013000 -0300">
+		<title>Ojo Critico</title>
+		<desc>Información con todos los detalles de las últimas noticias, acontecimientos internacionales y titulares de la actualidad.</desc>
+	</programme>
+	<programme channel="27773" start="20261226013000 -0300" stop="20261226020000 -0300">
+		<title>Ojo Critico</title>
+		<desc>Información con todos los detalles de las últimas noticias, acontecimientos internacionales y titulares de la actualidad.</desc>
 	</programme>
 	<programme channel="27773" start="20261226020000 -0300" stop="20261226030000 -0300">
-		<title>Directo USA</title>
-		<desc>Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.</desc>
+		<title>Fiebre por la realeza: por qué EE.UU. no logra desvincularse de la Corona</title>
+		<desc>Rechazaron la monarquía británica hace 250 años. Entonces, ¿por qué los estadounidenses mantienen interés en la familia real, desde la coronación de la reina Isabel y la muerte de Diana hasta el #Megxit?</desc>
 	</programme>
 	<programme channel="27773" start="20261226030000 -0300" stop="20261226040000 -0300">
-		<title>CNN negocios</title>
-		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
+		<title>Detrás del estilo: Anna Wintour en Vogue</title>
 	</programme>
 	<programme channel="27773" start="20261226040000 -0300" stop="20261226050000 -0300">
 		<title>Dolly Parton: Las canciones que nos marcaron</title>
 	</programme>
 	<programme channel="27773" start="20261226050000 -0300" stop="20261226060000 -0300">
-		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
+		<title>Latinos 2026: Un año en primer plano</title>
 	</programme>
-	<programme channel="27773" start="20261226060000 -0300" stop="20261226070000 -0300">
-		<title>Directo USA</title>
-		<desc>Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.</desc>
+	<programme channel="27773" start="20261226060000 -0300" stop="20261226063000 -0300">
+		<title>El mundo maravilloso de Quest</title>
 	</programme>
-	<programme channel="27773" start="20261226070000 -0300" stop="20261226080000 -0300">
-		<title>Perspectivas con Mario González</title>
-		<desc>Analizando los temas que más conciernen e impactan al país.</desc>
+	<programme channel="27773" start="20261226063000 -0300" stop="20261226070000 -0300">
+		<title>El mundo maravilloso de Quest</title>
+		<desc>Richard se sacude el abatimiento invernal con un viaje a Sevilla, España. Se vuelve un apasionado de las naranjas agrias en busca de su mermelada favorita, y descubre que una antigua tradición sevillana exige vestirse acorde con la ocasión.</desc>
+	</programme>
+	<programme channel="27773" start="20261226070000 -0300" stop="20261226073000 -0300">
+		<title>El mundo maravilloso de Quest</title>
+		<desc>¡El aniversario 250 de Estados Unidos es la excusa perfecta para unas vacaciones de verano y un gran viaje por carretera al estilo estadounidense! ¿Y qué mejor ruta recorrer que la Ruta 66 durante el año de su centenario? Para muchos, es un viaje soñado que figura en su lista de experiencias imprescindibles. Esta carretera está intrínsecamente ligada a la historia y a los hitos más importantes de Estados Unidos.</desc>
+	</programme>
+	<programme channel="27773" start="20261226073000 -0300" stop="20261226080000 -0300">
+		<title>El mundo maravilloso de Quest</title>
+		<desc>El 250.º aniversario de los Estados Unidos es la excusa perfecta para unas vacaciones de verano y un gran viaje por carretera al estilo estadounidense. ¿Qué mejor ruta para recorrer que la Ruta 66 en el año de su centenario? Para muchos, es un viaje que no pueden dejar de hacer, ya que esta carretera está indisolublemente ligada a la historia y a los hitos más importantes de los Estados Unidos. Un recorrido por la Ruta 66 te sumerge en la historia del país.</desc>
 	</programme>
 	<programme channel="27773" start="20261226080000 -0300" stop="20261226090000 -0300">
 		<title>CNN negocios</title>
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
+	</programme>
+	<programme channel="123193" start="20261223235500 -0300" stop="20261224002000 -0300">
+		<title>Las épicas aventuras del Capitán Calzoncillos</title>
+		<desc>Dupe Licitous recluta a la tripulación para reparar un satélite rebelde, después de que George y Harold se enteren de la verdad.</desc>
 	</programme>
 	<programme channel="123193" start="20261224025000 -0300" stop="20261224031500 -0300">
 		<title>El amanecer de los Croods</title>
@@ -16440,117 +16474,9 @@
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po y los niños son tomados como rehenes por Jindiao en la cueva de Bunnidharma, quien exige información sobre la ubicación de Wellspring.</desc>
 	</programme>
-	<programme channel="123193" start="20261224083500 -0300" stop="20261224090000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Bob se lleva una sorpresa cuando trata de excluir a Larry de su club de lectura. Archie busca uno de sus conejos.</desc>
-	</programme>
-	<programme channel="123193" start="20261224090000 -0300" stop="20261224092500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Larry tiene miedo al nuevo tobogán acuático. Bob comparte historias con una importante moraleja.</desc>
-	</programme>
-	<programme channel="123193" start="20261224092500 -0300" stop="20261224095000 -0300">
-		<title>Dinotrux</title>
-		<desc>Basu debe confiar en su capacidad de liderazgo para cuidar de los Flatirones mientras Ty y los demás intentan volver a casa.</desc>
-	</programme>
-	<programme channel="123193" start="20261224095000 -0300" stop="20261224101500 -0300">
-		<title>Dinotrux</title>
-		<desc>Clic-Clac sale de su zona de confort para hacer oír sus ideas, mientras los Dinotrux elaboran un plan para D-Structor.</desc>
-	</programme>
-	<programme channel="123193" start="20261224101500 -0300" stop="20261224104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>El monstruo marino se indigesta después de que Quasi desaparece, ¿podría ser una coincidencia? Después, los padres de Jimmy anuncian que se van a mover a Escocia.</desc>
-	</programme>
-	<programme channel="123193" start="20261224104000 -0300" stop="20261224110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper y la clase establecen aprender telequinesis; Casper encuentra un huevo de dragón en el ático de la escuela para mostrar algo espeluznante.</desc>
-	</programme>
-	<programme channel="123193" start="20261224110500 -0300" stop="20261224113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip y Oh quieren ganar dinero y empiezan un servicio de taxi extraterrestre; Julio echa a Smek, y Oh le busca un nuevo hogar.</desc>
-	</programme>
-	<programme channel="123193" start="20261224113000 -0300" stop="20261224115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip se excede cuando usa el almacenamiento en la nube de Oh para ordenar la habitación; Tip ayuda a Oh a prepararse para la ceremonia de Buvinación.</desc>
-	</programme>
-	<programme channel="123193" start="20261224115500 -0300" stop="20261224122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Peabody y Sherman preparan un programa de temática circense cuando a Peabody se le rompen sus gafas. Además, en su viaje en el tiempo, Peabody y Sherman persiguen a una banda de monos que han robado el pináculo del Taj Mahal.</desc>
-	</programme>
-	<programme channel="123193" start="20261224122000 -0300" stop="20261224124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Peabody quiere hacer un programa especial sobre los discos de vinilo mientras Sherman quiere establecer un récord mundial. Además, cuando las famosas estatuas de la Isla de Pascua cobran vida, está claro que el rey Hotu Matua tiene algo que ocultar.</desc>
-	</programme>
-	<programme channel="123193" start="20261224124500 -0300" stop="20261224131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Sherman lucha por permanecer despierto durante el espectáculo. Además, por una superstición, el luchador de sumo, Akashi Shiganosuke, decide convertirse en un bailarín de Kabuki.</desc>
-	</programme>
-	<programme channel="123193" start="20261224131000 -0300" stop="20261224133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Audrey trata de acercarse a Stu para que le preste una tabla. El zorrillo Billy canta sobre sus sentimientos.</desc>
-	</programme>
-	<programme channel="123193" start="20261224133500 -0300" stop="20261224140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Una niña anima a Dot y a las chicas a formar una banda. Un nuevo videojuego provoca que los chicos de la calle Harvey no logren despegarse de sus pantallas.</desc>
-	</programme>
-	<programme channel="123193" start="20261224140000 -0300" stop="20261224142500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Inspirados en su programa de televisión favorito, Jorge, Berto y el director Krupp salen disparados hacia el espacio exterior.</desc>
-	</programme>
-	<programme channel="123193" start="20261224142500 -0300" stop="20261224151000 -0300">
-		<title>Spirit: Cabalgando libre</title>
-		<desc>Lucky y su grupo organizan una campaña de duendes secretos cuando una tormenta de nieve amenaza con retrasar la Navidad.</desc>
-	</programme>
-	<programme channel="123193" start="20261224151000 -0300" stop="20261224153500 -0300">
-		<title>Spirit: Cabalgando libre</title>
-		<desc>Lucky y su grupo organizan una campaña de duendes secretos cuando una tormenta de nieve amenaza con retrasar la Navidad.</desc>
-	</programme>
-	<programme channel="123193" start="20261224153500 -0300" stop="20261224160000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los constantes berrinches del peor bebé del mundo alteran a todo el vecindario. El equipo de operaciones de Bebé-Corp intentará revertir la crisis.</desc>
-	</programme>
-	<programme channel="123193" start="20261224160000 -0300" stop="20261224162500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>La competencia por ser el más adorable se intensifica cuando un gatito callejero llega a casa de los Templeton y la familia decide adoptarlo.</desc>
-	</programme>
-	<programme channel="123193" start="20261224162500 -0300" stop="20261224165000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los Templeton asisten a la inauguración de un restaurante felinamente sospechoso que obliga a Jefe Bebé a convertir la noche familiar en una larga noche de trabajo.</desc>
-	</programme>
-	<programme channel="123193" start="20261224165000 -0300" stop="20261224171500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El detective espacial Dekker Botas Lunares, alter ego de Tim, quiere resolver un misterio de Bebé-Corp, y las pistas parecerían apuntar a un empleado de la empresa.</desc>
-	</programme>
-	<programme channel="123193" start="20261224171500 -0300" stop="20261224174000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El equipo de operaciones inscribe a uno de los suyos en un prestigioso concurso de belleza para asegurarse de que el ganador sea digno de la confianza de Bebé-Corp.</desc>
-	</programme>
-	<programme channel="123193" start="20261224174000 -0300" stop="20261224180500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Por primera vez, Jefe Bebé debe tomarse el día de trabajo porque sufre de estreñimiento y no puede ir al baño. Esta vez le tocará a Tim hacerse cago de la empresa.</desc>
-	</programme>
-	<programme channel="123193" start="20261224180500 -0300" stop="20261224183000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los hermanos se quedan en casa con la niñera mientras sus padres tienen una cita. Jefe Bebé solo quiere hacerla quedar mal, pero ella es demasiado buena.</desc>
-	</programme>
-	<programme channel="123193" start="20261224183000 -0300" stop="20261224185500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Mientras Tim trabaja horas extra para hacer el bien en el vecindario, Staci y Jefe Bebé se infiltran en una casa repleta de gatos para rescatar a Jimbo.</desc>
-	</programme>
-	<programme channel="123193" start="20261224185500 -0300" stop="20261224192000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El equipo une fuerzas para evitar que Mega Obeso Director Bebé gane una competencia arreglada de la oficina.</desc>
-	</programme>
-	<programme channel="123193" start="20261224192000 -0300" stop="20261224194500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Las vacaciones familiares "gratis" le terminan costando caro a Tim, quien debe mantener tranquilos a todos los bebés del avión durante el vuelo de ocho horas a París.</desc>
-	</programme>
 	<programme channel="123193" start="20261224194500 -0300" stop="20261224201000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po y los niños son reclutados para actuar en el espectáculo teatral de Mei Mei, pero las cosas cambian cuando Jindiao arruina la obra para encontrar un pergamino místico.</desc>
-	</programme>
-	<programme channel="123193" start="20261224201000 -0300" stop="20261224203500 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Cuando Jindiao llega a la aldea, invita a los niños a participar en un partido de exhibición, pero tiene motivos ocultos.</desc>
 	</programme>
 	<programme channel="123193" start="20261224203500 -0300" stop="20261224210000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
