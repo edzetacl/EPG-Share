@@ -1925,13 +1925,25 @@
 	<programme channel="15178" start="20261225014500 -0300" stop="20261225024500 -0300">
 		<title>Noche, boleros y son</title>
 	</programme>
+	<programme channel="15178" start="20261225024500 -0300" stop="20261225030000 -0300">
+		<title>Historia del pueblo mexicano</title>
+		<desc>Panorama general de La Conquista, una historia muy diferente a la que siempre se ha contado.</desc>
+	</programme>
 	<programme channel="15178" start="20261225030000 -0300" stop="20261225030200 -0300">
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
 	</programme>
+	<programme channel="15178" start="20261225030200 -0300" stop="20261225043000 -0300">
+		<title>Mujeres en Mi Vida</title>
+		<desc>Un compositor tiene amores con varias mujeres y una de ellas lo hace sufrir y lo mete en problemas con sus celos.</desc>
+	</programme>
 	<programme channel="15178" start="20261225060000 -0300" stop="20261225074500 -0300">
 		<title>Diálogos en confianza</title>
 		<desc>Un espacio donde se abordan diversas problemáticas relacionadas con la salud y la familia. De la mano de expertos en la materia.</desc>
+	</programme>
+	<programme channel="15178" start="20261225074500 -0300" stop="20261225080000 -0300">
+		<title>Historia del pueblo mexicano</title>
+		<desc>Panorama general de La Conquista, una historia muy diferente a la que siempre se ha contado.</desc>
 	</programme>
 	<programme channel="15178" start="20261225083000 -0300" stop="20261225090000 -0300">
 		<title>Actívate</title>
@@ -1945,20 +1957,9 @@
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
-	<programme channel="15178" start="20261225090700 -0300" stop="20261225093000 -0300">
-		<title>México biocultural</title>
-		<desc>Albergando en su territorio el diez por ciento de la riqueza biológica del planeta, México.</desc>
-	</programme>
 	<programme channel="15178" start="20261225093000 -0300" stop="20261225100000 -0300">
 		<title>Perspectivas históricas</title>
 		<desc>Análisis del significado, impacto e interés por la justicia y reparación para las víctimas de desaparición forzada en la historia de México, así como el papel del Estado y las comisiones de la verdad en el proceso.</desc>
-	</programme>
-	<programme channel="15178" start="20261225100000 -0300" stop="20261225103000 -0300">
-		<title>Aquí nos tocó vivir</title>
-		<desc>Desde hace 20 años, la familia Morales López coloca un nacimiento en el mes de diciembre.</desc>
-	</programme>
-	<programme channel="15178" start="20261225103000 -0300" stop="20261225110000 -0300">
-		<title>Tu cocina</title>
 	</programme>
 	<programme channel="15178" start="20261225110000 -0300" stop="20261225123000 -0300">
 		<title>Conciertos OSIPN</title>
@@ -1971,9 +1972,6 @@
 	<programme channel="15178" start="20261225143000 -0300" stop="20261225160000 -0300">
 		<title>Mujeres en Mi Vida</title>
 		<desc>Un compositor tiene amores con varias mujeres y una de ellas lo hace sufrir y lo mete en problemas con sus celos.</desc>
-	</programme>
-	<programme channel="15178" start="20261225160000 -0300" stop="20261225180000 -0300">
-		<title>Festival Internacional Cervantino 2026</title>
 	</programme>
 	<programme channel="15178" start="20261225180000 -0300" stop="20261225185500 -0300">
 		<title>A + A (Amor y amistad)</title>
@@ -1997,10 +1995,6 @@
 	<programme channel="15178" start="20261225193000 -0300" stop="20261225200000 -0300">
 		<title>Moomin Valley</title>
 		<desc>Los Moomins vuelven a explorar tierras lejanas y mágicas en una nueva adaptación de la producción original de Tove Jansson.</desc>
-	</programme>
-	<programme channel="15178" start="20261225200000 -0300" stop="20261225203000 -0300">
-		<title>31 minutos</title>
-		<desc>Tulio se entera de un gran secreto de Policarpo que le vende un estafador. Titulares: nueva sección de utilidad pública Cosas Que Buscan Cosas, invasión de insectos gigantes que aterroriza a la nación, Bodoque naufraga en isla misteriosa.</desc>
 	</programme>
 	<programme channel="15178" start="20261225203000 -0300" stop="20261225210000 -0300">
 		<title>31 minutos</title>
@@ -3049,6 +3043,14 @@
 	<programme channel="114762" start="20261225010000 -0300" stop="20261225020000 -0300">
 		<title>Quienes hacen nuestro cine</title>
 	</programme>
+	<programme channel="114762" start="20261225020000 -0300" stop="20261225033500 -0300">
+		<title>El seminarista</title>
+		<desc>Un seminarista se enreda en una relación confusa y sentimental, y comienza a dudar sobre su vocación sacerdotal.</desc>
+	</programme>
+	<programme channel="114762" start="20261225033500 -0300" stop="20261225051000 -0300">
+		<title>En Las Arenas Negras</title>
+		<desc>Una mujer joven sube a las faldas del Popocatépetl para escribir una tesis sobre la vigencia de los mitos prehispánicos.</desc>
+	</programme>
 	<programme channel="114762" start="20261225051000 -0300" stop="20261225072000 -0300">
 		<title>La viuda negra</title>
 		<desc>Intrigas y secretos se conjugan por causa de una mujer, quien cuenta con la protección del cura de la parroquia.</desc>
@@ -3084,18 +3086,6 @@
 	<programme channel="114762" start="20261225140000 -0300" stop="20261225150500 -0300">
 		<title>France 24</title>
 		<desc>Las noticias y otros contenidos en inglés desde Francia.</desc>
-	</programme>
-	<programme channel="114762" start="20261225150500 -0300" stop="20261225163000 -0300">
-		<title>Un yucateco honoris causa</title>
-		<desc>Un peluquero sabe que heredará una fortuna y hace regalos a todos sus ahijados, pero luego es perseguido por un asesino.</desc>
-	</programme>
-	<programme channel="114762" start="20261225163000 -0300" stop="20261225170000 -0300">
-		<title>México lindo</title>
-		<desc>La Navidad es una celebración que mezcla colores y sabores a través de elementos como la flor de nochebuena, las piñatas y la comida.</desc>
-	</programme>
-	<programme channel="114762" start="20261225170000 -0300" stop="20261225180000 -0300">
-		<title>A fonda</title>
-		<desc>Programación dedicada a la gastronomía cultural de la Ciudad de México.</desc>
 	</programme>
 	<programme channel="114762" start="20261225180000 -0300" stop="20261225190000 -0300">
 		<title>A la conquista del sabor</title>
@@ -3611,6 +3601,18 @@
 		<title>Noticias 24h</title>
 		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
+	<programme channel="16374" start="20261224230000 -0300" stop="20261225000000 -0300">
+		<title>America's Christmas Story</title>
+		<desc>Join Ainsley Earhardt as she explores how America's artists, writers and faith shaped the Christmas we know and love.</desc>
+	</programme>
+	<programme channel="16374" start="20261225030000 -0300" stop="20261225040000 -0300">
+		<title>America's Christmas Story</title>
+		<desc>Join Ainsley Earhardt as she explores how America's artists, writers and faith shaped the Christmas we know and love.</desc>
+	</programme>
+	<programme channel="16374" start="20261225070000 -0300" stop="20261225080000 -0300">
+		<title>America's Christmas Story</title>
+		<desc>Join Ainsley Earhardt as she explores how America's artists, writers and faith shaped the Christmas we know and love.</desc>
+	</programme>
 	<programme channel="16374" start="20261225080000 -0300" stop="20261225110000 -0300">
 		<title>FOX and Friends</title>
 		<desc>Co-hosts Steve Doocy, Ainsley Earhardt, Brian Kilmeade and Lawrence Jones highlight the latest in news, weather, sports and entertainment with a casual and spontaneous discourse.</desc>
@@ -4114,10 +4116,6 @@
 		<title>Vai que Cola</title>
 		<desc>Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.</desc>
 	</programme>
-	<programme channel="50798" start="20261225092000 -0300" stop="20261225100000 -0300">
-		<title>Tapas &amp; Beijos</title>
-		<desc>Rei some com o dinheiro que Fátima e Sueli pretendiam usar para montar o próprio negócio.</desc>
-	</programme>
 	<programme channel="50798" start="20261225100000 -0300" stop="20261225105500 -0300">
 		<title>Bom Dia Brasil</title>
 		<desc>Acompanhe as principais notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.</desc>
@@ -4375,13 +4373,6 @@
 		<title>Tg Sport</title>
 		<desc>Lo último de las noticias del mundo del deportivo.</desc>
 	</programme>
-	<programme channel="75785" start="20261225094500 -0300" stop="20261225100000 -0300">
-		<title>Rubrica TG2</title>
-		<desc>Una serie de reportajes especiales para explorar diferentes temas de interés general y comprender mejor la sociedad en la que vivimos, con las últimas actualizaciones y las novedades más importantes.</desc>
-	</programme>
-	<programme channel="75785" start="20261225100000 -0300" stop="20261225113000 -0300">
-		<title>Di padre in figlio. Vita da tifosi</title>
-	</programme>
 	<programme channel="75785" start="20261225113000 -0300" stop="20261225123000 -0300">
 		<title>Paparazzi!</title>
 		<desc>Los dos presentadores narran con alegría, y en inglés, los principales acontecimientos que tienen lugar en Italia. La noticia se presenta con un corte accesible incluso para los que menos conocen el país.</desc>
@@ -4389,9 +4380,6 @@
 	<programme channel="75785" start="20261225123000 -0300" stop="20261225124500 -0300">
 		<title>Tg1</title>
 		<desc>TG1, experto en la información y las noticias, es el noticiero más visto de la televisión italiana.</desc>
-	</programme>
-	<programme channel="75785" start="20261225124500 -0300" stop="20261225144500 -0300">
-		<title>Zecchino D'Oro. La festa del Natale</title>
 	</programme>
 	<programme channel="75785" start="20261225144500 -0300" stop="20261225160000 -0300">
 		<title>L'eredità</title>
@@ -4401,20 +4389,9 @@
 		<title>Tg1</title>
 		<desc>TG1, experto en la información y las noticias, es el noticiero más visto de la televisión italiana.</desc>
 	</programme>
-	<programme channel="75785" start="20261225163000 -0300" stop="20261225171500 -0300">
-		<title>Concerto di Natale da Assisi 2026</title>
-	</programme>
 	<programme channel="75785" start="20261225171500 -0300" stop="20261225180000 -0300">
 		<title>Cartoni animati</title>
 		<desc>Selezione di cartoni animati a cura della rete: spazio di programmazione dedicato ai più piccoli.</desc>
-	</programme>
-	<programme channel="75785" start="20261225180000 -0300" stop="20261225191500 -0300">
-		<title>Kilimangiaro</title>
-		<desc>Programa dedicado a los viajes, con documentales y testimonios de los usos y costumbres del mundo, además de los cambios climáticos y políticos que afectan a cada país.</desc>
-	</programme>
-	<programme channel="75785" start="20261225191500 -0300" stop="20261225200000 -0300">
-		<title>In cammino</title>
-		<desc>Cada vez son más las personas, por turismo o por fe, que emprenden los caminos que atraviesan Europa en peregrinación.</desc>
 	</programme>
 	<programme channel="75785" start="20261225200000 -0300" stop="20261225210000 -0300">
 		<title>Affari tuoi</title>
@@ -7409,11 +7386,11 @@
 		<title>Mi casa en los suburbios</title>
 		<desc>Una pareja de recién casados busca una casa familiar en Hudson Valley, pero tienen deseos ambiciosos y presupuesto modesto. Davina y Kristin buscan un espacio que puedan transformar en una casa encantadora.</desc>
 	</programme>
-	<programme channel="111055" start="20261227060000 -0300" stop="20261227062100 -0300">
+	<programme channel="111055" start="20261227060000 -0300" stop="20261227062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una autora de gran éxito de ventas y su esposo veterano del Ejército de EE. UU. buscan un nuevo hogar en la histórica Signal Mountain, Tennessee; la autora necesita paz para escribir, y su esposo quiere continuar una vida de servicio como bombero.</desc>
 	</programme>
-	<programme channel="111055" start="20261227062100 -0300" stop="20261227064400 -0300">
+	<programme channel="111055" start="20261227062200 -0300" stop="20261227064400 -0300">
 		<title>La mejor inversión</title>
 		<desc>Renovaciones de una suite principal en Washington, D.C.</desc>
 	</programme>
@@ -7421,15 +7398,15 @@
 		<title>Carpas hawaianas</title>
 		<desc>Nathan y Jenny desean construir una yurta en su propiedad de Oahu. Sin embargo, cuando la lluvia y el lodo demoran la construcción, Nathan y Jenny trabajan contra reloj para finalizar la yurta a tiempo.</desc>
 	</programme>
-	<programme channel="111055" start="20261227070400 -0300" stop="20261227074900 -0300">
+	<programme channel="111055" start="20261227070400 -0300" stop="20261227075000 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una pareja casada de Brooklyn busca una casa de vacaciones en la región de Adirondack Park, al norte del estado de Nueva York. Les encanta la marcada diferencia entre las estaciones, pero las viviendas dentro de su presupuesto necesitan renovaciones.</desc>
 	</programme>
-	<programme channel="111055" start="20261227074900 -0300" stop="20261227083200 -0300">
+	<programme channel="111055" start="20261227075000 -0300" stop="20261227083400 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Finalistas deben crear cocinas de diseño y el mejor de ellos gana un espacio en una revista.</desc>
 	</programme>
-	<programme channel="111055" start="20261227083200 -0300" stop="20261227091700 -0300">
+	<programme channel="111055" start="20261227083400 -0300" stop="20261227091700 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una fábrica mexicana se convierte en una casa de lujo; una casa de árbol sin paredes en Australia; una casa en Irlanda está escondida detrás de una pantalla de metal; departamento en Moscú; roca en sala de California; casa sin ventanas en Japón.</desc>
 	</programme>
@@ -14997,10 +14974,6 @@
 		<title>NFL Gameday Kickoff</title>
 		<desc>Get ready for the day's National Football League action with interviews and expert analysis.</desc>
 	</programme>
-	<programme channel="34710" start="20261225150000 -0300" stop="20261225180000 -0300">
-		<title>NFL Football</title>
-		<desc>From Jan. 18, 2026.</desc>
-	</programme>
 	<programme channel="34710" start="20261225180000 -0300" stop="20261225210000 -0300">
 		<title>NFL Football</title>
 		<desc>From Dec. 18, 2025.</desc>
@@ -16122,6 +16095,9 @@
 		<title>CNN negocios</title>
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
 	</programme>
+	<programme channel="27773" start="20261225000000 -0300" stop="20261225010000 -0300">
+		<title>Especial de Deportes CNN: 2026 y un Mundial de Fútbol tan grande como polémico</title>
+	</programme>
 	<programme channel="27773" start="20261225010000 -0300" stop="20261225020000 -0300">
 		<title>Perspectivas con Mario González</title>
 		<desc>Analizando los temas que más conciernen e impactan al país.</desc>
@@ -16146,10 +16122,6 @@
 		<title>Perspectivas con Mario González</title>
 		<desc>Analizando los temas que más conciernen e impactan al país.</desc>
 	</programme>
-	<programme channel="27773" start="20261225080000 -0300" stop="20261225090000 -0300">
-		<title>Héroes de CNN: un tributo estelar</title>
-		<desc>Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton ?premio Legacy?, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de "CNN Hero of the Year" elegido por el público.</desc>
-	</programme>
 	<programme channel="27773" start="20261225090000 -0300" stop="20261225100000 -0300">
 		<title>Especial de Deportes CNN: 2026 y un Mundial de Fútbol tan grande como polémico</title>
 	</programme>
@@ -16162,17 +16134,6 @@
 	<programme channel="27773" start="20261225120000 -0300" stop="20261225130000 -0300">
 		<title>CNN América</title>
 	</programme>
-	<programme channel="27773" start="20261225130000 -0300" stop="20261225140000 -0300">
-		<title>Héroes de CNN: un tributo estelar</title>
-		<desc>Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton ?premio Legacy?, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de "CNN Hero of the Year" elegido por el público.</desc>
-	</programme>
-	<programme channel="27773" start="20261225140000 -0300" stop="20261225143000 -0300">
-		<title>Palmarito: el rincón de las tortugas</title>
-	</programme>
-	<programme channel="27773" start="20261225143000 -0300" stop="20261225150000 -0300">
-		<title>El mundo maravilloso de Quest</title>
-		<desc>El trotamundos Richard Quest viaja a diferentes ciudades para descubrir curiosidades que resultan imposibles de ver para los turistas.</desc>
-	</programme>
 	<programme channel="27773" start="20261225150000 -0300" stop="20261225160000 -0300">
 		<title>Redacción con Nacho Girón</title>
 		<desc>Noticias de última hora, temas de actualidad y los titulares de todo el mundo, con énfasis especial en el contenido regional de Sudamérica y México.</desc>
@@ -16184,14 +16145,6 @@
 	<programme channel="27773" start="20261225170000 -0300" stop="20261225180000 -0300">
 		<title>Redacción con Nacho Girón</title>
 		<desc>Noticias de última hora, temas de actualidad y los titulares de todo el mundo, con énfasis especial en el contenido regional de Sudamérica y México.</desc>
-	</programme>
-	<programme channel="27773" start="20261225180000 -0300" stop="20261225190000 -0300">
-		<title>Fiebre por la realeza: por qué EE.UU. no logra desvincularse de la Corona</title>
-		<desc>Rechazaron la monarquía británica hace 250 años. Entonces, ¿por qué los estadounidenses mantienen interés en la familia real, desde la coronación de la reina Isabel y la muerte de Diana hasta el #Megxit?</desc>
-	</programme>
-	<programme channel="27773" start="20261225190000 -0300" stop="20261225200000 -0300">
-		<title>K-todo</title>
-		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
 	</programme>
 	<programme channel="27773" start="20261225200000 -0300" stop="20261225210000 -0300">
 		<title>K-todo</title>
@@ -16309,7 +16262,6 @@
 	</programme>
 	<programme channel="27773" start="20261227013000 -0300" stop="20261227020000 -0300">
 		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
 	</programme>
 	<programme channel="27773" start="20261227020000 -0300" stop="20261227030000 -0300">
 		<title>Oppenheimer presenta</title>
@@ -16326,11 +16278,9 @@
 	</programme>
 	<programme channel="27773" start="20261227053000 -0300" stop="20261227083000 -0300">
 		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
 	</programme>
 	<programme channel="27773" start="20261227083000 -0300" stop="20261227110000 -0300">
 		<title>Deportes CNN</title>
-		<desc>La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes.</desc>
 	</programme>
 	<programme channel="123193" start="20261224210000 -0300" stop="20261224212500 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
@@ -16367,118 +16317,6 @@
 	<programme channel="123193" start="20261225053000 -0300" stop="20261225060000 -0300">
 		<title>Las aventuras del Gato con Botas</title>
 		<desc>Al buscar la colaboración del monstruoso Golem para resguardar a San Lorenzo, Gato descubre que su condición física no está tan filosa como pensaba.</desc>
-	</programme>
-	<programme channel="123193" start="20261225083500 -0300" stop="20261225090000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Junior se compra un cómic y siente culpa. Madame Arándano usa su superolfato para encontrar al alcalde.</desc>
-	</programme>
-	<programme channel="123193" start="20261225090000 -0300" stop="20261225092500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Bob pone a prueba sus habilidades como líder cuando el bote en el que viaja con sus amigos encalla en una isla. Junior trata de adaptarse a vivir con una nueva niñera.</desc>
-	</programme>
-	<programme channel="123193" start="20261225092500 -0300" stop="20261225095000 -0300">
-		<title>Dinotrux</title>
-		<desc>Un grupo de Dinotrux desplazado por un volcán acude a Ty para pedir ayuda, y la pandilla trabaja en equipo para construir un puente.</desc>
-	</programme>
-	<programme channel="123193" start="20261225095000 -0300" stop="20261225101500 -0300">
-		<title>Dinotrux</title>
-		<desc>Ty no logra que los Dinotrux nuevos sean organizados y cooperativos. D-Structor tiene un plan para causar un caos aún mayor en el cráter.</desc>
-	</programme>
-	<programme channel="123193" start="20261225101500 -0300" stop="20261225104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper, Stretch y Fatso deciden que ya están hartos del hedor del tío Stinky; por otra parte, el tío de Casper lo deja a cargo de la mansión.</desc>
-	</programme>
-	<programme channel="123193" start="20261225104000 -0300" stop="20261225110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper roba una poción de la amistad de su tío Stretch y la vierte sobre Thatch; después, Casper descubre que es el heredero de su antecesor Jasper el Bufón.</desc>
-	</programme>
-	<programme channel="123193" start="20261225110500 -0300" stop="20261225113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Como reina de la policía, Tip prohíbe todas las reglas, pero descubre por qué los Boov las necesitan. Tip y Oh ayudan a Die-Anne a confrontar a su mamá.</desc>
-	</programme>
-	<programme channel="123193" start="20261225113000 -0300" stop="20261225115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip choca con Krunkle durante un rodeo koobish. Oh llena a Tip de regalos por el aniversario de su amistad y ella deberá esforzarse para devolverle el gesto.</desc>
-	</programme>
-	<programme channel="123193" start="20261225115500 -0300" stop="20261225122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Orchoptitron está deprimido porque su novia lo ha dejado. Además, Peabody y Sherman viajan a Londres para conocer al inventor del inodoro: John Harrington.</desc>
-	</programme>
-	<programme channel="123193" start="20261225122000 -0300" stop="20261225124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Cuando Peabody y Sherman viajaron a la Antigua Grecia, mataron a la musa de la comedia y provocaron una alteración en el espacio y el tiempo. Para arreglar la historia, se unen a sus alter ego para derrotar a una versión cíborg de la Sra. Hughes.</desc>
-	</programme>
-	<programme channel="123193" start="20261225124500 -0300" stop="20261225131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Sherman aplasta a un rival al saltar un tiburón. Un afamado escultor aprende cómo hacerle frente a una madre autoritaria.</desc>
-	</programme>
-	<programme channel="123193" start="20261225131000 -0300" stop="20261225133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Ricky Ricón visita la calle Harvey para apagar un fuego. Las lecciones aprendidas de una fiesta ayudan a Ricky a hacer sus primeros amigos de verdad.</desc>
-	</programme>
-	<programme channel="123193" start="20261225133500 -0300" stop="20261225140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Mientras prueba el helado, Audrey muerde más de lo que puede masticar. Un gusano convierte a los chicos de la calle Harvey en zombis.</desc>
-	</programme>
-	<programme channel="123193" start="20261225140000 -0300" stop="20261225144500 -0300">
-		<title>Spirit: Cabalgando libre</title>
-		<desc>Lucky y su grupo organizan una campaña de duendes secretos cuando una tormenta de nieve amenaza con retrasar la Navidad.</desc>
-	</programme>
-	<programme channel="123193" start="20261225144500 -0300" stop="20261225151000 -0300">
-		<title>Spirit: Cabalgando libre</title>
-		<desc>Lucky y su grupo organizan una campaña de duendes secretos cuando una tormenta de nieve amenaza con retrasar la Navidad.</desc>
-	</programme>
-	<programme channel="123193" start="20261225151000 -0300" stop="20261225153500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Un baile escolar suena divertido, pero solo si los chicos pueden evitar que su aburrida profesora de Música sea la DJ.</desc>
-	</programme>
-	<programme channel="123193" start="20261225153500 -0300" stop="20261225160000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>George y Harold retroceden en el tiempo hasta el momento en que se inventó la tarea para intentar detenerla antes de que comience.</desc>
-	</programme>
-	<programme channel="123193" start="20261225160000 -0300" stop="20261225162500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Luego de que Erica critica el libro de historietas, George y Harold crean un nuevo personaje, un vampiro que le quita la alegría a todo.</desc>
-	</programme>
-	<programme channel="123193" start="20261225162500 -0300" stop="20261225165000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Una broma con papel higiénico acaba en retretes obstruidos y una explosión fatídica convierte a la nueva maestra de Francés en una momia.</desc>
-	</programme>
-	<programme channel="123193" start="20261225165000 -0300" stop="20261225171500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>George y Harold están tan decididos a ganar un concurso de cultivo de aguacates que convierten a su profesor de Ciencias en un monstruo.</desc>
-	</programme>
-	<programme channel="123193" start="20261225171500 -0300" stop="20261225174000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Los rumores circulan en torno al sombrío Bo Hweemuth, un estudiante misterioso con regalos secretos que tiene a toda la escuela aterrada.</desc>
-	</programme>
-	<programme channel="123193" start="20261225174000 -0300" stop="20261225180500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>El último cómic de los chicos inspira a su profesor de Español a convertirse en un superhéroe con poderes de otro mundo.</desc>
-	</programme>
-	<programme channel="123193" start="20261225180500 -0300" stop="20261225183000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Después de que Erica compara su suspensión con unas vacaciones, George y Harold utilizan todas las bromas del libro para también ser suspendidos.</desc>
-	</programme>
-	<programme channel="123193" start="20261225183000 -0300" stop="20261225185500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Un incidente conduce a George y Harold a la clandestinidad, pero hay un nuevo director cuando regresan y nadie los recuerda.</desc>
-	</programme>
-	<programme channel="123193" start="20261225185500 -0300" stop="20261225192000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los Templeton se topan con una gata policía vinculada al astuto villano Bootsy Calico. Tim domina el arte de la negociación.</desc>
-	</programme>
-	<programme channel="123193" start="20261225192000 -0300" stop="20261225194500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Un robo nocturno para salvar el empleo de Jefe Bebé convierte al generoso Tim en el audaz Tim Templeton.</desc>
-	</programme>
-	<programme channel="123193" start="20261225194500 -0300" stop="20261225201000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Con el plan de Bootsy Calico en marcha, Jefe Bebé reúne a sus colegas para vencer a Calico y sus gatos y salvar la ciudad.</desc>
-	</programme>
-	<programme channel="123193" start="20261225201000 -0300" stop="20261225203500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Jefe Bebé tiene una importante tarea. La alegre abuela de Tim se muda a la casa, pero la alegría dura poco, ya que los hermanos deberán compartir el cuarto.</desc>
 	</programme>
 	<programme channel="123193" start="20261225203500 -0300" stop="20261225210000 -0300">
 		<title>Un jefe en pañales: De vuelta a los negocios</title>
