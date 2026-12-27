@@ -1845,9 +1845,20 @@
 		<title>Crónicas</title>
 		<desc>Historias que hacen historia: una mirada profunda a los sucesos que impactan en la vida diaria de las personas.</desc>
 	</programme>
+	<programme channel="15178" start="20261225220000 -0300" stop="20261225230000 -0300">
+		<title>Conversando con Cristina Pacheco</title>
+		<desc>Entrevista con el actor y comediante mexicano.</desc>
+	</programme>
+	<programme channel="15178" start="20261225230000 -0300" stop="20261226000000 -0300">
+		<title>Noche, boleros y son</title>
+	</programme>
 	<programme channel="15178" start="20261226000000 -0300" stop="20261226010000 -0300">
 		<title>Punto de referencia, tu noticiero</title>
 		<desc>Espacio que busca atender a las audiencias y su derecho a estar informado, con el objetivo que los mexicanos tengan un espacio diferente al que se ve y escucha en los medios corporativos.</desc>
+	</programme>
+	<programme channel="15178" start="20261226010000 -0300" stop="20261226024500 -0300">
+		<title>Magic in the Moonlight</title>
+		<desc>Una comedia romántica sobre un hombre ingles que llega para desenmascarar una posible estafa. Esto puede llevar a complicaciones personales y profesionales.</desc>
 	</programme>
 	<programme channel="15178" start="20261226024500 -0300" stop="20261226030000 -0300">
 		<title>#Calle 11</title>
@@ -1877,10 +1888,6 @@
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
-	<programme channel="15178" start="20261226090700 -0300" stop="20261226093000 -0300">
-		<title>Pie Rojo</title>
-		<desc>Alex está triste porque Romi se fue de viaje y la extraña mucho.</desc>
-	</programme>
 	<programme channel="15178" start="20261226093000 -0300" stop="20261226093700 -0300">
 		<title>Tweedy &amp; Fluff</title>
 		<desc>Fluff juega con una bolita suave y Tweedy quiere investigar de dónde salió el juguete misterioso.</desc>
@@ -1888,14 +1895,6 @@
 	<programme channel="15178" start="20261226093700 -0300" stop="20261226094500 -0300">
 		<title>Los cuentos de Yetili</title>
 		<desc>Nina y León, dos ratoncitos, encuentran a Yétili, la mascota de la librería del barrio. Juntos, leen "Mi casa, tu casa".</desc>
-	</programme>
-	<programme channel="15178" start="20261226094500 -0300" stop="20261226095200 -0300">
-		<title>Lu y sus amigos</title>
-		<desc>Llega el día de ordenar para Biba, pero acaba enfadándose mientras limpia, porque su estrella de plastilina ha desaparecido y no la encuentra.</desc>
-	</programme>
-	<programme channel="15178" start="20261226095200 -0300" stop="20261226100000 -0300">
-		<title>Sam y Julia</title>
-		<desc>Julia se pregunta por qué su madre guarda los regalos que le ha dado en el armario, mientras que la madre de Sam los exhibe en la sala de estar.</desc>
 	</programme>
 	<programme channel="15178" start="20261226100000 -0300" stop="20261226101500 -0300">
 		<title>Edu y Lucy</title>
@@ -1913,10 +1912,6 @@
 		<title>Shaun, el cordero</title>
 		<desc>Shaun es un cordero inteligente y creativo, que conduce a sus amigos a continuas aventuras, y transforma la paz de la granja en un caos absoluto.</desc>
 	</programme>
-	<programme channel="15178" start="20261226104500 -0300" stop="20261226110000 -0300">
-		<title>Open Season: La naturaleza llama</title>
-		<desc>Una tortuga sufre un accidente y Elliot se ve obligado a realizar un acertijo confuso para evitar meterse en más problemas.</desc>
-	</programme>
 	<programme channel="15178" start="20261226110000 -0300" stop="20261226111500 -0300">
 		<title>Tú decides la aventura</title>
 	</programme>
@@ -1932,10 +1927,6 @@
 		<title>Moomin Valley</title>
 		<desc>Los Moomins vuelven a explorar tierras lejanas y mágicas en una nueva adaptación de la producción original de Tove Jansson.</desc>
 	</programme>
-	<programme channel="15178" start="20261226123000 -0300" stop="20261226125500 -0300">
-		<title>El libro rojo: Especies amenazadas</title>
-		<desc>El quetzal, el pavón y el águila arpía, aves que se encuentran en peligro debido a la deforestación.</desc>
-	</programme>
 	<programme channel="15178" start="20261226125500 -0300" stop="20261226130000 -0300">
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
@@ -1943,10 +1934,6 @@
 	<programme channel="15178" start="20261226130000 -0300" stop="20261226133000 -0300">
 		<title>31 minutos</title>
 		<desc>Homenaje al antiguo animador de programas infantiles e ídolo de todos, menos de Tulio; titulares: encuesta de Mico sobre si se recuerda del show de Tío Horacio, especial del desierto del Atacama, Rombos Man y los derechos del niño.</desc>
-	</programme>
-	<programme channel="15178" start="20261226133000 -0300" stop="20261226140000 -0300">
-		<title>31 minutos</title>
-		<desc>El Sr. Manguera ha vendido el canal a unos orientales y los recién llegados han cambiado todas las reglas previas.</desc>
 	</programme>
 	<programme channel="15178" start="20261226140000 -0300" stop="20261226150000 -0300">
 		<title>A + A (Amor y amistad)</title>
@@ -1962,9 +1949,6 @@
 	<programme channel="15178" start="20261226170000 -0300" stop="20261226181500 -0300">
 		<title>Conciertos OSIPN</title>
 		<desc>Serie de conciertos que compilan extraordinarias colaboraciones de distintas naturalezas con la OSIPN.</desc>
-	</programme>
-	<programme channel="15178" start="20261226181500 -0300" stop="20261226184500 -0300">
-		<title>México biocultural</title>
 	</programme>
 	<programme channel="15178" start="20261226184500 -0300" stop="20261226203000 -0300">
 		<title>Romance de fieras</title>
@@ -2291,10 +2275,6 @@
 	<programme channel="115147" start="20261226170000 -0300" stop="20261226180000 -0300">
 		<title>Imagen noticias con Crystal Mendívil</title>
 		<desc>Las noticias más relevantes del momento.</desc>
-	</programme>
-	<programme channel="115147" start="20261226180000 -0300" stop="20261226194500 -0300">
-		<title>Las cuatro bodas de Marisol</title>
-		<desc>Momentos antes de casarse, el novio descubre que su futura esposa ya está comprometida con otros tres pretendientes.</desc>
 	</programme>
 	<programme channel="115147" start="20261226194500 -0300" stop="20261226213000 -0300">
 		<title>El falso heredero</title>
@@ -3034,10 +3014,6 @@
 		<title>Mañanera 360</title>
 		<desc>Análisis de los temas de mayor interés de la conferencia matutina presidencial, así como un balance informativo de lo que sucede en México.</desc>
 	</programme>
-	<programme channel="114762" start="20261226130500 -0300" stop="20261226135500 -0300">
-		<title>TV médica</title>
-		<desc>El cáncer está relacionado con el proceso de desarrollo de las células, en los cuales estas se comportan de una forma anormal, con un crecimiento acelerado y con volúmenes tumorales.</desc>
-	</programme>
 	<programme channel="114762" start="20261226135500 -0300" stop="20261226153000 -0300">
 		<title>El seminarista</title>
 		<desc>Un seminarista se enreda en una relación confusa y sentimental, y comienza a dudar sobre su vocación sacerdotal.</desc>
@@ -3273,9 +3249,6 @@
 	<programme channel="20742" start="20261226121900 -0300" stop="20261226124900 -0300">
 		<title>Objetivo Planeta</title>
 		<desc>Debates que abordan en profundidad, con la ayuda de expertos, algunos de los temas centrales de la COP 26, Cumbre del Clima 2021, como la energía, el transporte o el papel de los jóvenes en la lucha contra el cambio climático.</desc>
-	</programme>
-	<programme channel="20742" start="20261226124900 -0300" stop="20261226130000 -0300">
-		<title>En una palabra: Luis Garcia Montero</title>
 	</programme>
 	<programme channel="20742" start="20261226130000 -0300" stop="20261226133000 -0300">
 		<title>Noticias 24h</title>
@@ -3581,13 +3554,25 @@
 		<title>Diario 24</title>
 		<desc>Cuatro horas de información continua para seguir la actualidad matinal al minuto. Una mirada detallada a las noticias que marcan cada jornada, desde los puntos donde se generan y con sus imágenes, voces y sonidos en directo.</desc>
 	</programme>
+	<programme channel="16374" start="20261225220000 -0300" stop="20261226000000 -0300">
+		<title>The Patriot Awards 2026</title>
+		<desc>The awards ceremony honors ordinary citizens, military personnel, first responders, veterans and public figures who embody patriotic values and acts of heroism in the United States.</desc>
+	</programme>
 	<programme channel="16374" start="20261226000000 -0300" stop="20261226010000 -0300">
 		<title>The Five</title>
 		<desc>The Five, co-hosted by Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. is a roundtable opinion program featuring an ensemble of five rotating network personalities who discuss and debate the hot issues across the spectrum from politics to pop culture. The hosts also conclude each show by selecting a topic of their choice for the "One More Thing" segment.</desc>
 	</programme>
+	<programme channel="16374" start="20261226020000 -0300" stop="20261226040000 -0300">
+		<title>The Patriot Awards 2026</title>
+		<desc>The awards ceremony honors ordinary citizens, military personnel, first responders, veterans and public figures who embody patriotic values and acts of heroism in the United States.</desc>
+	</programme>
 	<programme channel="16374" start="20261226040000 -0300" stop="20261226050000 -0300">
 		<title>The Five</title>
 		<desc>The Five, co-hosted by Dana Perino, Greg Gutfeld and Jesse Watters and rotating liberal co-hosts Jessica Tarlov and Harold Ford Jr. is a roundtable opinion program featuring an ensemble of five rotating network personalities who discuss and debate the hot issues across the spectrum from politics to pop culture. The hosts also conclude each show by selecting a topic of their choice for the "One More Thing" segment.</desc>
+	</programme>
+	<programme channel="16374" start="20261226060000 -0300" stop="20261226080000 -0300">
+		<title>The Patriot Awards 2026</title>
+		<desc>The awards ceremony honors ordinary citizens, military personnel, first responders, veterans and public figures who embody patriotic values and acts of heroism in the United States.</desc>
 	</programme>
 	<programme channel="16374" start="20261226080000 -0300" stop="20261226120000 -0300">
 		<title>Fox &amp; Friends Weekend</title>
@@ -7349,11 +7334,11 @@
 		<title>Mi casa en los suburbios</title>
 		<desc>Una mujer soltera busca su primera casa para estar más cerca de su familia en Pawling, Nueva York. Davina y Kristin le presentan algunas opciones.</desc>
 	</programme>
-	<programme channel="111055" start="20261228060000 -0300" stop="20261228062100 -0300">
+	<programme channel="111055" start="20261228060000 -0300" stop="20261228062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una pareja de jóvenes abandona la costa del sur de California y busca casa en Park City, Utah, una ciudad ubicada en las montañas. La pareja quiere una casa en la que vivir por mucho tiempo, pero el mercado inmobiliario de la zona es muy competitivo.</desc>
 	</programme>
-	<programme channel="111055" start="20261228062100 -0300" stop="20261228064400 -0300">
+	<programme channel="111055" start="20261228062200 -0300" stop="20261228064400 -0300">
 		<title>La mejor inversión</title>
 		<desc>Reformas de cocina y comedor en Vail, Colorado.</desc>
 	</programme>
@@ -7361,15 +7346,15 @@
 		<title>Carpas hawaianas</title>
 		<desc>Jenny y Nathan viajan a Waimanalo, Oahu, para construir una yurta en un establo para una pareja. Ellos lidian con la construcción de las paredes internas y el modelado de aluminio galvanizado.</desc>
 	</programme>
-	<programme channel="111055" start="20261228070400 -0300" stop="20261228074900 -0300">
+	<programme channel="111055" start="20261228070400 -0300" stop="20261228075000 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una familia amante de la naturaleza espera encontrar una casa junto a la Cadena de Lagos. Este antiguo campo de naranjos se ha convertido en un lugar de veraneo.</desc>
 	</programme>
-	<programme channel="111055" start="20261228074900 -0300" stop="20261228083200 -0300">
+	<programme channel="111055" start="20261228075000 -0300" stop="20261228083400 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Finalistas deben crear salas de estar con colores vivos; los diseñadores aparecen en "The Talk" para compartir consejos sobre los colores.</desc>
 	</programme>
-	<programme channel="111055" start="20261228083200 -0300" stop="20261228091700 -0300">
+	<programme channel="111055" start="20261228083400 -0300" stop="20261228091700 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una casa de Hollywood de pesadilla; una casa de la suerte; un castillo de lujo en Francia; una casa verde de piedra; apartamentos puntiagudos; un viejo molino de viento se asemeja a un panel de miel; casa irlandesa con la luz del día; torre colorida.</desc>
 	</programme>
@@ -14316,13 +14301,17 @@
 		<title>AD Ceuta FC vs. Albacete BP</title>
 		<desc>El AD Ceuta FC recibe al Albacete Balompié en el Estadio Municipal Alfonso Murube.</desc>
 	</programme>
-	<programme channel="160999" start="20261228030000 -0300" stop="20261228070000 -0300">
-		<title>Sky sports 21</title>
-		<desc>SKY Sports 21</desc>
+	<programme channel="160999" start="20261228030000 -0300" stop="20261228050000 -0300">
+		<title>Bayer 04 Leverkusen vs Eintracht Frankfurt</title>
+		<desc>Google Pixel 2026-2027: Jornada 7</desc>
 	</programme>
-	<programme channel="160999" start="20261228070000 -0300" stop="20261228110000 -0300">
-		<title>Sky sports 21</title>
-		<desc>SKY Sports 21</desc>
+	<programme channel="160999" start="20261228050000 -0300" stop="20261228070000 -0300">
+		<title>Eintracht Frankfurt vs VfL Wolfsburg</title>
+		<desc>Google Pixel Frauen Bundesliga 2026- 2027- Jornada 9</desc>
+	</programme>
+	<programme channel="160999" start="20261228070000 -0300" stop="20261228090000 -0300">
+		<title>Eintracht Frankfurt vs VfL Wolfsburg</title>
+		<desc>Google Pixel Frauen Bundesliga 2026- 2027- Jornada 9</desc>
 	</programme>
 	<programme channel="161000" start="20261225210000 -0300" stop="20261225230000 -0300">
 		<title>Athletic Club vs Real Betis</title>
@@ -14736,6 +14725,14 @@
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
 	</programme>
+	<programme channel="34710" start="20261226023000 -0300" stop="20261226050000 -0300">
+		<title>NFL Football</title>
+		<desc>The Bears host the Packers in NFL regular-season play at Soldier Field. At 11-3 and second in the NFC standings, Chicago welcomes an 8-6 Green Bay side that beat them, 31-7, earlier this season.</desc>
+	</programme>
+	<programme channel="34710" start="20261226050000 -0300" stop="20261226080000 -0300">
+		<title>NFL Football</title>
+		<desc>The Denver Broncos host the Buffalo Bills in NFL regular-season play at Empower Field at Mile High. First and second in the AFC square off in a Christmas Week 16 game. Denver stands at 11-3 and Buffalo at 12-2 heading into the contest.</desc>
+	</programme>
 	<programme channel="34710" start="20261226080000 -0300" stop="20261226103000 -0300">
 		<title>NFL Football</title>
 		<desc>The Seattle Seahawks host the Los Angeles Rams in regular-season Week 16 NFL action at Lumen Field. Seattle enters at 9-5, having won three straight while the Rams arrive at 8-6 off a win over Dallas in this late-season NFC West clash.</desc>
@@ -14743,9 +14740,6 @@
 	<programme channel="34710" start="20261226103000 -0300" stop="20261226130000 -0300">
 		<title>NFL Football</title>
 		<desc>The Bears host the Packers in NFL regular-season play at Soldier Field. At 11-3 and second in the NFC standings, Chicago welcomes an 8-6 Green Bay side that beat them, 31-7, earlier this season.</desc>
-	</programme>
-	<programme channel="34710" start="20261226130000 -0300" stop="20261226133000 -0300">
-		<title>NFL Matchup</title>
 	</programme>
 	<programme channel="34710" start="20261226133000 -0300" stop="20261226160000 -0300">
 		<title>NFL Football</title>
@@ -15881,8 +15875,20 @@
 		<title>Playlist Telehit</title>
 		<desc>Una playlist preparada para cuando no se sabe qué escuchar, con las canciones más top del momento.</desc>
 	</programme>
+	<programme channel="27773" start="20261225210000 -0300" stop="20261225220000 -0300">
+		<title>K-todo</title>
+		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
+	</programme>
+	<programme channel="27773" start="20261225220000 -0300" stop="20261225230000 -0300">
+		<title>K-todo</title>
+		<desc>Daniel Dae Kim analiza el auge mundial de la influencia surcoreana, examinando su impacto en ámbitos que van desde el cine y la música hasta la estética y la gastronomía.</desc>
+	</programme>
 	<programme channel="27773" start="20261225230000 -0300" stop="20261226000000 -0300">
 		<title>Dolly Parton: Las canciones que nos marcaron</title>
+	</programme>
+	<programme channel="27773" start="20261226020000 -0300" stop="20261226030000 -0300">
+		<title>Fiebre por la realeza: por qué EE.UU. no logra desvincularse de la Corona</title>
+		<desc>Rechazaron la monarquía británica hace 250 años. Entonces, ¿por qué los estadounidenses mantienen interés en la familia real, desde la coronación de la reina Isabel y la muerte de Diana hasta el #Megxit?</desc>
 	</programme>
 	<programme channel="27773" start="20261226040000 -0300" stop="20261226050000 -0300">
 		<title>Dolly Parton: Las canciones que nos marcaron</title>
@@ -15891,9 +15897,6 @@
 		<title>CNN negocios</title>
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
 	</programme>
-	<programme channel="27773" start="20261226090000 -0300" stop="20261226100000 -0300">
-		<title>Latinos 2026: Un año en primer plano</title>
-	</programme>
 	<programme channel="27773" start="20261226100000 -0300" stop="20261226130000 -0300">
 		<title>Clix</title>
 	</programme>
@@ -15901,21 +15904,12 @@
 		<title>CNN negocios</title>
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
 	</programme>
-	<programme channel="27773" start="20261226140000 -0300" stop="20261226170000 -0300">
-		<title>Latinos 2026: Un año en primer plano</title>
-	</programme>
 	<programme channel="27773" start="20261226170000 -0300" stop="20261226180000 -0300">
 		<title>CNN negocios</title>
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
 	</programme>
-	<programme channel="27773" start="20261226180000 -0300" stop="20261226190000 -0300">
-		<title>Latinos 2026: Un año en primer plano</title>
-	</programme>
 	<programme channel="27773" start="20261226190000 -0300" stop="20261226193000 -0300">
 		<title>GloboEconomía</title>
-	</programme>
-	<programme channel="27773" start="20261226193000 -0300" stop="20261226200000 -0300">
-		<title>En consulta con el Dr. Huerta</title>
 	</programme>
 	<programme channel="27773" start="20261226200000 -0300" stop="20261226210000 -0300">
 		<title>Mirador mundial</title>
@@ -16096,42 +16090,6 @@
 		<title>El amanecer de los Croods</title>
 		<desc>A Eep le encanta competir y se une a su nueva amiga Lerk para ganar un examen de caza en la escuela, sin importar lo que tenga que realizar.</desc>
 	</programme>
-	<programme channel="123193" start="20261226084500 -0300" stop="20261226091000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Larry y Bob aprenden sobre el perdón tras arruinarse los planes mutuamente. Los amigos se visten de robot y descubren el peligro de engañar a las personas.</desc>
-	</programme>
-	<programme channel="123193" start="20261226091000 -0300" stop="20261226093500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Los celos regresan al ataque cuando Papá Uva contrata a Bill para ser compañero de Larry. Luego, Larry y Bob se meten en una terrible batalla de mascotas.</desc>
-	</programme>
-	<programme channel="123193" start="20261226093500 -0300" stop="20261226100000 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Herraptiles logran huir de sus captores y crean un Trux Rex falso. Chatarra quiere usarlo para espantar a D-Structor.</desc>
-	</programme>
-	<programme channel="123193" start="20261226100000 -0300" stop="20261226102500 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Dinotrux están atrapados en una montaña magnética. Ty tratará de liberarlos con la ayuda de Revvit.</desc>
-	</programme>
-	<programme channel="123193" start="20261226102500 -0300" stop="20261226105000 -0300">
-		<title>Turbo FAST</title>
-		<desc>Turbo debe salvar la ciudad de un escarabajo tigre, que lo ha desafiado a una carrera de obstáculos llena de acrobacias.</desc>
-	</programme>
-	<programme channel="123193" start="20261226105000 -0300" stop="20261226111500 -0300">
-		<title>Turbo FAST</title>
-		<desc>White Shadow es invitado a correr contra su héroe, pero no se da cuenta de que la competencia está arreglada.</desc>
-	</programme>
-	<programme channel="123193" start="20261226111500 -0300" stop="20261226114000 -0300">
-		<title>Turbo FAST</title>
-		<desc>Chet entra en una peligrosa carrera; la tripulación debe detener las cucarachas del alcantarillado.</desc>
-	</programme>
-	<programme channel="123193" start="20261226114000 -0300" stop="20261226120500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Chiquilina y Diamantino idean un plan secreto para divertirse de noche. Satín y Sade llevan sus deberes como "gemelipracticantes" a un nuevo nivel.</desc>
-	</programme>
-	<programme channel="123193" start="20261226120500 -0300" stop="20261226123000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Poppy usa su astucia para compartir historias. Durante un día de actividades de guardabosques, CJ aprende una lección importante.</desc>
-	</programme>
 	<programme channel="123193" start="20261226123000 -0300" stop="20261226125500 -0300">
 		<title>Las aventuras del Gato con Botas</title>
 		<desc>Uli sostiene que conoce las debilidades del Lobo de Sangre, pero es capturado por el Rey Topo y Gato es el único que puede salvarlo.</desc>
@@ -16155,26 +16113,6 @@
 	<programme channel="123193" start="20261226143000 -0300" stop="20261226145500 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po descubre que fue envenenado y se dirige a un oasis de caravanas con la esperanza de descubrir quién es el perpetrador.</desc>
-	</programme>
-	<programme channel="123193" start="20261226145500 -0300" stop="20261226152000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los constantes berrinches del peor bebé del mundo alteran a todo el vecindario. El equipo de operaciones de Bebé-Corp intentará revertir la crisis.</desc>
-	</programme>
-	<programme channel="123193" start="20261226152000 -0300" stop="20261226154500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>La competencia por ser el más adorable se intensifica cuando un gatito callejero llega a casa de los Templeton y la familia decide adoptarlo.</desc>
-	</programme>
-	<programme channel="123193" start="20261226154500 -0300" stop="20261226161000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los Templeton asisten a la inauguración de un restaurante felinamente sospechoso que obliga a Jefe Bebé a convertir la noche familiar en una larga noche de trabajo.</desc>
-	</programme>
-	<programme channel="123193" start="20261226161000 -0300" stop="20261226163500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El detective espacial Dekker Botas Lunares, alter ego de Tim, quiere resolver un misterio de Bebé-Corp, y las pistas parecerían apuntar a un empleado de la empresa.</desc>
-	</programme>
-	<programme channel="123193" start="20261226163500 -0300" stop="20261226170000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El equipo de operaciones inscribe a uno de los suyos en un prestigioso concurso de belleza para asegurarse de que el ganador sea digno de la confianza de Bebé-Corp.</desc>
 	</programme>
 	<programme channel="123193" start="20261226170000 -0300" stop="20261226182500 -0300">
 		<title>La vida secreta de tus mascotas 2</title>
