@@ -1949,10 +1949,6 @@
 		<title>Operación mamut</title>
 		<desc>Un programa de humor político donde las noticias de cada día son el material principal.</desc>
 	</programme>
-	<programme channel="15178" start="20261228020000 -0300" stop="20261228030000 -0300">
-		<title>Anacleto se divorcia</title>
-		<desc>El portero de una fábrica tiene problemas con su esposa como consecuencia de las mentiras de un compañero de trabajo.</desc>
-	</programme>
 	<programme channel="15178" start="20261228030000 -0300" stop="20261228030200 -0300">
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
@@ -2222,10 +2218,6 @@
 	</programme>
 	<programme channel="115147" start="20261228010000 -0300" stop="20261228020000 -0300">
 		<title>Alma Mater</title>
-	</programme>
-	<programme channel="115147" start="20261228020000 -0300" stop="20261228023000 -0300">
-		<title>Qué importa la semana</title>
-		<desc>Las mejores noticias de la semana, pero llevadas con la mejor actitud para que el público tenga un excelente día.</desc>
 	</programme>
 	<programme channel="115147" start="20261228023000 -0300" stop="20261228030000 -0300">
 		<title>CV directo</title>
@@ -4107,10 +4099,6 @@
 	<programme channel="50798" start="20261228005000 -0300" stop="20261228013000 -0300">
 		<title>A Grande Família</title>
 		<desc>Tipicamente brasileira, a família Silva mora em um subúrbio na Zona Norte do Rio de Janeiro, convive com suas diferenças e ajuda reciprocamente a contornar as situações mais inusitadas.</desc>
-	</programme>
-	<programme channel="50798" start="20261228013000 -0300" stop="20261228024000 -0300">
-		<title>Em Família com Eliana</title>
-		<desc>O programa apresenta a grande final da segunda temporada do "Show em Família", com duas famílias na disputa pelo título de mais musical do Brasil e um carro zero-quilômetro. Para avaliar as apresentações e ajudar a escolher os campeões, Eliana recebe um júri especial formado por Simaria, Viviane Araujo, Reynaldo Gianecchini e Milton Cunha.</desc>
 	</programme>
 	<programme channel="50798" start="20261228024000 -0300" stop="20261228033000 -0300">
 		<title>Vai que Cola</title>
@@ -16566,12 +16554,6 @@
 		<title>Mirador mundial</title>
 		<desc>Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes.</desc>
 	</programme>
-	<programme channel="27773" start="20261228013000 -0300" stop="20261228020000 -0300">
-		<title>Deportes CNN</title>
-	</programme>
-	<programme channel="27773" start="20261228020000 -0300" stop="20261228030000 -0300">
-		<title>Showbiz</title>
-	</programme>
 	<programme channel="27773" start="20261228030000 -0300" stop="20261228040000 -0300">
 		<title>México opina</title>
 		<desc>Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios.</desc>
@@ -16805,14 +16787,6 @@
 	<programme channel="123193" start="20261228010500 -0300" stop="20261228013000 -0300">
 		<title>Las épicas aventuras del Capitán Calzoncillos</title>
 		<desc>Jorge y Berto le piden a Ricardo Plata que compre el campamento y expulse al Sr. Carrasquilla, pero el millonario quiere algo a cambio antes de poner los billetes.</desc>
-	</programme>
-	<programme channel="123193" start="20261228013000 -0300" stop="20261228022000 -0300">
-		<title>Los espantosos cuentos del Capitán Calzoncillos hack-loween</title>
-		<desc>Cuando Melvin intenta cancelar la fiesta de Halloween, los mejores amigos George y Harold crean sus propias vacaciones espeluznantes.</desc>
-	</programme>
-	<programme channel="123193" start="20261228022000 -0300" stop="20261228024500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Inspirados en su programa de televisión favorito, Jorge, Berto y el director Krupp salen disparados hacia el espacio exterior.</desc>
 	</programme>
 	<programme channel="123193" start="20261228024500 -0300" stop="20261228031500 -0300">
 		<title>El amanecer de los Croods</title>
