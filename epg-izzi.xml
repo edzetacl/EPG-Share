@@ -1953,10 +1953,6 @@
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
 	</programme>
-	<programme channel="15178" start="20261228030200 -0300" stop="20261228034500 -0300">
-		<title>Anacleto se divorcia</title>
-		<desc>El portero de una fábrica tiene problemas con su esposa como consecuencia de las mentiras de un compañero de trabajo.</desc>
-	</programme>
 	<programme channel="15178" start="20261228034500 -0300" stop="20261228044500 -0300">
 		<title>La hora nacional</title>
 		<desc>Un espacio para fortalecer la integración nacional a través del idioma, la cultura, las tradiciones y la creación artística.</desc>
@@ -1965,15 +1961,9 @@
 		<title>Colores del fútbol</title>
 		<desc>Una producción que busca explorar la pasión por el fútbol mediante un análisis de su enorme popularidad a lo largo del mundo contemporáneo.</desc>
 	</programme>
-	<programme channel="15178" start="20261228050000 -0300" stop="20261228060000 -0300">
-		<title>Noche, boleros y son</title>
-	</programme>
 	<programme channel="15178" start="20261228060000 -0300" stop="20261228074500 -0300">
 		<title>Diálogos en confianza</title>
 		<desc>Un espacio donde se abordan diversas problemáticas relacionadas con la salud y la familia. De la mano de expertos en la materia.</desc>
-	</programme>
-	<programme channel="15178" start="20261228074500 -0300" stop="20261228080000 -0300">
-		<title>Historia del pueblo mexicano</title>
 	</programme>
 	<programme channel="15178" start="20261228080000 -0300" stop="20261228083000 -0300">
 		<title>Aprender a envejecer</title>
@@ -15409,10 +15399,6 @@
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
 	</programme>
-	<programme channel="34710" start="20261228043000 -0300" stop="20261228070000 -0300">
-		<title>NFL Football</title>
-		<desc>The Cowboys host the Jaguars in NFL regular-season play at AT&amp;T Stadium. Dallas enter at 5-9 and losers of three straight, while Jacksonville arrive at 10-4 and winners of three of their last four.</desc>
-	</programme>
 	<programme channel="34710" start="20261228070000 -0300" stop="20261228080000 -0300">
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
@@ -16554,26 +16540,9 @@
 		<title>Mirador mundial</title>
 		<desc>Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes.</desc>
 	</programme>
-	<programme channel="27773" start="20261228030000 -0300" stop="20261228040000 -0300">
-		<title>México opina</title>
-		<desc>Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios.</desc>
-	</programme>
-	<programme channel="27773" start="20261228040000 -0300" stop="20261228050000 -0300">
-		<title>Oppenheimer presenta</title>
-		<desc>Un programa de análisis inteligente sobre los temas más relevantes de la actualidad política, económica y social que impactan en América Latina.</desc>
-	</programme>
 	<programme channel="27773" start="20261228050000 -0300" stop="20261228053000 -0300">
 		<title>Mirador mundial</title>
 		<desc>Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes.</desc>
-	</programme>
-	<programme channel="27773" start="20261228053000 -0300" stop="20261228060000 -0300">
-		<title>Deportes CNN</title>
-	</programme>
-	<programme channel="27773" start="20261228060000 -0300" stop="20261228070000 -0300">
-		<title>Latinos 2026: Un año en primer plano</title>
-	</programme>
-	<programme channel="27773" start="20261228070000 -0300" stop="20261228080000 -0300">
-		<title>Showbiz</title>
 	</programme>
 	<programme channel="27773" start="20261228080000 -0300" stop="20261228090000 -0300">
 		<title>México opina</title>
@@ -16792,57 +16761,17 @@
 		<title>El amanecer de los Croods</title>
 		<desc>Eep y su hermano juegan el primer juego de verdad de la historia. Tonk debe enfrentarse a su mayor miedo. Grug se pelea con la luna.</desc>
 	</programme>
-	<programme channel="123193" start="20261228031500 -0300" stop="20261228034000 -0300">
-		<title>El amanecer de los Croods</title>
-		<desc>Vecinos se mudan al lado de los Croods y se quejan de una pila de huesos que bloquea su visión. Los Croods empiezan la primera guerra de bromas de la historia.</desc>
-	</programme>
 	<programme channel="123193" start="20261228034000 -0300" stop="20261228041000 -0300">
 		<title>El show de Peabody y Sherman</title>
 		<desc>Los amigos de Sherman se presentan en el programa para participar en el juego de los emblemas. Además, Peabody y Sherman viajan a Misisipi para ayudar a Mark Twain a recuperar su máquina de escribir que había apostado jugando al póquer.</desc>
-	</programme>
-	<programme channel="123193" start="20261228041000 -0300" stop="20261228043500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Christine trata de impresionar a su hermana gemela, haciéndose pasar por la presentadora del programa.</desc>
 	</programme>
 	<programme channel="123193" start="20261228043500 -0300" stop="20261228050500 -0300">
 		<title>Viva el rey Julien</title>
 		<desc>El malvado Karl está dispuesto a acabar con el rey Julien; cuando captura a Clover y a Maurice, el rey debe rescatarlos de manos de su nuevo enemigo.</desc>
 	</programme>
-	<programme channel="123193" start="20261228050500 -0300" stop="20261228053000 -0300">
-		<title>Viva el rey Julien</title>
-		<desc>Cansado de arreglar las disputas de sus siervos, el rey Julien deja en su lugar a un rey falso y hace que se encienda la chispa de una rebelión.</desc>
-	</programme>
 	<programme channel="123193" start="20261228053000 -0300" stop="20261228060000 -0300">
 		<title>Viva el rey Julien</title>
 		<desc>Dispuesto a recuperar el trono, Tío rey Julien convence a Julien de ir a territorio Foosa.</desc>
-	</programme>
-	<programme channel="123193" start="20261228060000 -0300" stop="20261228063000 -0300">
-		<title>El amanecer de los Croods</title>
-		<desc>Grug no quiere que Eep se una a su equipo ganador y forma su propio grupo para jugar en el primer evento deportivo de la historia.</desc>
-	</programme>
-	<programme channel="123193" start="20261228063000 -0300" stop="20261228065500 -0300">
-		<title>El amanecer de los Croods</title>
-		<desc>Tonk simula ser algo que en realidad no es. Por su parte, una picadura tiene un gran efecto en Grug.</desc>
-	</programme>
-	<programme channel="123193" start="20261228065500 -0300" stop="20261228072500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Es la reunión anual de la gestión de monstruo, pero Casper queda atrapado; por otra parte, una abuelita nombra a Casper un héroe en la televisión por salvar la vida de sus gatos.</desc>
-	</programme>
-	<programme channel="123193" start="20261228072500 -0300" stop="20261228075000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Los padres de Ra se niegan a dejarlo ir al campamento escolar y él se escapa y se pierde en el bosque con Casper y Mantha. Una lección sobre tomar posesión de un cuerpo humano sale mal.</desc>
-	</programme>
-	<programme channel="123193" start="20261228075000 -0300" stop="20261228080000 -0300">
-		<title>Osito Charley</title>
-		<desc>Charley aprende a hacer mantequilla a partir de la leche, con un poco de ayuda de Caramel.</desc>
-	</programme>
-	<programme channel="123193" start="20261228080000 -0300" stop="20261228081000 -0300">
-		<title>Osito Charley</title>
-		<desc>Charley encuentra un nido de pájaros vacío en el jardín y decide que él mismo podría cuidar un pájaro bebé, pero se da cuenta de que no es fácil.</desc>
-	</programme>
-	<programme channel="123193" start="20261228081000 -0300" stop="20261228083500 -0300">
-		<title>El reino de las rimas</title>
-		<desc>Los amigos inventan misiones de práctica y quieren ayudar a otros. La señora Cucharón lleva al reino a los malabaristas, acróbatas y un trapecio.</desc>
 	</programme>
 	<programme channel="123193" start="20261228083500 -0300" stop="20261228090000 -0300">
 		<title>VeggieTales: En la Ciudad</title>
