@@ -1874,9 +1874,21 @@
 		<title>Once Lab</title>
 		<desc>El asombroso mundo de la ciencia con Ana Cristina Olvera, divulgadora de la NASA. Una colaboración con el Instituto Politécnico Nacional para fomentar el interés por la ciencia.</desc>
 	</programme>
+	<programme channel="15178" start="20261227000000 -0300" stop="20261227010000 -0300">
+		<title>Historias de vida</title>
+		<desc>Bailarina de ritmo afroamericano destacada en la época del Cine de Oro mexicano quien rompe con las reglas machistas y conservadoras de la época y sigue su pasión artística.</desc>
+	</programme>
+	<programme channel="15178" start="20261227010000 -0300" stop="20261227030000 -0300">
+		<title>Sinfonía de la Memoria</title>
+		<desc>Un reencuentro con los grandes compositores mexicanos fallecidos, donde el bolero, el romanticismo, el amor y el desamor se hacen presentes.</desc>
+	</programme>
 	<programme channel="15178" start="20261227030000 -0300" stop="20261227030200 -0300">
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
+	</programme>
+	<programme channel="15178" start="20261227030200 -0300" stop="20261227033000 -0300">
+		<title>Sinfonía de la Memoria</title>
+		<desc>Un reencuentro con los grandes compositores mexicanos fallecidos, donde el bolero, el romanticismo, el amor y el desamor se hacen presentes.</desc>
 	</programme>
 	<programme channel="15178" start="20261227051500 -0300" stop="20261227053000 -0300">
 		<title>Colores del fútbol</title>
@@ -1898,26 +1910,6 @@
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
-	<programme channel="15178" start="20261227090700 -0300" stop="20261227093000 -0300">
-		<title>Pie Rojo</title>
-		<desc>El laboratorio está muy sucio y hay que limpiarlo. Acompaña a Alex en esta divertida tarea.</desc>
-	</programme>
-	<programme channel="15178" start="20261227093000 -0300" stop="20261227093700 -0300">
-		<title>Tweedy &amp; Fluff</title>
-		<desc>Tweedy quiere jugar con Fluff a imaginar que navegan en un barco, pero no tiene mucho éxito.</desc>
-	</programme>
-	<programme channel="15178" start="20261227093700 -0300" stop="20261227094500 -0300">
-		<title>Los cuentos de Yetili</title>
-		<desc>Nina y León están haciendo máscaras de pájaros iguales a las de un libro que encontraron.</desc>
-	</programme>
-	<programme channel="15178" start="20261227094500 -0300" stop="20261227095200 -0300">
-		<title>Lu y sus amigos</title>
-		<desc>Lu y Biba encuentran arándanos de juguete y deciden jugar a la búsqueda del tesoro. Declan se une al juego y descubre que lo manipularon.</desc>
-	</programme>
-	<programme channel="15178" start="20261227095200 -0300" stop="20261227100000 -0300">
-		<title>Sam y Julia</title>
-		<desc>Sam y Julia reciben una semilla de la madre de Julia, la cual, según cuenta la leyenda, da un fruto que inspira valentía.</desc>
-	</programme>
 	<programme channel="15178" start="20261227100000 -0300" stop="20261227101500 -0300">
 		<title>Edu y Lucy</title>
 		<desc>Una serie que conecta a los niños con la naturaleza para concientizar la riqueza y la diversidad de la fauna y de la flora, durante las cuatro estaciones del año.</desc>
@@ -1934,24 +1926,12 @@
 		<title>Shaun, el cordero</title>
 		<desc>Shaun es un cordero inteligente y creativo, que conduce a sus amigos a continuas aventuras, y transforma la paz de la granja en un caos absoluto.</desc>
 	</programme>
-	<programme channel="15178" start="20261227104500 -0300" stop="20261227110000 -0300">
-		<title>Open Season: La naturaleza llama</title>
-		<desc>Elliot se mete en problemas cuando acepta el desafío de una pelea con el miembro más feroz y aterrador del Palacio de Mascotas.</desc>
-	</programme>
 	<programme channel="15178" start="20261227110000 -0300" stop="20261227111500 -0300">
 		<title>Tú decides la aventura</title>
 	</programme>
 	<programme channel="15178" start="20261227111500 -0300" stop="20261227113000 -0300">
 		<title>Academia de superhéroes</title>
 		<desc>Un grupo de alumnos de primer grado asiste a la escuela en un internado especial para futuros superhéroes.</desc>
-	</programme>
-	<programme channel="15178" start="20261227113000 -0300" stop="20261227120000 -0300">
-		<title>Fútbol callejero</title>
-		<desc>En su primer partido, los Bleus se enfrentan al equipo favorito del torneo: el FC Golmetti, en cuyas filas juega Jérémy.</desc>
-	</programme>
-	<programme channel="15178" start="20261227120000 -0300" stop="20261227123000 -0300">
-		<title>Silverpoint</title>
-		<desc>Cuatro chicos en el Campamento de Aventuras Silverpoint se topan con algo extraño enterrado en el bosque, lo que causa que sus vidas y el mundo a su alrededor se salgan de control.</desc>
 	</programme>
 	<programme channel="15178" start="20261227123000 -0300" stop="20261227140000 -0300">
 		<title>80 millones</title>
@@ -1971,9 +1951,6 @@
 	</programme>
 	<programme channel="15178" start="20261227180000 -0300" stop="20261227190000 -0300">
 		<title>A + A (Amor y amistad)</title>
-	</programme>
-	<programme channel="15178" start="20261227190000 -0300" stop="20261227193000 -0300">
-		<title>México biocultural</title>
 	</programme>
 	<programme channel="15178" start="20261227193000 -0300" stop="20261227210000 -0300">
 		<title>El Capitán Malacara</title>
@@ -2155,9 +2132,16 @@
 		<title>Actívate</title>
 		<desc>Pilates es un sistema de entrenamiento físico y mental que combina distintas especialidades como la gimnasia y el yoga.</desc>
 	</programme>
+	<programme channel="115147" start="20261226194500 -0300" stop="20261226213000 -0300">
+		<title>El falso heredero</title>
+		<desc>Un joven huérfano es explotado por un ladrón, pero se hace amigo de la joven a quien debía robar y el ladrón va a la cárcel.</desc>
+	</programme>
 	<programme channel="115147" start="20261226213000 -0300" stop="20261226230000 -0300">
 		<title>Lo mejor de Rocio a tu lado</title>
 		<desc>Lo mejor del programa donde se habla de todo lo que preocupa y, en conjunto, encontrar una solución.</desc>
+	</programme>
+	<programme channel="115147" start="20261226230000 -0300" stop="20261227003000 -0300">
+		<title>El minuto que cambió mi destino sin censura</title>
 	</programme>
 	<programme channel="115147" start="20261227003000 -0300" stop="20261227010000 -0300">
 		<title>Mentes únicas</title>
@@ -2258,10 +2242,6 @@
 	<programme channel="115147" start="20261227163000 -0300" stop="20261227181500 -0300">
 		<title>Lo mejor de Rocio a tu lado</title>
 		<desc>Lo mejor del programa donde se habla de todo lo que preocupa y, en conjunto, encontrar una solución.</desc>
-	</programme>
-	<programme channel="115147" start="20261227181500 -0300" stop="20261227200000 -0300">
-		<title>Diamante de ilusiones</title>
-		<desc>Un gerente del béisbol de las ligas menores recluta a un nuevo lanzador que tiene síndrome de Asperger.</desc>
 	</programme>
 	<programme channel="115147" start="20261227200000 -0300" stop="20261227213000 -0300">
 		<title>El guardaespaldas</title>
@@ -2979,10 +2959,6 @@
 	<programme channel="114762" start="20261227095000 -0300" stop="20261227105000 -0300">
 		<title>Encuadre iberoamericano</title>
 	</programme>
-	<programme channel="114762" start="20261227105000 -0300" stop="20261227115000 -0300">
-		<title>A fonda</title>
-		<desc>Se explica el exceso a través de la torta cubana. La torta, una manera diferente de enriquecerse, «que siempre tenga más» y siempre se puede más.</desc>
-	</programme>
 	<programme channel="114762" start="20261227115000 -0300" stop="20261227130500 -0300">
 		<title>France 24</title>
 		<desc>Las noticias y otros contenidos en inglés desde Francia.</desc>
@@ -3002,9 +2978,6 @@
 	<programme channel="114762" start="20261227161500 -0300" stop="20261227173000 -0300">
 		<title>Helio Flores, el hombre de negro</title>
 		<desc>El documental registra la obra de Helio Flores, referente del arte gráfico mexicano. Destaca su mirada crítica, la fuerza política de sus cartones y la animación de sus caricaturas. Un retrato íntimo e imprescindible que une sátira e historia.</desc>
-	</programme>
-	<programme channel="114762" start="20261227173000 -0300" stop="20261227192500 -0300">
-		<title>XEB 103 aniversario de la B grande de México</title>
 	</programme>
 	<programme channel="114762" start="20261227192500 -0300" stop="20261227210000 -0300">
 		<title>Festival Internacional Cervantino 2026</title>
@@ -3247,10 +3220,6 @@
 	<programme channel="20742" start="20261227114100 -0300" stop="20261227114900 -0300">
 		<title>Teledeporte, directo al Mundial</title>
 		<desc>Sigue la última hora con información, resúmenes e imágenes del Mundial 2026.</desc>
-	</programme>
-	<programme channel="20742" start="20261227114900 -0300" stop="20261227124400 -0300">
-		<title>En primicia</title>
-		<desc>Entrevistas en profundidad a 13 de los periodistas más relevantes y singulares de España. Con ellos, viajará al lugar de un hecho impactante del que fueron testigos, recordarán sus orígenes y se encontrarán con amigos y compañeros.</desc>
 	</programme>
 	<programme channel="20742" start="20261227124400 -0300" stop="20261227130000 -0300">
 		<title>Objetivo igualdad</title>
@@ -4118,14 +4087,6 @@
 		<title>Terra da Gente</title>
 		<desc>Conheça melhor a rica biodiversidade dos diversos cantos do Brasil e do mundo, com destaque para a fauna e a flora brasileiras.</desc>
 	</programme>
-	<programme channel="50798" start="20261227143000 -0300" stop="20261227154000 -0300">
-		<title>Esporte Espetacular</title>
-		<desc>Fique por dentro de tudo o que rolou durante a semana nos esportes e veja os gols pelo mundo afora. Entrevistas, reportagens sobre ciência esportiva e personagens históricos também fazem parte da atração.</desc>
-	</programme>
-	<programme channel="50798" start="20261227154000 -0300" stop="20261227162000 -0300">
-		<title>Tapas &amp; Beijos</title>
-		<desc>Rei some com o dinheiro que Fátima e Sueli pretendiam usar para montar o próprio negócio.</desc>
-	</programme>
 	<programme channel="50798" start="20261227162000 -0300" stop="20261227170000 -0300">
 		<title>A Grande Família</title>
 		<desc>Tipicamente brasileira, a família Silva mora em um subúrbio na Zona Norte do Rio de Janeiro, convive com suas diferenças e ajuda reciprocamente a contornar as situações mais inusitadas.</desc>
@@ -4133,10 +4094,6 @@
 	<programme channel="50798" start="20261227170000 -0300" stop="20261227182500 -0300">
 		<title>Roberto Carlos Especial - Saber Viver</title>
 		<desc>Ao lado de Daniel, Iza, Alexandre Pires e Maria Bethânia, Roberto Carlos recebe artistas de diferentes estilos, renovando uma tradição que há décadas acompanha as festas de dezembro.</desc>
-	</programme>
-	<programme channel="50798" start="20261227182500 -0300" stop="20261227193500 -0300">
-		<title>Em Família com Eliana</title>
-		<desc>O programa apresenta a grande final da segunda temporada do "Show em Família", com duas famílias na disputa pelo título de mais musical do Brasil e um carro zero-quilômetro. Para avaliar as apresentações e ajudar a escolher os campeões, Eliana recebe um júri especial formado por Simaria, Viviane Araujo, Reynaldo Gianecchini e Milton Cunha.</desc>
 	</programme>
 	<programme channel="50798" start="20261227193500 -0300" stop="20261227215000 -0300">
 		<title>Domingão com Huck</title>
@@ -4516,163 +4473,183 @@
 		<title>TgR Buongiorno Italia</title>
 		<desc>Programa informativo realizado por los trabajadores de la redacción regional del noticiero de RAI 3.</desc>
 	</programme>
-	<programme channel="16800" start="20261226190000 -0300" stop="20261226213000 -0300">
+	<programme channel="16800" start="20261226190000 -0300" stop="20261226210600 -0300">
 		<title>Lo mejor de La Voz</title>
 		<desc>Especial que recopila los momentos más épicos y divertidos del programa "La Voz".</desc>
 	</programme>
-	<programme channel="16800" start="20261226213000 -0300" stop="20261226223000 -0300">
+	<programme channel="16800" start="20261226210600 -0300" stop="20261226221000 -0300">
 		<title>Pasapalabra</title>
 		<desc>El mítico concurso "Pasapalabra" regresa renovado a la que fuera su casa, Antena 3, de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.</desc>
 	</programme>
-	<programme channel="16800" start="20261226223000 -0300" stop="20261226233000 -0300">
+	<programme channel="16800" start="20261226221000 -0300" stop="20261226233100 -0300">
 		<title>El hormiguero 3.0</title>
 		<desc>Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica. Presentado y dirigido por Pablo Motos.</desc>
 	</programme>
-	<programme channel="16800" start="20261226233000 -0300" stop="20261227020000 -0300">
+	<programme channel="16800" start="20261226233100 -0300" stop="20261227012100 -0300">
 		<title>La ruleta de la suerte</title>
 		<desc>Concurso que pone a prueba la agilidad mental, los reflejos y el conocimiento de cada uno de los participantes.</desc>
 	</programme>
-	<programme channel="16800" start="20261227020000 -0300" stop="20261227030000 -0300">
+	<programme channel="16800" start="20261227012100 -0300" stop="20261227060000 -0300">
 		<title>Aquí no hay quien viva</title>
 		<desc>Neox propone una divertida entrada de año.</desc>
 	</programme>
-	<programme channel="16800" start="20261227030000 -0300" stop="20261227043000 -0300">
+	<programme channel="16800" start="20261227060000 -0300" stop="20261227103100 -0300">
 		<title>Aquí no hay quien viva</title>
 		<desc>Neox propone una divertida entrada de año.</desc>
 	</programme>
-	<programme channel="16800" start="20261227043000 -0300" stop="20261227060000 -0300">
-		<title>Aquí no hay quien viva</title>
-		<desc>Neox propone una divertida entrada de año.</desc>
-	</programme>
-	<programme channel="16800" start="20261227060000 -0300" stop="20261227090000 -0300">
-		<title>Aquí no hay quien viva</title>
-		<desc>Neox propone una divertida entrada de año.</desc>
-	</programme>
-	<programme channel="16800" start="20261227090000 -0300" stop="20261227110000 -0300">
-		<title>Cocina abierta</title>
+	<programme channel="16800" start="20261227103100 -0300" stop="20261227110000 -0300">
+		<title>Cocina abierta de Karlos Arguiñano</title>
 		<desc>Karlos Arguiñano ofrece diversión e innovación para que comer cada día no sea una tarea monótona. Los niños son los que dan más guerra a la hora de comer, por eso Arguiñano no se olvidará de ellos y propondrá platos divertidos para sus paladares.</desc>
 	</programme>
-	<programme channel="16800" start="20261227110000 -0300" stop="20261227114500 -0300">
+	<programme channel="16800" start="20261227110000 -0300" stop="20261227113000 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261227114500 -0300" stop="20261227120000 -0300">
+	<programme channel="16800" start="20261227113000 -0300" stop="20261227113900 -0300">
+		<title>Deportes</title>
+		<desc>Sección de noticias relacionadas con el mundo del deporte.</desc>
+	</programme>
+	<programme channel="16800" start="20261227113900 -0300" stop="20261227114300 -0300">
+		<title>El tiempo</title>
+		<desc>Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena.</desc>
+	</programme>
+	<programme channel="16800" start="20261227114300 -0300" stop="20261227120900 -0300">
 		<title>Centímetros cúbicos</title>
 		<desc>Expertos en motor traen entrevistas, reportajes de seguridad vial, las nuevas tecnologías y pruebas a fondo con autos excepcionales.</desc>
 	</programme>
-	<programme channel="16800" start="20261227120000 -0300" stop="20261227130000 -0300">
+	<programme channel="16800" start="20261227120900 -0300" stop="20261227133000 -0300">
 		<title>El hormiguero 3.0</title>
 		<desc>Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica. Presentado y dirigido por Pablo Motos.</desc>
 	</programme>
-	<programme channel="16800" start="20261227130000 -0300" stop="20261227140000 -0300">
+	<programme channel="16800" start="20261227133000 -0300" stop="20261227143100 -0300">
 		<title>Frontón</title>
 		<desc>Los comienzos modestos de cinco peloteros dispuestos a conservar el deporte.</desc>
 	</programme>
-	<programme channel="16800" start="20261227140000 -0300" stop="20261227150000 -0300">
+	<programme channel="16800" start="20261227143100 -0300" stop="20261227153400 -0300">
 		<title>Equipo de investigación</title>
 		<desc>Un equipo de periodistas, encabezados por Gloria Serra, conducen reportajes sobre diversos temas de interés social.</desc>
 	</programme>
-	<programme channel="16800" start="20261227150000 -0300" stop="20261227160000 -0300">
+	<programme channel="16800" start="20261227153400 -0300" stop="20261227155700 -0300">
 		<title>El club de la comedia</title>
 		<desc>Un espacio de sketches, monólogos y confesiones cargadas de humor.</desc>
 	</programme>
-	<programme channel="16800" start="20261227160000 -0300" stop="20261227170000 -0300">
+	<programme channel="16800" start="20261227155700 -0300" stop="20261227165900 -0300">
 		<title>Hoteles con encanto</title>
 		<desc>Un programa que muestra las particularidades que diferencian a un hotel de otro.</desc>
 	</programme>
-	<programme channel="16800" start="20261227170000 -0300" stop="20261227174500 -0300">
+	<programme channel="16800" start="20261227165900 -0300" stop="20261227173300 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261227174500 -0300" stop="20261227190000 -0300">
-		<title>Los protegidos: El regreso</title>
-		<desc>Han pasado ocho años desde que la familia Castillo Rey tuvo un final feliz. Sin embargo, el paso del tiempo, el destino y un suceso desconocido los han ido separando. Ahora, una grave amenaza se cierne sobre ellos.</desc>
+	<programme channel="16800" start="20261227173300 -0300" stop="20261227174100 -0300">
+		<title>Deportes</title>
+		<desc>Sección de noticias relacionadas con el mundo del deporte.</desc>
 	</programme>
-	<programme channel="16800" start="20261227190000 -0300" stop="20261227203000 -0300">
-		<title>Sueños de libertad</title>
-		<desc>Begoña Montes es una mujer que vive atrapada en un matrimonio tóxico y busca la ansiada libertad en la España de 1958. Amor, rivalidad, familia, amistad, duelos de clases y, una historia optimista y esperanzadora.</desc>
+	<programme channel="16800" start="20261227174100 -0300" stop="20261227174400 -0300">
+		<title>El tiempo</title>
+		<desc>Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena.</desc>
 	</programme>
-	<programme channel="16800" start="20261227203000 -0300" stop="20261227223000 -0300">
-		<title>Pasapalabra</title>
-		<desc>El mítico concurso "Pasapalabra" regresa renovado a la que fuera su casa, Antena 3, de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.</desc>
+	<programme channel="16800" start="20261227174400 -0300" stop="20261227191400 -0300">
+		<title>Lo mejor de cada casa</title>
+		<desc>Como cada año, de la mano de los presentadores de la cadena, se ofrece una selección de las imágenes más divertidas, impactantes y sorprendentes del año.</desc>
 	</programme>
-	<programme channel="16800" start="20261227223000 -0300" stop="20261227233000 -0300">
+	<programme channel="16800" start="20261227191400 -0300" stop="20261227222900 -0300">
+		<title>Tu cara me suena</title>
+		<desc>Se recuerdan los mejores momentos vividos en las distintas ediciones del programa.</desc>
+	</programme>
+	<programme channel="16800" start="20261227222900 -0300" stop="20261227234600 -0300">
 		<title>El hormiguero 3.0</title>
 		<desc>Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica. Presentado y dirigido por Pablo Motos.</desc>
 	</programme>
-	<programme channel="16800" start="20261227233000 -0300" stop="20261228020000 -0300">
+	<programme channel="16800" start="20261227234600 -0300" stop="20261228020000 -0300">
 		<title>Atraco a las 3... y media</title>
 		<desc>Los empleados de una sucursal bancaria madrileña descubren que la empresa pretende despedirlos y como respuesta todos planean un robo perfecto.</desc>
 	</programme>
-	<programme channel="16800" start="20261228020000 -0300" stop="20261228040000 -0300">
+	<programme channel="16800" start="20261228020000 -0300" stop="20261228021500 -0300">
+		<title>Los Más...</title>
+		<desc>Los mejores videoclips del panorama musical y las últimas novedades.</desc>
+	</programme>
+	<programme channel="16800" start="20261228021500 -0300" stop="20261228045500 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261228040000 -0300" stop="20261228090000 -0300">
+	<programme channel="16800" start="20261228045500 -0300" stop="20261228093000 -0300">
 		<title>Espejo público</title>
 		<desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década. El programa además incluye investigaciones especiales de toda índole y analiza las problemáticas de forma profunda y desde un punto de vista objetivo, se incluye un segmento con las quejas y denuncias del público y se comentan las opiniones de la audiencia televidente que sigue al programa, la cual se conecta directamente por medio de la página web de forma dinámica.</desc>
 	</programme>
-	<programme channel="16800" start="20261228090000 -0300" stop="20261228110000 -0300">
+	<programme channel="16800" start="20261228093000 -0300" stop="20261228105800 -0300">
 		<title>Zapeando</title>
 		<desc>Se abordan temas de interés en las redes sociales, comentarios, divertidos montajes, y por supuesto, videos de zapping.</desc>
 	</programme>
-	<programme channel="16800" start="20261228110000 -0300" stop="20261228114500 -0300">
+	<programme channel="16800" start="20261228105800 -0300" stop="20261228113700 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261228114500 -0300" stop="20261228144500 -0300">
+	<programme channel="16800" start="20261228113700 -0300" stop="20261228114100 -0300">
+		<title>Deportes</title>
+		<desc>Sección de noticias relacionadas con el mundo del deporte.</desc>
+	</programme>
+	<programme channel="16800" start="20261228114100 -0300" stop="20261228151100 -0300">
 		<title>Espejo público</title>
 		<desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década. El programa además incluye investigaciones especiales de toda índole y analiza las problemáticas de forma profunda y desde un punto de vista objetivo, se incluye un segmento con las quejas y denuncias del público y se comentan las opiniones de la audiencia televidente que sigue al programa, la cual se conecta directamente por medio de la página web de forma dinámica.</desc>
 	</programme>
-	<programme channel="16800" start="20261228144500 -0300" stop="20261228151500 -0300">
+	<programme channel="16800" start="20261228151100 -0300" stop="20261228151300 -0300">
 		<title>Tu Tiempo con Roberto Brasero</title>
 		<desc>Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena.</desc>
 	</programme>
-	<programme channel="16800" start="20261228151500 -0300" stop="20261228154500 -0300">
+	<programme channel="16800" start="20261228151300 -0300" stop="20261228155500 -0300">
 		<title>Cocina abierta</title>
 		<desc>Karlos Arguiñano ofrece diversión e innovación para que comer cada día no sea una tarea monótona. Los niños son los que dan más guerra a la hora de comer, por eso Arguiñano no se olvidará de ellos y propondrá platos divertidos para sus paladares.</desc>
 	</programme>
-	<programme channel="16800" start="20261228154500 -0300" stop="20261228170000 -0300">
+	<programme channel="16800" start="20261228155500 -0300" stop="20261228170000 -0300">
 		<title>Pasapalabra</title>
 		<desc>El mítico concurso "Pasapalabra" regresa renovado a la que fuera su casa, Antena 3, de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.</desc>
 	</programme>
-	<programme channel="16800" start="20261228170000 -0300" stop="20261228174500 -0300">
+	<programme channel="16800" start="20261228170000 -0300" stop="20261228173500 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261228174500 -0300" stop="20261228191500 -0300">
+	<programme channel="16800" start="20261228173500 -0300" stop="20261228174100 -0300">
+		<title>Deportes</title>
+		<desc>Sección de noticias relacionadas con el mundo del deporte.</desc>
+	</programme>
+	<programme channel="16800" start="20261228174100 -0300" stop="20261228192600 -0300">
 		<title>Y ahora Sonsoles</title>
 		<desc>Se aborda la crónica social y toda la actualidad del día con un grupo de colaboradores de diversos ámbitos. El espacio se divide en diferentes secciones y cuenta con un equipo de reporteros que salen a la calle.</desc>
 	</programme>
-	<programme channel="16800" start="20261228191500 -0300" stop="20261228203000 -0300">
+	<programme channel="16800" start="20261228192600 -0300" stop="20261228202400 -0300">
 		<title>Sueños de libertad</title>
 		<desc>Begoña Montes es una mujer que vive atrapada en un matrimonio tóxico y busca la ansiada libertad en la España de 1958. Amor, rivalidad, familia, amistad, duelos de clases y, una historia optimista y esperanzadora.</desc>
 	</programme>
-	<programme channel="16800" start="20261228203000 -0300" stop="20261228213000 -0300">
+	<programme channel="16800" start="20261228202400 -0300" stop="20261228212800 -0300">
 		<title>La ruleta de la suerte</title>
 		<desc>Concurso que pone a prueba la agilidad mental, los reflejos y el conocimiento de cada uno de los participantes.</desc>
 	</programme>
-	<programme channel="16800" start="20261228213000 -0300" stop="20261228223000 -0300">
+	<programme channel="16800" start="20261228212800 -0300" stop="20261228222400 -0300">
 		<title>Pasapalabra</title>
 		<desc>El mítico concurso "Pasapalabra" regresa renovado a la que fuera su casa, Antena 3, de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.</desc>
 	</programme>
-	<programme channel="16800" start="20261228223000 -0300" stop="20261228233000 -0300">
+	<programme channel="16800" start="20261228222400 -0300" stop="20261228233000 -0300">
 		<title>El hormiguero 3.0</title>
 		<desc>Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica. Presentado y dirigido por Pablo Motos.</desc>
 	</programme>
-	<programme channel="16800" start="20261228233000 -0300" stop="20261229004500 -0300">
+	<programme channel="16800" start="20261228233000 -0300" stop="20261229003200 -0300">
 		<title>Salvados</title>
 		<desc>El programa Salvados emitirá la entrevista completa que el Papa Francisco concedió a Jordi Évole. Durante más de una hora, el Papa aborda temas como los abusos sexuales cometidos por religiosos, el papel de la mujer en la Iglesia católica y la inmigración.</desc>
 	</programme>
-	<programme channel="16800" start="20261229004500 -0300" stop="20261229020000 -0300">
+	<programme channel="16800" start="20261229003200 -0300" stop="20261229020100 -0300">
 		<title>Los protegidos: El regreso</title>
 		<desc>Han pasado ocho años desde que la familia Castillo Rey tuvo un final feliz. Sin embargo, el paso del tiempo, el destino y un suceso desconocido los han ido separando. Ahora, una grave amenaza se cierne sobre ellos.</desc>
 	</programme>
-	<programme channel="16800" start="20261229020000 -0300" stop="20261229040000 -0300">
+	<programme channel="16800" start="20261229020100 -0300" stop="20261229021500 -0300">
+		<title>Los Más...</title>
+		<desc>Los mejores videoclips del panorama musical y las últimas novedades.</desc>
+	</programme>
+	<programme channel="16800" start="20261229021500 -0300" stop="20261229045500 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261229040000 -0300" stop="20261229090000 -0300">
+	<programme channel="16800" start="20261229045500 -0300" stop="20261229090000 -0300">
 		<title>Espejo público</title>
 		<desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década. El programa además incluye investigaciones especiales de toda índole y analiza las problemáticas de forma profunda y desde un punto de vista objetivo, se incluye un segmento con las quejas y denuncias del público y se comentan las opiniones de la audiencia televidente que sigue al programa, la cual se conecta directamente por medio de la página web de forma dinámica.</desc>
 	</programme>
@@ -7441,11 +7418,11 @@
 		<title>Mi casa en los suburbios</title>
 		<desc>Una pareja decide dejar atrás su antigua vida para criar a su hija cerca de la naturaleza en Hudson Valley. Davina y Kristin deben cumplir sus aspiraciones de un estilo de vida de la granja a la mesa.</desc>
 	</programme>
-	<programme channel="111055" start="20261229060000 -0300" stop="20261229062100 -0300">
+	<programme channel="111055" start="20261229060000 -0300" stop="20261229062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una pareja no ve la hora de dejar atrás la vida en la ciudad y mudarse a Eden, Utah, con sus hermosas vistas panorámicas y espacios abiertos.</desc>
 	</programme>
-	<programme channel="111055" start="20261229062100 -0300" stop="20261229064400 -0300">
+	<programme channel="111055" start="20261229062200 -0300" stop="20261229064400 -0300">
 		<title>La mejor inversión</title>
 		<desc>Grandes reformas en Boston. Un porche cubierto se convierte en una suite principal. Renovación de la cocina. Zona de espera.</desc>
 	</programme>
@@ -7453,15 +7430,15 @@
 		<title>Carpas hawaianas</title>
 		<desc>Nathan y Jenny deciden que es hora de tener una vivienda más espaciosa debido a las necesidades de la familia, pero parece que lo planeado es más de lo que pueden hacer, al faltar solo cinco días para poder completar su proyecto en el tiempo pactado.</desc>
 	</programme>
-	<programme channel="111055" start="20261229070400 -0300" stop="20261229074900 -0300">
+	<programme channel="111055" start="20261229070400 -0300" stop="20261229075000 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una familia de militares, conocida por sus frecuentes traslados, busca una propiedad frente al lago que les sirva de punto de referencia. Su escapada frente al mar será un lugar donde los niños puedan crecer y crear recuerdos en el agua.</desc>
 	</programme>
-	<programme channel="111055" start="20261229074900 -0300" stop="20261229083200 -0300">
+	<programme channel="111055" start="20261229075000 -0300" stop="20261229083500 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Los finalistas deben crear una suite dormitorio de fantasía en un espacio circular.</desc>
 	</programme>
-	<programme channel="111055" start="20261229083200 -0300" stop="20261229091700 -0300">
+	<programme channel="111055" start="20261229083500 -0300" stop="20261229091600 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una casa hace olas en Los Ángeles; una casa Danesa abrazos a sus propietarios; graffiti; casa de burbuja de vidrio; antiguo aserradero; orbitando departamento francés; edificios de granjas italianas.</desc>
 	</programme>
@@ -14974,13 +14951,29 @@
 		<title>Sky Sports</title>
 		<desc>SKY trae para ti lo mejor de los eventos deportivos. Podrás disfrutar de la Wanda Diamond League, World Padel Tour,  NHL, Maratones, Patinaje sobre hielo, Taekwondo, Equitación y Gimnasia y mucho más.</desc>
 	</programme>
+	<programme channel="34710" start="20261226183000 -0300" stop="20261226213000 -0300">
+		<title>NFL Football</title>
+		<desc>Cincinnati defiende el liderato del Norte con Joe Burrow y Ja'Marr Chase, líderes del ataque aéreo. Indianapolis busca dar la sorpresa con Jonathan Taylor, pese a sus bajas ofensivas.</desc>
+	</programme>
 	<programme channel="34710" start="20261226213000 -0300" stop="20261226220000 -0300">
 		<title>NFL Gameday Kickoff</title>
 		<desc>Get ready for the day's National Football League action with interviews and expert analysis.</desc>
 	</programme>
+	<programme channel="34710" start="20261226220000 -0300" stop="20261227010000 -0300">
+		<title>NFL Football</title>
+		<desc>Minnesota pelea por la cima del Norte con Justin Jefferson y la mejor defensa de la NFL. Washington busca acercarse a playoffs con Jayden Daniels, tras caer ante Atlanta.</desc>
+	</programme>
 	<programme channel="34710" start="20261227010000 -0300" stop="20261227020000 -0300">
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
+	</programme>
+	<programme channel="34710" start="20261227020000 -0300" stop="20261227050000 -0300">
+		<title>NFL Football</title>
+		<desc>Minnesota pelea por la cima del Norte con Justin Jefferson y la mejor defensa de la NFL. Washington busca acercarse a playoffs con Jayden Daniels, tras caer ante Atlanta.</desc>
+	</programme>
+	<programme channel="34710" start="20261227050000 -0300" stop="20261227080000 -0300">
+		<title>NFL Football</title>
+		<desc>Cincinnati defiende el liderato del Norte con Joe Burrow y Ja'Marr Chase, líderes del ataque aéreo. Indianapolis busca dar la sorpresa con Jonathan Taylor, pese a sus bajas ofensivas.</desc>
 	</programme>
 	<programme channel="34710" start="20261227080000 -0300" stop="20261227110000 -0300">
 		<title>NFL Football</title>
@@ -16141,34 +16134,15 @@
 	<programme channel="27773" start="20261227040000 -0300" stop="20261227053000 -0300">
 		<title>Palmarito: el rincón de las tortugas</title>
 	</programme>
-	<programme channel="27773" start="20261227083000 -0300" stop="20261227110000 -0300">
-		<title>Deportes CNN</title>
-	</programme>
-	<programme channel="27773" start="20261227110000 -0300" stop="20261227120000 -0300">
-		<title>Latinos 2026: Un año en primer plano</title>
-	</programme>
 	<programme channel="27773" start="20261227120000 -0300" stop="20261227130000 -0300">
 		<title>CNN negocios</title>
 		<desc>Espacio de conversación alrededor del volátil mundo empresarial y económico.</desc>
-	</programme>
-	<programme channel="27773" start="20261227130000 -0300" stop="20261227150000 -0300">
-		<title>Deportes CNN</title>
-	</programme>
-	<programme channel="27773" start="20261227150000 -0300" stop="20261227160000 -0300">
-		<title>Latinos 2026: Un año en primer plano</title>
-	</programme>
-	<programme channel="27773" start="20261227160000 -0300" stop="20261227170000 -0300">
-		<title>En consulta con el Dr. Huerta</title>
 	</programme>
 	<programme channel="27773" start="20261227170000 -0300" stop="20261227180000 -0300">
 		<title>Dolly Parton: Las canciones que nos marcaron</title>
 	</programme>
 	<programme channel="27773" start="20261227180000 -0300" stop="20261227190000 -0300">
 		<title>Oppenheimer presenta</title>
-	</programme>
-	<programme channel="27773" start="20261227190000 -0300" stop="20261227200000 -0300">
-		<title>México opina</title>
-		<desc>Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios.</desc>
 	</programme>
 	<programme channel="27773" start="20261227200000 -0300" stop="20261227210000 -0300">
 		<title>Mirador mundial</title>
@@ -16371,42 +16345,6 @@
 		<title>El amanecer de los Croods</title>
 		<desc>Eep y su hermano juegan el primer juego de verdad de la historia. Tonk debe enfrentarse a su mayor miedo. Grug se pelea con la luna.</desc>
 	</programme>
-	<programme channel="123193" start="20261227084500 -0300" stop="20261227091000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Bob no sabe qué hacer cuando le ofrecen un trabajo en el museo. Bob se niega a compartir las galletas de la abuela.</desc>
-	</programme>
-	<programme channel="123193" start="20261227091000 -0300" stop="20261227093500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Larry se obsesiona con el nuevo equipo de Ichabeezer. Larry siente que no tiene estilo y comienza a imitar a sus amigos más extravagantes.</desc>
-	</programme>
-	<programme channel="123193" start="20261227093500 -0300" stop="20261227100000 -0300">
-		<title>Dinotrux</title>
-		<desc>Una bandada de Pteracópteros se estrella dentro del cráter, y los Dinotrux ayudan a rescatar a un amigo de las garras de los Chatarradáctilos.</desc>
-	</programme>
-	<programme channel="123193" start="20261227100000 -0300" stop="20261227102500 -0300">
-		<title>Dinotrux</title>
-		<desc>La pandilla trata de llegar a la casa a través de un área nevada al norte del cráter, donde conocen a un Dinotrux solitario, pero servicial que los ayuda a orientarse.</desc>
-	</programme>
-	<programme channel="123193" start="20261227102500 -0300" stop="20261227105000 -0300">
-		<title>Turbo FAST</title>
-		<desc>La tripulación viaja a África. Caracoles en lucha de sumo.</desc>
-	</programme>
-	<programme channel="123193" start="20261227105000 -0300" stop="20261227111500 -0300">
-		<title>Turbo FAST</title>
-		<desc>Las hormigas y su reina quieren apoderarse de la ciudad Starlight. Para evitarlo, Fuego desafiará a la reina a una carrera.</desc>
-	</programme>
-	<programme channel="123193" start="20261227111500 -0300" stop="20261227114000 -0300">
-		<title>Turbo FAST</title>
-		<desc>Ha llegado a la ciudad el nuevo perfume de Turbo y todos quieren impregnarse de su olor, pero de repente la ciudad es atacada por pájaros.</desc>
-	</programme>
-	<programme channel="123193" start="20261227114000 -0300" stop="20261227120500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Poppy aprende acerca de las cuerdas de Cupcakes &amp; Cavernas, un emocionante juego de fantasía. Branch intenta forjar una amistad con un visitante legendario.</desc>
-	</programme>
-	<programme channel="123193" start="20261227120500 -0300" stop="20261227123000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Ramón celebra un suceso importante, con algunas sorpresas. Comienza el Campeonato de Tiro al Blanco con Rebote Ball.</desc>
-	</programme>
 	<programme channel="123193" start="20261227123000 -0300" stop="20261227125500 -0300">
 		<title>Las aventuras del Gato con Botas</title>
 		<desc>Sin estar convencido, Gato acepta que Espadafina se una al ejército de defensa, pero ella no se entusiasma.</desc>
@@ -16430,34 +16368,6 @@
 	<programme channel="123193" start="20261227143000 -0300" stop="20261227145500 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Con la ayuda de la abuela Panda y el Sr. Ping, los niños intentan localizar a Po y reclutar a un aliado poco probable en el camino.</desc>
-	</programme>
-	<programme channel="123193" start="20261227145500 -0300" stop="20261227152000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Por primera vez, Jefe Bebé debe tomarse el día de trabajo porque sufre de estreñimiento y no puede ir al baño. Esta vez le tocará a Tim hacerse cago de la empresa.</desc>
-	</programme>
-	<programme channel="123193" start="20261227152000 -0300" stop="20261227154500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los hermanos se quedan en casa con la niñera mientras sus padres tienen una cita. Jefe Bebé solo quiere hacerla quedar mal, pero ella es demasiado buena.</desc>
-	</programme>
-	<programme channel="123193" start="20261227154500 -0300" stop="20261227161000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Mientras Tim trabaja horas extra para hacer el bien en el vecindario, Staci y Jefe Bebé se infiltran en una casa repleta de gatos para rescatar a Jimbo.</desc>
-	</programme>
-	<programme channel="123193" start="20261227161000 -0300" stop="20261227163500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El equipo une fuerzas para evitar que Mega Obeso Director Bebé gane una competencia arreglada de la oficina.</desc>
-	</programme>
-	<programme channel="123193" start="20261227163500 -0300" stop="20261227170000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Las vacaciones familiares "gratis" le terminan costando caro a Tim, quien debe mantener tranquilos a todos los bebés del avión durante el vuelo de ocho horas a París.</desc>
-	</programme>
-	<programme channel="123193" start="20261227170000 -0300" stop="20261227182500 -0300">
-		<title>Un gato con suerte</title>
-		<desc>Un gato mimado da por sentada la suerte que le ha tocado tras ser rescatado por una mujer de buen corazón. Cuando pierde su novena vida, el destino interviene para que emprenda un viaje transformador.</desc>
-	</programme>
-	<programme channel="123193" start="20261227182500 -0300" stop="20261227200000 -0300">
-		<title>Sherlock Gnomes</title>
-		<desc>Los entrañables gnomos de jardín Gnomeo y Julieta descubren que varios de sus amigos están desapareciendo, por lo que buscan la ayuda del legendario gnomo detective Sherlock Gnomes para resolver el caso.</desc>
 	</programme>
 	<programme channel="123193" start="20261227200000 -0300" stop="20261227212000 -0300">
 		<title>Sueños S.A.</title>
@@ -17107,12 +17017,8 @@
 	<programme channel="601334" start="20261229020000 -0300" stop="20261229060000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261229060000 -0300" stop="20261229080000 -0300">
+	<programme channel="601334" start="20261229060000 -0300" stop="20261229100000 -0300">
 		<title>Foxmas</title>
-	</programme>
-	<programme channel="601334" start="20261229080000 -0300" stop="20261229100000 -0300">
-		<title>Futbol Inglés</title>
-		<desc>Tottenham es duodécimo y busca reaccionar tras caer ante Liverpool y Hull, con Maddison como figura. Bournemouth marcha décimo y amenaza con Tavernier, su goleador.</desc>
 	</programme>
 	<programme channel="160762" start="20261226210000 -0300" stop="20261227000000 -0300">
 		<title>Party Mix</title>
