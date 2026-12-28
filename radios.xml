@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE tv SYSTEM "xmltv.dtd">
-<tv date="20261228045209 " generator-info-name="Python XMLTV Generator">
+<tv date="20261228063329 " generator-info-name="Python XMLTV Generator">
   <channel id="ADNRadio.cl"><display-name>ADN</display-name></channel>
   <channel id="USACH.cl"><display-name>USACH</display-name></channel>
   <channel id="Agricultura.cl"><display-name>Agricultura</display-name></channel>
@@ -102,6 +102,11 @@
   <channel id="mtv_rocks"><display-name>MTV Rocks</display-name></channel>
   <channel id="mtv_classic"><display-name>MTV Classic</display-name></channel>
   <channel id="SmithsonianChannel.cl"><display-name>Smithsonian Channel</display-name></channel>
+  <channel id="ReplayRadio.cl"><display-name>Replay Radio</display-name></channel>
+  <channel id="PichilemuTV.cl"><display-name>Pichilemu TV</display-name></channel>
+  <channel id="MargaMarga.cl"><display-name>Marga Marga TV</display-name></channel>
+  <channel id="PolarTV.cl"><display-name>Polar TV</display-name></channel>
+  <channel id="Soberania.cl"><display-name>Soberania TV</display-name></channel>
   <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="ADNRadio.cl">
     <title lang="es">ADN En La Noche</title>
     <desc lang="es">Revisa lo mejor del dia en ADN.</desc>
@@ -255,7 +260,7 @@
     <desc lang="es">En Sin Pretexto abordamos los desafios para la construccion de una agenda de futuro. Conversamos con quienes lideran ideas transformadoras e innovadoras, aquellas que producen cambios concretos y sin fronteras, las que impactan directamente en las personas y la sociedad. Un programa que busca democratizar el conocimiento. Conduce: Mirna Schindler.</desc>
   </programme>
   <programme start="20261228190000 -0300" stop="20261228200000 -0300" channel="USACH.cl">
-    <title lang="es">Programacion Radio USACH 994.5</title>
+    <title lang="es">Programacion Radio USACH 94.5</title>
     <desc lang="es">Programacion Radio USACH, 94.5 FM en Santiago</desc>
   </programme>
   <programme start="20261228200000 -0300" stop="20261228210000 -0300" channel="USACH.cl">
@@ -266,7 +271,7 @@
     <title lang="es">La Hora del Museo</title>
     <desc lang="es">En La Hora del Museo, el programa del Museo Histórico Nacional, la periodista Rocío Muñoz conversa sobre cultura, historia, patrimonio y actualidad junto a sus invitadas e invitados. Conduce: Rocio Muñoz</desc>
   </programme>
-  <programme start="20261228203000 -0300" stop="20261229000000 -0300" channel="USACH.cl">
+  <programme start="20261228220000 -0300" stop="20261229000000 -0300" channel="USACH.cl">
     <title lang="es">Musica en USACH</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
@@ -311,7 +316,7 @@
     <desc lang="es">En Sin Pretexto abordamos los desafios para la construccion de una agenda de futuro. Conversamos con quienes lideran ideas transformadoras e innovadoras, aquellas que producen cambios concretos y sin fronteras, las que impactan directamente en las personas y la sociedad. Un programa que busca democratizar el conocimiento. Conduce: Mirna Schindler.</desc>
   </programme>
   <programme start="20261229190000 -0300" stop="20261229200000 -0300" channel="USACH.cl">
-    <title lang="es">Programacion Radio USACH 994.5</title>
+    <title lang="es">Programacion Radio USACH 94.5</title>
     <desc lang="es">Programacion Radio USACH, 94.5 FM en Santiago</desc>
   </programme>
   <programme start="20261229200000 -0300" stop="20261229210000 -0300" channel="USACH.cl">
@@ -322,7 +327,7 @@
     <title lang="es">La Hora del Museo</title>
     <desc lang="es">En La Hora del Museo, el programa del Museo Histórico Nacional, la periodista Rocío Muñoz conversa sobre cultura, historia, patrimonio y actualidad junto a sus invitadas e invitados. Conduce: Rocio Muñoz</desc>
   </programme>
-  <programme start="20261229203000 -0300" stop="20261230000000 -0300" channel="USACH.cl">
+  <programme start="20261229220000 -0300" stop="20261230000000 -0300" channel="USACH.cl">
     <title lang="es">Musica en USACH</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
@@ -359,13 +364,13 @@
   <programme start="20261228160000 -0300" stop="20261228170000 -0300" channel="Agricultura.cl">
     <title lang="es">Juntos en Agricultura</title>
   </programme>
-  <programme start="20261228170000 -0300" stop="20261228170000 -0300" channel="Agricultura.cl">
+  <programme start="20261228170000 -0300" stop="20261228180000 -0300" channel="Agricultura.cl">
     <title lang="es">Mirada Velvet</title>
   </programme>
   <programme start="20261228180000 -0300" stop="20261228190000 -0300" channel="Agricultura.cl">
     <title lang="es">El Rompecabezas</title>
   </programme>
-  <programme start="20261228190000 -0300" stop="20261228220000 -0300" channel="Agricultura.cl">
+  <programme start="20261228190000 -0300" stop="20261228210000 -0300" channel="Agricultura.cl">
     <title lang="es">Llego la Hora</title>
   </programme>
   <programme start="20261228210000 -0300" stop="20261228220500 -0300" channel="Agricultura.cl">
@@ -407,13 +412,13 @@
   <programme start="20261229160000 -0300" stop="20261229170000 -0300" channel="Agricultura.cl">
     <title lang="es">Juntos en Agricultura</title>
   </programme>
-  <programme start="20261229170000 -0300" stop="20261229170000 -0300" channel="Agricultura.cl">
+  <programme start="20261229170000 -0300" stop="20261229180000 -0300" channel="Agricultura.cl">
     <title lang="es">Mirada Velvet</title>
   </programme>
   <programme start="20261229180000 -0300" stop="20261229190000 -0300" channel="Agricultura.cl">
     <title lang="es">El Rompecabezas</title>
   </programme>
-  <programme start="20261229190000 -0300" stop="20261229220000 -0300" channel="Agricultura.cl">
+  <programme start="20261229190000 -0300" stop="20261229210000 -0300" channel="Agricultura.cl">
     <title lang="es">Llego la Hora</title>
   </programme>
   <programme start="20261229210000 -0300" stop="20261229220500 -0300" channel="Agricultura.cl">
@@ -476,21 +481,17 @@
     <title lang="es">Carolina Non Stop</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
-  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="RadioActiva.cl">
+  <programme start="20261228000000 -0300" stop="20261228070000 -0300" channel="RadioActiva.cl">
     <title lang="es">Musica Radioactiva</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
-  <programme start="20261228060000 -0300" stop="20261228080000 -0300" channel="RadioActiva.cl">
+  <programme start="20261228070000 -0300" stop="20261228090000 -0300" channel="RadioActiva.cl">
     <title lang="es">Los Maginificos</title>
     <desc lang="es">Conduce Luis Hernandez y Juakolee</desc>
   </programme>
-  <programme start="20261228080000 -0300" stop="20261228100000 -0300" channel="RadioActiva.cl">
-    <title lang="es">Central Radioactiva</title>
-    <desc lang="es">Conduce Daniel &apos;EX-Huevo&apos; Fuenzalida</desc>
-  </programme>
-  <programme start="20261228100000 -0300" stop="20261228120000 -0300" channel="RadioActiva.cl">
-    <title lang="es">Bravas</title>
-    <desc lang="es">Conduce Rosario Bravo y Andrea Fuentes</desc>
+  <programme start="20261228090000 -0300" stop="20261228120000 -0300" channel="RadioActiva.cl">
+    <title lang="es">Pa K Me Invitan</title>
+    <desc lang="es">Conduce Rosario Bravo y Victor Aranda</desc>
   </programme>
   <programme start="20261228120000 -0300" stop="20261228140000 -0300" channel="RadioActiva.cl">
     <title lang="es">El Show de la Tencha</title>
@@ -512,21 +513,17 @@
     <title lang="es">Musica Radioactiva</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
-  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="RadioActiva.cl">
+  <programme start="20261229000000 -0300" stop="20261229070000 -0300" channel="RadioActiva.cl">
     <title lang="es">Musica Radioactiva</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
-  <programme start="20261229060000 -0300" stop="20261229080000 -0300" channel="RadioActiva.cl">
+  <programme start="20261229070000 -0300" stop="20261229090000 -0300" channel="RadioActiva.cl">
     <title lang="es">Los Maginificos</title>
     <desc lang="es">Conduce Luis Hernandez y Juakolee</desc>
   </programme>
-  <programme start="20261229080000 -0300" stop="20261229100000 -0300" channel="RadioActiva.cl">
-    <title lang="es">Central Radioactiva</title>
-    <desc lang="es">Conduce Daniel &apos;EX-Huevo&apos; Fuenzalida</desc>
-  </programme>
-  <programme start="20261229100000 -0300" stop="20261229120000 -0300" channel="RadioActiva.cl">
-    <title lang="es">Bravas</title>
-    <desc lang="es">Conduce Rosario Bravo y Andrea Fuentes</desc>
+  <programme start="20261229090000 -0300" stop="20261229120000 -0300" channel="RadioActiva.cl">
+    <title lang="es">Pa K Me Invitan</title>
+    <desc lang="es">Conduce Rosario Bravo y Victor Aranda</desc>
   </programme>
   <programme start="20261229120000 -0300" stop="20261229140000 -0300" channel="RadioActiva.cl">
     <title lang="es">El Show de la Tencha</title>
@@ -702,10 +699,7 @@
     <title lang="es">Musica en Infinita</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
-  <programme start="20261228000000 -0300" stop="20261228010000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Emprender es Clave (L a M) / Obssesion (J y V)</title>
-  </programme>
-  <programme start="20261228010000 -0300" stop="20261228070000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261228000000 -0300" stop="20261228070000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Musica en La Clave</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
@@ -713,16 +707,16 @@
     <title lang="es">Metropolis AM</title>
   </programme>
   <programme start="20261228080000 -0300" stop="20261228090000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Copano.News</title>
+    <title lang="es">Hora Clave</title>
   </programme>
-  <programme start="20261228090000 -0300" stop="20261228100000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Clave Morse</title>
-  </programme>
-  <programme start="20261228100000 -0300" stop="20261228110000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Aldea Global</title>
-  </programme>
-  <programme start="20261228110000 -0300" stop="20261228130000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261228090000 -0300" stop="20261228110000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Emprender es Clave</title>
+  </programme>
+  <programme start="20261228110000 -0300" stop="20261228120000 -0300" channel="RadioLaClave.cl">
+    <title lang="es">Bienestar Clave</title>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228130000 -0300" channel="RadioLaClave.cl">
+    <title lang="es">Red Experta</title>
   </programme>
   <programme start="20261228130000 -0300" stop="20261228150000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Metropolis Central</title>
@@ -730,35 +724,23 @@
   <programme start="20261228150000 -0300" stop="20261228160000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Ceda el Paso</title>
   </programme>
-  <programme start="20261228160000 -0300" stop="20261228170000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Caja de Pandora</title>
-  </programme>
-  <programme start="20261228170000 -0300" stop="20261228180000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261228160000 -0300" stop="20261228180000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Es Clave</title>
   </programme>
   <programme start="20261228180000 -0300" stop="20261228190000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Ocupados</title>
+    <title lang="es">Desiguales</title>
   </programme>
   <programme start="20261228190000 -0300" stop="20261228200000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Metropolis PM</title>
   </programme>
-  <programme start="20261228200000 -0300" stop="20261228210000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Transformacion Digital y Sostenible</title>
-  </programme>
-  <programme start="20261228210000 -0300" stop="20261228223000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261228200000 -0300" stop="20261228213000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Tan Solo un Momento</title>
   </programme>
-  <programme start="20261228223000 -0300" stop="20261228230000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261228213000 -0300" stop="20261229000000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Musica en La Clave</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
-  <programme start="20261228210000 -0300" stop="20261229000000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Emprender es Clave (L a M) / Obssesion (J y V)</title>
-  </programme>
-  <programme start="20261229000000 -0300" stop="20261229010000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Emprender es Clave (L a M) / Obssesion (J y V)</title>
-  </programme>
-  <programme start="20261229010000 -0300" stop="20261229070000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261229000000 -0300" stop="20261229070000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Musica en La Clave</title>
     <desc lang="es">Continuidad Musical</desc>
   </programme>
@@ -766,16 +748,16 @@
     <title lang="es">Metropolis AM</title>
   </programme>
   <programme start="20261229080000 -0300" stop="20261229090000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Copano.News</title>
+    <title lang="es">Hora Clave</title>
   </programme>
-  <programme start="20261229090000 -0300" stop="20261229100000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Clave Morse</title>
-  </programme>
-  <programme start="20261229100000 -0300" stop="20261229110000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Aldea Global</title>
-  </programme>
-  <programme start="20261229110000 -0300" stop="20261229130000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261229090000 -0300" stop="20261229110000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Emprender es Clave</title>
+  </programme>
+  <programme start="20261229110000 -0300" stop="20261229120000 -0300" channel="RadioLaClave.cl">
+    <title lang="es">Bienestar Clave</title>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229130000 -0300" channel="RadioLaClave.cl">
+    <title lang="es">Red Experta</title>
   </programme>
   <programme start="20261229130000 -0300" stop="20261229150000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Metropolis Central</title>
@@ -783,30 +765,21 @@
   <programme start="20261229150000 -0300" stop="20261229160000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Ceda el Paso</title>
   </programme>
-  <programme start="20261229160000 -0300" stop="20261229170000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Caja de Pandora</title>
-  </programme>
-  <programme start="20261229170000 -0300" stop="20261229180000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261229160000 -0300" stop="20261229180000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Es Clave</title>
   </programme>
   <programme start="20261229180000 -0300" stop="20261229190000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Ocupados</title>
+    <title lang="es">Desiguales</title>
   </programme>
   <programme start="20261229190000 -0300" stop="20261229200000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Metropolis PM</title>
   </programme>
-  <programme start="20261229200000 -0300" stop="20261229210000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Transformacion Digital y Sostenible</title>
-  </programme>
-  <programme start="20261229210000 -0300" stop="20261229223000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261229200000 -0300" stop="20261229213000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Tan Solo un Momento</title>
   </programme>
-  <programme start="20261229223000 -0300" stop="20261229230000 -0300" channel="RadioLaClave.cl">
+  <programme start="20261229213000 -0300" stop="20261230000000 -0300" channel="RadioLaClave.cl">
     <title lang="es">Musica en La Clave</title>
     <desc lang="es">Continuidad Musical</desc>
-  </programme>
-  <programme start="20261229210000 -0300" stop="20261230000000 -0300" channel="RadioLaClave.cl">
-    <title lang="es">Emprender es Clave (L a M) / Obssesion (J y V)</title>
   </programme>
   <programme start="20261228000000 -0300" stop="20261228070000 -0300" channel="Pauta.cl">
     <title lang="es">Musica en Pauta</title>
@@ -1819,36 +1792,148 @@
     <desc lang="es">Programacion UTalca TV</desc>
   </programme>
   <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+    <title lang="es">Cierre Transmisiones</title>
   </programme>
-  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+  <programme start="20261228060000 -0300" stop="20261228064000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Rutinas de ejercicios · Elena Malova</title>
+    <desc lang="es">Bienestar</desc>
   </programme>
-  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+  <programme start="20261228064000 -0300" stop="20261228070000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Evelios</title>
   </programme>
-  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+  <programme start="20261228070000 -0300" stop="20261228080000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">TV Educa Chile</title>
+    <desc lang="es">Contenido educativo y cultural para niñas, niños y jóvenes producido por la TV Pública de Chile. Anteriormente conocido como CNTV Infantil.</desc>
+  </programme>
+  <programme start="20261228080000 -0300" stop="20261228090000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Portavoz Noticias</title>
+    <desc lang="es">El noticiario en cadena de ARCATEL: información nacional con mirada regional.</desc>
+  </programme>
+  <programme start="20261228090000 -0300" stop="20261228103000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">La Mañana de Uno - El Matinal de Ñuble</title>
+    <desc lang="es">El matinal de Ñuble: información, conversación y temas que importan para empezar bien el día :)</desc>
+  </programme>
+  <programme start="20261228103000 -0300" stop="20261228110000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Reportajes Fondo de Medios</title>
+  </programme>
+  <programme start="20261228110000 -0300" stop="20261228120000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Doctor en Casa</title>
+    <desc lang="es">Especialistas responden las dudas de salud más frecuentes. Producido por Brainstorm.</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228130000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Portavoz Noticias</title>
+    <desc lang="es">El noticiario en cadena de ARCATEL: información nacional con mirada regional.</desc>
+  </programme>
+  <programme start="20261228130000 -0300" stop="20261228140000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Sesión de Noticias</title>
+    <desc lang="es">El noticiero regional de Canal 1. La actualidad de Ñuble contada desde Chillán, en simultáneo a través de Radios Alborada y Cariñosa.</desc>
+  </programme>
+  <programme start="20261228140000 -0300" stop="20261228150000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">DPelicula</title>
+    <desc lang="es">D Película es un programa dedicado a los amantes del cine, enfocado en conectar la magia del cine con sus propios creadores.</desc>
+  </programme>
+  <programme start="20261228150000 -0300" stop="20261228170000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">No es Lo Mismo</title>
+    <desc lang="es">Transmision en conjunto con Tevex</desc>
+  </programme>
+  <programme start="20261228170000 -0300" stop="20261228180000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Aquí emprendo · Ideas que transforman</title>
+    <desc lang="es">Dirigido por DIDEPRO de la Municipalidad de Chillán. Busca impulsar el emprendimiento en la región y dar herramientas para hacerlo.</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261228190000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Repetición Lo mejor de &quot;La Mañana de Uno&quot;</title>
+    <desc lang="es">El matinal de Ñuble: información, conversación y temas que importan para empezar bien el día :)</desc>
+  </programme>
+  <programme start="20261228190000 -0300" stop="20261228200000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Muralma</title>
+  </programme>
+  <programme start="20261228200000 -0300" stop="20261228210000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Repeticion &quot;Sesión de Noticias&quot;</title>
+    <desc lang="es">El noticiero regional de Canal 1. La actualidad de Ñuble contada desde Chillán</desc>
+  </programme>
+  <programme start="20261228210000 -0300" stop="20261228220000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Portavoz Noticias</title>
+    <desc lang="es">El noticiario en cadena de ARCATEL: información nacional con mirada regional.</desc>
+  </programme>
+  <programme start="20261228220000 -0300" stop="20261228230000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Umbrales</title>
+    <desc lang="es">Documentales de creación nacional dirigidos por Hugo Mazuela. Historias que cruzan los límites.</desc>
+  </programme>
+  <programme start="20261228230000 -0300" stop="20261229000000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Documentales DW</title>
+    <desc lang="es">Documental</desc>
   </programme>
   <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+    <title lang="es">Cierre Transmisiones</title>
   </programme>
-  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+  <programme start="20261229060000 -0300" stop="20261229064000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Rutinas de ejercicios · Elena Malova</title>
+    <desc lang="es">Bienestar</desc>
   </programme>
-  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+  <programme start="20261229064000 -0300" stop="20261229070000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Evelios</title>
   </programme>
-  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="Canal1Chillan.cl">
-    <title lang="es">Canal 1 Chillan</title>
-    <desc lang="es">Programacion Canal 1 Chillan</desc>
+  <programme start="20261229070000 -0300" stop="20261229080000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">TV Educa Chile</title>
+    <desc lang="es">Contenido educativo y cultural para niñas, niños y jóvenes producido por la TV Pública de Chile. Anteriormente conocido como CNTV Infantil.</desc>
+  </programme>
+  <programme start="20261229080000 -0300" stop="20261229090000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Portavoz Noticias</title>
+    <desc lang="es">El noticiario en cadena de ARCATEL: información nacional con mirada regional.</desc>
+  </programme>
+  <programme start="20261229090000 -0300" stop="20261229103000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">La Mañana de Uno - El Matinal de Ñuble</title>
+    <desc lang="es">El matinal de Ñuble: información, conversación y temas que importan para empezar bien el día :)</desc>
+  </programme>
+  <programme start="20261229103000 -0300" stop="20261229110000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Reportajes Fondo de Medios</title>
+  </programme>
+  <programme start="20261229110000 -0300" stop="20261229120000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Doctor en Casa</title>
+    <desc lang="es">Especialistas responden las dudas de salud más frecuentes. Producido por Brainstorm.</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229130000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Portavoz Noticias</title>
+    <desc lang="es">El noticiario en cadena de ARCATEL: información nacional con mirada regional.</desc>
+  </programme>
+  <programme start="20261229130000 -0300" stop="20261229140000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Sesión de Noticias</title>
+    <desc lang="es">El noticiero regional de Canal 1. La actualidad de Ñuble contada desde Chillán, en simultáneo a través de Radios Alborada y Cariñosa.</desc>
+  </programme>
+  <programme start="20261229140000 -0300" stop="20261229150000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">DPelicula</title>
+    <desc lang="es">D Película es un programa dedicado a los amantes del cine, enfocado en conectar la magia del cine con sus propios creadores.</desc>
+  </programme>
+  <programme start="20261229150000 -0300" stop="20261229170000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">No es Lo Mismo</title>
+    <desc lang="es">Transmision en conjunto con Tevex</desc>
+  </programme>
+  <programme start="20261229170000 -0300" stop="20261229180000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Aquí emprendo · Ideas que transforman</title>
+    <desc lang="es">Dirigido por DIDEPRO de la Municipalidad de Chillán. Busca impulsar el emprendimiento en la región y dar herramientas para hacerlo.</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261229190000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Repetición Lo mejor de &quot;La Mañana de Uno&quot;</title>
+    <desc lang="es">El matinal de Ñuble: información, conversación y temas que importan para empezar bien el día :)</desc>
+  </programme>
+  <programme start="20261229190000 -0300" stop="20261229200000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Muralma</title>
+  </programme>
+  <programme start="20261229200000 -0300" stop="20261229210000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Repeticion &quot;Sesión de Noticias&quot;</title>
+    <desc lang="es">El noticiero regional de Canal 1. La actualidad de Ñuble contada desde Chillán</desc>
+  </programme>
+  <programme start="20261229210000 -0300" stop="20261229220000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Portavoz Noticias</title>
+    <desc lang="es">El noticiario en cadena de ARCATEL: información nacional con mirada regional.</desc>
+  </programme>
+  <programme start="20261229220000 -0300" stop="20261229230000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Umbrales</title>
+    <desc lang="es">Documentales de creación nacional dirigidos por Hugo Mazuela. Historias que cruzan los límites.</desc>
+  </programme>
+  <programme start="20261229230000 -0300" stop="20261230000000 -0300" channel="Canal1Chillan.cl">
+    <title lang="es">Documentales DW</title>
+    <desc lang="es">Documental</desc>
   </programme>
   <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="InteractivaTV.cl">
     <title lang="es">Interactiva TV</title>
@@ -2330,37 +2415,81 @@
     <title lang="es">Radio Concierto</title>
     <desc lang="es">Programacion Radio Concierto</desc>
   </programme>
-  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228000000 -0300" stop="20261228070000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Rock &amp; Roll All Nite</title>
   </programme>
-  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228070000 -0300" stop="20261228090000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Palabra que es noticia</title>
+    <desc lang="es">Antonio Quinteros y Andrea Moletto</desc>
   </programme>
-  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228090000 -0300" stop="20261228093000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Mercado Futuro</title>
+    <desc lang="es">Con Antonio Quinteros</desc>
   </programme>
-  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228093000 -0300" stop="20261228120000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">La Ley del Rock</title>
+    <desc lang="es">Con Pato Cuevas</desc>
   </programme>
-  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228120000 -0300" stop="20261228130000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Futuro Fútbol Club</title>
+    <desc lang="es">Borghi, Poli, Mendez, Abarca, Oyarzun y Ponce</desc>
   </programme>
-  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228130000 -0300" stop="20261228150000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Con la ayuda de mis amigos</title>
+    <desc lang="es">Con Sergio &quot;Pirincho&quot; Cárcamo</desc>
   </programme>
-  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228150000 -0300" stop="20261228180000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Rock Shop</title>
+    <desc lang="es">Con Rainiero Guerrero</desc>
   </programme>
-  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="RadioFuturo.cl">
-    <title lang="es">Radio Futuro</title>
-    <desc lang="es">Programacion Radio Futuro</desc>
+  <programme start="20261228180000 -0300" stop="20261228200000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Palabras sacan palabras</title>
+    <desc lang="es">Con Álvaro Paci y Andrea Moletto</desc>
+  </programme>
+  <programme start="20261228200000 -0300" stop="20261228210000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Rock &amp; Ruedas</title>
+    <desc lang="es">Walo Frías y Carlos Jimeno</desc>
+  </programme>
+  <programme start="20261228210000 -0300" stop="20261229000000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Programación Radio Futuro</title>
+  </programme>
+  <programme start="20261229000000 -0300" stop="20261229070000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Rock &amp; Roll All Nite</title>
+  </programme>
+  <programme start="20261229070000 -0300" stop="20261229090000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Palabra que es noticia</title>
+    <desc lang="es">Antonio Quinteros y Andrea Moletto</desc>
+  </programme>
+  <programme start="20261229090000 -0300" stop="20261229093000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Mercado Futuro</title>
+    <desc lang="es">Con Antonio Quinteros</desc>
+  </programme>
+  <programme start="20261229093000 -0300" stop="20261229120000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">La Ley del Rock</title>
+    <desc lang="es">Con Pato Cuevas</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229130000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Futuro Fútbol Club</title>
+    <desc lang="es">Borghi, Poli, Mendez, Abarca, Oyarzun y Ponce</desc>
+  </programme>
+  <programme start="20261229130000 -0300" stop="20261229150000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Con la ayuda de mis amigos</title>
+    <desc lang="es">Con Sergio &quot;Pirincho&quot; Cárcamo</desc>
+  </programme>
+  <programme start="20261229150000 -0300" stop="20261229180000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Rock Shop</title>
+    <desc lang="es">Con Rainiero Guerrero</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261229200000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Palabras sacan palabras</title>
+    <desc lang="es">Con Álvaro Paci y Andrea Moletto</desc>
+  </programme>
+  <programme start="20261229200000 -0300" stop="20261229210000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Rock &amp; Ruedas</title>
+    <desc lang="es">Walo Frías y Carlos Jimeno</desc>
+  </programme>
+  <programme start="20261229210000 -0300" stop="20261230000000 -0300" channel="RadioFuturo.cl">
+    <title lang="es">Programación Radio Futuro</title>
   </programme>
   <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="RadioLaMetro.cl">
     <title lang="es">Radio La Metro</title>
@@ -3998,25 +4127,9 @@
     <title lang="es">AC/DC - Circus Krone</title>
     <desc lang="es">Filmed at the world famous Circus Krone in Munich, this AC/DC concert from June 17, 2003 features standout performances of &quot;Rock N Roll Damnation&quot; and &quot;What&apos;s Next To The Moon&quot; and more.</desc>
   </programme>
-  <programme start="20261227210000 -0300" stop="20261227235700 -0300" channel="mtv_rocks">
+  <programme start="20261227210000 -0300" stop="20261228014300 -0300" channel="mtv_rocks">
     <title lang="es">MTV Rocks</title>
     <desc lang="es">no info available</desc>
-  </programme>
-  <programme start="20261227235700 -0300" stop="20261228002900 -0300" channel="mtv_rocks">
-    <title lang="es">Rock Anthems of the Century</title>
-    <desc lang="es">Boulevard Of Broken Dreams (Green Day) / Many Of Horror (Biffy Clyro) / Mountain At My Gates (Foals) / Sugar We&apos;re Going Down (Fall Out Boy) / Youth Of The Nation (P.O.D) / Last Resort (Papa Roach) / The Bitter End (Placebo)</desc>
-  </programme>
-  <programme start="20261228002900 -0300" stop="20261228005500 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Sweet Child O&apos; Mine (Guns N&apos; Roses) / (You Gotta) Fight For Your Right (To Party) (Beastie Boys) / Back In Black (AC/DC) / Born To Run (Bruce Springsteen) / Alone (Heart)</desc>
-  </programme>
-  <programme start="20261228005500 -0300" stop="20261228012000 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Is This Love (Whitesnake) / Rosanna (Toto) / Poison (Alice Cooper) / Start Me Up (Rolling Stones) / Love Is A Battlefield (Pat Benatar)</desc>
-  </programme>
-  <programme start="20261228012000 -0300" stop="20261228014300 -0300" channel="mtv_rocks">
-    <title lang="es">80s Rock Anthems</title>
-    <desc lang="es">Number Of The Beast (Iron Maiden) / Living On A Prayer (Bon Jovi) / Kayleigh (Marillion) / Youth Gone Wild (Skid Row) / Summer of &apos;69 (Bryan Adams)</desc>
   </programme>
   <programme start="20261228014300 -0300" stop="20261228020700 -0300" channel="mtv_rocks">
     <title lang="es">80s Rock Anthems</title>
@@ -4246,33 +4359,29 @@
     <title lang="es">90s Rock Anthems: Green Day / The Offspring / Elastica / Nirvana / Weezer / Placebo</title>
     <desc lang="es">When I Come Around (Green Day) / Pretty Fly (For A White Guy) (The Offspring) / Connection (Elastica) / Lithium (Nirvana) / Buddy Holly (Weezer) / Boy (Placebo)</desc>
   </programme>
-  <programme start="20261229012200 -0300" stop="20261229210000 -0300" channel="mtv_rocks">
+  <programme start="20261229012200 -0300" stop="20261229014900 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems: Alanis Morissette / Blind Melon / Iggy Pop / Kula Shaker / Foo Fighters / R.E.M.</title>
+    <desc lang="es">You Oughta Know (Alanis Morissette) / No Rain (Blind Melon) / Lust For Life (Iggy Pop) / Hush (Kula Shaker) / Learn To Fly (Foo Fighters) / Shiny Happy People (R.E.M.)</desc>
+  </programme>
+  <programme start="20261229014900 -0300" stop="20261229021700 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Where Is My Mind (Pixies) / Only Happy When It Rains (Garbage) / Song 2 (Blur) / Plush (Stone Temple Pilots) / Hard To Handle (The Black Crowes) / Let&apos;s Get Rocked (Def Leppard)</desc>
+  </programme>
+  <programme start="20261229021700 -0300" stop="20261229024500 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Keep The Faith (Bon Jovi) / The Bartender And The Thief (Stereophonics) / Under The Bridge (Red Hot Chili Peppers) / Motorcycle Emptiness (Manic Street Preachers) / My Favourite Game (The Cardigans)</desc>
+  </programme>
+  <programme start="20261229024500 -0300" stop="20261229031300 -0300" channel="mtv_rocks">
+    <title lang="es">90s Rock Anthems</title>
+    <desc lang="es">Peaches (Presidents Of The U.S.A.) / November Rain (Guns N&apos; Roses) / 1979 (Smashing Pumpkins) / Nothing Else Matters (Metallica)</desc>
+  </programme>
+  <programme start="20261229031300 -0300" stop="20261229210000 -0300" channel="mtv_rocks">
     <title lang="es">MTV Rocks</title>
     <desc lang="es">no info available</desc>
   </programme>
-  <programme start="20261227210000 -0300" stop="20261227234600 -0300" channel="mtv_classic">
+  <programme start="20261227210000 -0300" stop="20261228015500 -0300" channel="mtv_classic">
     <title lang="es">MTV Classic</title>
     <desc lang="es">no info available</desc>
-  </programme>
-  <programme start="20261227234600 -0300" stop="20261228001000 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Gold (Spandau Ballet)</desc>
-  </programme>
-  <programme start="20261228001000 -0300" stop="20261228003500 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Total Eclipse Of The Heart (Bonnie Tyler) / Take On Me (A-Ha) / I Think We&apos;re Alone Now (Tiffany) / West End Girls (Pet Shop Boys) / You Spin Me Round (Like A Record ) (Dead Or Alive)</desc>
-  </programme>
-  <programme start="20261228003500 -0300" stop="20261228010200 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Red Red Wine (UB40) / Running Up That Hill (Kate Bush) / Tainted Love (Soft Cell) / Walk This Way (Aerosmith Ft. Run-D.M.C.) / Tell It To My Heart (Taylor Dayne) / Don&apos;t You Want Me (Human League)</desc>
-  </programme>
-  <programme start="20261228010200 -0300" stop="20261228012800 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">La Isla Bonita (Madonna) / Careless Whisper (George Michael) / Fast Car (Tracy Chapman) / Everybody Wants To Rule The World (Tears For Fears) / Hungry Like The Wolf (Duran Duran)</desc>
-  </programme>
-  <programme start="20261228012800 -0300" stop="20261228015500 -0300" channel="mtv_classic">
-    <title lang="es">80s Hits</title>
-    <desc lang="es">Just Can&apos;t Get Enough (Depeche Mode) / When Doves Cry (Prince) / Eternal Flame (The Bangles) / Living On A Prayer (Bon Jovi) / In The Air Tonight (Phil Collins)</desc>
   </programme>
   <programme start="20261228015500 -0300" stop="20261228022000 -0300" channel="mtv_classic">
     <title lang="es">80s Hits</title>
@@ -4498,21 +4607,33 @@
     <title lang="es">10&apos;s Hits</title>
     <desc lang="es">Beautiful People (Chris Brown Ft. Benny Benassi ) / Dark Horse (Katy Perry Ft. Juicy J) / The Lazy Song (Bruno Mars) / Despacito (Luis Fonsi Feat. Daddy Yankee) / The Middle (Zedd ft. Maren Morris, Grey)</desc>
   </programme>
-  <programme start="20261229011000 -0300" stop="20261229210000 -0300" channel="mtv_classic">
+  <programme start="20261229011000 -0300" stop="20261229013300 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Chantaje (Shakira ft. Maluma), Pillowtalk (ZAYN), Hey Brother (Avicii), Better Now (Post Malone), Radioactive (Imagine Dragons)</desc>
+  </programme>
+  <programme start="20261229013300 -0300" stop="20261229020100 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">bad guy (Billie Eilish) / Stitches (Shawn Mendes) / Starboy (The Weeknd ft. Daft Punk) / Middle (DJ Snake Ft. Bipolar Sunshine) / Heathens (Twenty Øne PilØts)</desc>
+  </programme>
+  <programme start="20261229020100 -0300" stop="20261229022400 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">2U (David Guetta ft. Justin Bieber), What About Us (P!nk), Be The One (Dua Lipa), Take Care (Drake Ft. Rihanna), Into You (Ariana Grande)</desc>
+  </programme>
+  <programme start="20261229022400 -0300" stop="20261229024800 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Sugar (Maroon 5) / Sorry (Justin Bieber) / One Kiss (Calvin Harris &amp; Dua Lipa) / Back To You (Selena Gomez) / Style (Taylor Swift)</desc>
+  </programme>
+  <programme start="20261229024800 -0300" stop="20261229030900 -0300" channel="mtv_classic">
+    <title lang="es">10&apos;s Hits</title>
+    <desc lang="es">Gangnam Style (Psy), Humble (Kendrick Lamar), Shape of You (Ed Sheeran), Mama (Jonas Blue ft. William Singe), That&apos;s What I Like (Bruno Mars)</desc>
+  </programme>
+  <programme start="20261229030900 -0300" stop="20261229210000 -0300" channel="mtv_classic">
     <title lang="es">MTV Classic</title>
     <desc lang="es">no info available</desc>
   </programme>
-  <programme start="20261227210000 -0300" stop="20261227233000 -0300" channel="SmithsonianChannel.cl">
+  <programme start="20261227210000 -0300" stop="20261228012700 -0300" channel="SmithsonianChannel.cl">
     <title lang="es">Smithsonian Channel Pluto TV</title>
     <desc lang="es">no info available</desc>
-  </programme>
-  <programme start="20261227233000 -0300" stop="20261228002600 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Air Warriors LT</title>
-    <desc lang="es">Eche un vistazo dentro de un F-15 Eagle, el jet de combate por excelencia de la Fuerza Aérea de los Estados Unidos, y descubra los secretos de su éxito sin precedentes.</desc>
-  </programme>
-  <programme start="20261228002600 -0300" stop="20261228012700 -0300" channel="SmithsonianChannel.cl">
-    <title lang="es">Air Warriors LT</title>
-    <desc lang="es">Súbase a bordo de un AH-64 Apache, uno de los helicópteros más fortificados y armados jamás construidos.</desc>
   </programme>
   <programme start="20261228012700 -0300" stop="20261228022300 -0300" channel="SmithsonianChannel.cl">
     <title lang="es">Air Warriors LT</title>
@@ -4618,8 +4739,176 @@
     <title lang="es">Seriously Amazing Objects LT</title>
     <desc lang="es">Descubra cómo un día normal en el Smithsoniano puede convertirse en un almuerzo con Abraham Lincoln y un viaje a bordo del Ford Modelo T de 1913.</desc>
   </programme>
-  <programme start="20261229012500 -0300" stop="20261229210000 -0300" channel="SmithsonianChannel.cl">
+  <programme start="20261229012500 -0300" stop="20261229022300 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Seriously Amazing Objects LT</title>
+    <desc lang="es">Nuestro mundo existe gracias a las herramientas, desde las hachas de piedra utilizadas hace casi dos millones de años a los teléfonos inteligentes de los que dependemos hoy en día.</desc>
+  </programme>
+  <programme start="20261229022300 -0300" stop="20261229032100 -0300" channel="SmithsonianChannel.cl">
+    <title lang="es">Seriously Amazing Objects LT</title>
+    <desc lang="es">Siga a los visitantes del Smithsoniano mientras alimentan a las chitas, aprenden sobre té samurái y conocen la historia de la cometa que ayudó a ganar una guerra.</desc>
+  </programme>
+  <programme start="20261229032100 -0300" stop="20261229210000 -0300" channel="SmithsonianChannel.cl">
     <title lang="es">Smithsonian Channel Pluto TV</title>
     <desc lang="es">no info available</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="ReplayRadio.cl">
+    <title lang="es">Replay Radio</title>
+    <desc lang="es">Replay Radio - 24 Horas de Muy Buena Música</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="PichilemuTV.cl">
+    <title lang="es">Pichilemu TV</title>
+    <desc lang="es">Programación Pichilemu TV</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="MargaMarga.cl">
+    <title lang="es">Marga Marga TV</title>
+    <desc lang="es">Programación Marga Marga TV</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="PolarTV.cl">
+    <title lang="es">Polar TV</title>
+    <desc lang="es">Programación Polar TV</desc>
+  </programme>
+  <programme start="20261228000000 -0300" stop="20261228060000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261228060000 -0300" stop="20261228120000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261228120000 -0300" stop="20261228180000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261228180000 -0300" stop="20261229000000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261229000000 -0300" stop="20261229060000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261229060000 -0300" stop="20261229120000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261229120000 -0300" stop="20261229180000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
+  </programme>
+  <programme start="20261229180000 -0300" stop="20261230000000 -0300" channel="Soberania.cl">
+    <title lang="es">Soberania TV</title>
+    <desc lang="es">Programación Soberania TV</desc>
   </programme>
 </tv>
