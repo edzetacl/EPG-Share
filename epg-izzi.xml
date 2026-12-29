@@ -1949,9 +1949,17 @@
 		<title>Operación mamut</title>
 		<desc>Un programa de humor político donde las noticias de cada día son el material principal.</desc>
 	</programme>
+	<programme channel="15178" start="20261228020000 -0300" stop="20261228030000 -0300">
+		<title>Anacleto se divorcia</title>
+		<desc>El portero de una fábrica tiene problemas con su esposa como consecuencia de las mentiras de un compañero de trabajo.</desc>
+	</programme>
 	<programme channel="15178" start="20261228030000 -0300" stop="20261228030200 -0300">
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
+	</programme>
+	<programme channel="15178" start="20261228030200 -0300" stop="20261228034500 -0300">
+		<title>Anacleto se divorcia</title>
+		<desc>El portero de una fábrica tiene problemas con su esposa como consecuencia de las mentiras de un compañero de trabajo.</desc>
 	</programme>
 	<programme channel="15178" start="20261228034500 -0300" stop="20261228044500 -0300">
 		<title>La hora nacional</title>
@@ -1961,9 +1969,15 @@
 		<title>Colores del fútbol</title>
 		<desc>Una producción que busca explorar la pasión por el fútbol mediante un análisis de su enorme popularidad a lo largo del mundo contemporáneo.</desc>
 	</programme>
+	<programme channel="15178" start="20261228050000 -0300" stop="20261228060000 -0300">
+		<title>Noche, boleros y son</title>
+	</programme>
 	<programme channel="15178" start="20261228060000 -0300" stop="20261228074500 -0300">
 		<title>Diálogos en confianza</title>
 		<desc>Un espacio donde se abordan diversas problemáticas relacionadas con la salud y la familia. De la mano de expertos en la materia.</desc>
+	</programme>
+	<programme channel="15178" start="20261228074500 -0300" stop="20261228080000 -0300">
+		<title>Historia del pueblo mexicano</title>
 	</programme>
 	<programme channel="15178" start="20261228080000 -0300" stop="20261228083000 -0300">
 		<title>Aprender a envejecer</title>
@@ -2205,6 +2219,10 @@
 	<programme channel="15178" start="20261230083000 -0300" stop="20261230090000 -0300">
 		<title>Actívate</title>
 		<desc>Técnicas de combate entrenamiento aeróbico que emplea Coreografías que incluyen movimientos a base de puños y patadas.</desc>
+	</programme>
+	<programme channel="115147" start="20261227231500 -0300" stop="20261228010000 -0300">
+		<title>Tráfico de piel</title>
+		<desc>Después de que su último trabajo termina con la muerte de una mujer inocente, el nuevo trabajo de un asesino profesional en Londres se ve comprometido cuando se ve superado por la culpa y termina ayudando a una mujer desesperada.</desc>
 	</programme>
 	<programme channel="115147" start="20261228010000 -0300" stop="20261228020000 -0300">
 		<title>Alma Mater</title>
@@ -3419,72 +3437,101 @@
 		<title>TD Internacional 24h</title>
 		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
-	<programme channel="20742" start="20261229020000 -0300" stop="20261229040000 -0300">
+	<programme channel="20742" start="20261229020000 -0300" stop="20261229023000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
+	</programme>
+	<programme channel="20742" start="20261229023000 -0300" stop="20261229030000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
+	</programme>
+	<programme channel="20742" start="20261229030000 -0300" stop="20261229043000 -0300">
 		<title>Telediario Matinal</title>
 		<desc>Rápido y exhaustivo repaso de todas las noticias de interés general, tanto nacionales como internacionales y deportivas, la información de la bolsa y sorteos.</desc>
 	</programme>
-	<programme channel="20742" start="20261229040000 -0300" stop="20261229060000 -0300">
+	<programme channel="20742" start="20261229043000 -0300" stop="20261229063500 -0300">
 		<title>La hora de la 1</title>
 		<desc>Programa con información sobre temas variados ligados a la actualidad, desde política hasta sociedad.</desc>
 	</programme>
-	<programme channel="20742" start="20261229060000 -0300" stop="20261229070000 -0300">
+	<programme channel="20742" start="20261229063500 -0300" stop="20261229070000 -0300">
 		<title>Diario 24</title>
 		<desc>Cuatro horas de información continua para seguir la actualidad matinal al minuto. Una mirada detallada a las noticias que marcan cada jornada, desde los puntos donde se generan y con sus imágenes, voces y sonidos en directo.</desc>
 	</programme>
-	<programme channel="20742" start="20261229070000 -0300" stop="20261229090000 -0300">
+	<programme channel="20742" start="20261229070000 -0300" stop="20261229100000 -0300">
 		<title>Diario 24</title>
 		<desc>Cuatro horas de información continua para seguir la actualidad matinal al minuto. Una mirada detallada a las noticias que marcan cada jornada, desde los puntos donde se generan y con sus imágenes, voces y sonidos en directo.</desc>
 	</programme>
-	<programme channel="20742" start="20261229090000 -0300" stop="20261229100000 -0300">
-		<title>Canal 24H en directo</title>
-		<desc>Información continua sobre la actualidad nacional e internacional, sociedad, cultura, economía, deportes e información meteorológica.</desc>
-	</programme>
-	<programme channel="20742" start="20261229100000 -0300" stop="20261229103000 -0300">
+	<programme channel="20742" start="20261229100000 -0300" stop="20261229105500 -0300">
 		<title>Noticias 24h</title>
 		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
-	<programme channel="20742" start="20261229103000 -0300" stop="20261229110000 -0300">
-		<title>Noticias 24h</title>
-		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
-	</programme>
-	<programme channel="20742" start="20261229110000 -0300" stop="20261229115000 -0300">
+	<programme channel="20742" start="20261229105500 -0300" stop="20261229113200 -0300">
 		<title>Telediario 1ª edición</title>
 		<desc>Espacio de información audiovisual que hace un repaso diario a la actualidad general de España y el mundo.</desc>
 	</programme>
-	<programme channel="20742" start="20261229115000 -0300" stop="20261229120000 -0300">
-		<title>Ajuste de programación</title>
+	<programme channel="20742" start="20261229113200 -0300" stop="20261229113800 -0300">
+		<title>Teledeporte, directo al Mundial</title>
+		<desc>Sigue la última hora con información, resúmenes e imágenes del Mundial 2026.</desc>
 	</programme>
-	<programme channel="20742" start="20261229120000 -0300" stop="20261229130000 -0300">
-		<title>Canal 24H en directo</title>
-		<desc>Información continua sobre la actualidad nacional e internacional, sociedad, cultura, economía, deportes e información meteorológica.</desc>
+	<programme channel="20742" start="20261229113800 -0300" stop="20261229114100 -0300">
+		<title>El tiempo</title>
+		<desc>Una revisión sobre la jornada climática en Chile.</desc>
+	</programme>
+	<programme channel="20742" start="20261229114100 -0300" stop="20261229120000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	</programme>
+	<programme channel="20742" start="20261229120000 -0300" stop="20261229123000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	</programme>
+	<programme channel="20742" start="20261229123000 -0300" stop="20261229130000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
 	<programme channel="20742" start="20261229130000 -0300" stop="20261229160000 -0300">
 		<title>La tarde en 24H</title>
 		<desc>Programa informativo en directo de noticias, entrevistas y reportajes con dedicación especial a la economía.</desc>
 	</programme>
-	<programme channel="20742" start="20261229160000 -0300" stop="20261229163000 -0300">
+	<programme channel="20742" start="20261229160000 -0300" stop="20261229162700 -0300">
 		<title>Noticias 24h</title>
 		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
-	<programme channel="20742" start="20261229163000 -0300" stop="20261229170000 -0300">
+	<programme channel="20742" start="20261229162700 -0300" stop="20261229165800 -0300">
 		<title>Noticias 24h</title>
 		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
-	<programme channel="20742" start="20261229170000 -0300" stop="20261229181500 -0300">
+	<programme channel="20742" start="20261229165800 -0300" stop="20261229175000 -0300">
 		<title>Telediario 2a. edición</title>
 		<desc>Telediario con la información más importante de España y del mundo, al momento.</desc>
 	</programme>
-	<programme channel="20742" start="20261229181500 -0300" stop="20261229200000 -0300">
-		<title>La Noche en 24H</title>
-		<desc>Informativo diario de análisis, entrevistas y opinión.</desc>
+	<programme channel="20742" start="20261229175000 -0300" stop="20261229180000 -0300">
+		<title>Teledeporte, directo al Mundial</title>
+		<desc>Sigue la última hora con información, resúmenes e imágenes del Mundial 2026.</desc>
+	</programme>
+	<programme channel="20742" start="20261229180000 -0300" stop="20261229183000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	</programme>
+	<programme channel="20742" start="20261229183000 -0300" stop="20261229190000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	</programme>
+	<programme channel="20742" start="20261229190000 -0300" stop="20261229193000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	</programme>
+	<programme channel="20742" start="20261229193000 -0300" stop="20261229200000 -0300">
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
 	<programme channel="20742" start="20261229200000 -0300" stop="20261229203000 -0300">
 		<title>Noticias 24h</title>
 		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
 	<programme channel="20742" start="20261229203000 -0300" stop="20261229210000 -0300">
-		<title>Conversatorios en Casa de América</title>
-		<desc>Un programa de entrevistas a reconocidos personajes en una conversación tranquila para ahondar en la riqueza, la diversidad y la cultura de las sociedades latinoamericanas.</desc>
+		<title>Noticias 24h</title>
+		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
 	</programme>
 	<programme channel="20742" start="20261229210000 -0300" stop="20261229213000 -0300">
 		<title>Noticias 24h</title>
@@ -3502,39 +3549,47 @@
 		<title>TD Internacional 24h</title>
 		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
-	<programme channel="20742" start="20261229230000 -0300" stop="20261229231000 -0300">
-		<title>Noticias 24h</title>
-		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	<programme channel="20742" start="20261229230000 -0300" stop="20261229233000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
-	<programme channel="20742" start="20261229231000 -0300" stop="20261230004500 -0300">
-		<title>Canal 24H en directo</title>
-		<desc>Información continua sobre la actualidad nacional e internacional, sociedad, cultura, economía, deportes e información meteorológica.</desc>
+	<programme channel="20742" start="20261229233000 -0300" stop="20261230000000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
-	<programme channel="20742" start="20261230004500 -0300" stop="20261230011500 -0300">
-		<title>Noticias 24h</title>
-		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	<programme channel="20742" start="20261230000000 -0300" stop="20261230003000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
-	<programme channel="20742" start="20261230011500 -0300" stop="20261230013000 -0300">
-		<title>Noticias 24h</title>
-		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+	<programme channel="20742" start="20261230003000 -0300" stop="20261230010000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
+	</programme>
+	<programme channel="20742" start="20261230010000 -0300" stop="20261230013000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
 	<programme channel="20742" start="20261230013000 -0300" stop="20261230020000 -0300">
-		<title>Noticias 24h</title>
-		<desc>Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España.</desc>
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
 	</programme>
-	<programme channel="20742" start="20261230020000 -0300" stop="20261230040000 -0300">
+	<programme channel="20742" start="20261230020000 -0300" stop="20261230023000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
+	</programme>
+	<programme channel="20742" start="20261230023000 -0300" stop="20261230030000 -0300">
+		<title>TD Internacional 24h</title>
+		<desc>Programa informativo con las noticias más importantes a nivel nacional e internacional.</desc>
+	</programme>
+	<programme channel="20742" start="20261230030000 -0300" stop="20261230043000 -0300">
 		<title>Telediario Matinal</title>
 		<desc>Rápido y exhaustivo repaso de todas las noticias de interés general, tanto nacionales como internacionales y deportivas, la información de la bolsa y sorteos.</desc>
 	</programme>
-	<programme channel="20742" start="20261230040000 -0300" stop="20261230050000 -0300">
+	<programme channel="20742" start="20261230043000 -0300" stop="20261230063500 -0300">
 		<title>La hora de la 1</title>
 		<desc>Programa con información sobre temas variados ligados a la actualidad, desde política hasta sociedad.</desc>
 	</programme>
-	<programme channel="20742" start="20261230050000 -0300" stop="20261230060000 -0300">
-		<title>Canal 24H en directo</title>
-		<desc>Información continua sobre la actualidad nacional e internacional, sociedad, cultura, economía, deportes e información meteorológica.</desc>
-	</programme>
-	<programme channel="20742" start="20261230060000 -0300" stop="20261230070000 -0300">
+	<programme channel="20742" start="20261230063500 -0300" stop="20261230070000 -0300">
 		<title>Diario 24</title>
 		<desc>Cuatro horas de información continua para seguir la actualidad matinal al minuto. Una mirada detallada a las noticias que marcan cada jornada, desde los puntos donde se generan y con sus imágenes, voces y sonidos en directo.</desc>
 	</programme>
@@ -7570,11 +7625,11 @@
 		<title>Mi casa en los suburbios</title>
 		<desc>Una artista y su prometida buscan mudarse a una casa más espaciosa con un lugar para un estudio.</desc>
 	</programme>
-	<programme channel="111055" start="20261230060000 -0300" stop="20261230062100 -0300">
+	<programme channel="111055" start="20261230060000 -0300" stop="20261230062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Cansados del calor y las muchedumbres, una pareja de Dallas se muda a las montañas de Colorado. Buscan una casa más nueva con vistas hermosas y suficiente espacio para los niños.</desc>
 	</programme>
-	<programme channel="111055" start="20261230062100 -0300" stop="20261230064400 -0300">
+	<programme channel="111055" start="20261230062200 -0300" stop="20261230064400 -0300">
 		<title>La mejor inversión</title>
 		<desc>Renovación de una casa vacacional en Hilton Head, S.C.</desc>
 	</programme>
@@ -7582,15 +7637,15 @@
 		<title>Carpas hawaianas</title>
 		<desc>Nathan y Jenny designan el espacio ideal para un músico y su amigo: una yurta con rampas de skate bajo techo, una mesa de pool reciclada y un escenario completo con guitarras y baterías.</desc>
 	</programme>
-	<programme channel="111055" start="20261230070400 -0300" stop="20261230074900 -0300">
+	<programme channel="111055" start="20261230070400 -0300" stop="20261230075000 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una pareja del norte del estado de Nueva York sueña con comprar una casa a orillas del lago Oneida. Encontrar una propiedad asequible con vistas al agua y espacio suficiente para su familia.</desc>
 	</programme>
-	<programme channel="111055" start="20261230074900 -0300" stop="20261230083200 -0300">
+	<programme channel="111055" start="20261230075000 -0300" stop="20261230083400 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Los finalistas crean el episodio piloto del programa de diseño de sus sueños; creando un cuarto para los dueños actuales.</desc>
 	</programme>
-	<programme channel="111055" start="20261230083200 -0300" stop="20261230091700 -0300">
+	<programme channel="111055" start="20261230083400 -0300" stop="20261230091500 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una casa del desierto en California; una casa de concreto en Canadá; un símbolo de la ciudad; una casa como un avión; una casa con dos direcciones; una casa envuelta; y un apartamento como la cabina de un barco.</desc>
 	</programme>
@@ -9028,7 +9083,7 @@
 	</programme>
 	<programme channel="80807" start="20261229171500 -0300" stop="20261229191500 -0300">
 		<title>Futbol Inglés</title>
-		<desc>Jornada 18 de la temporada 2026-27 de la Premier League. Everton se enfrenta a Manchester City. Desde el estadio Hill Dickinson.</desc>
+		<desc>Everton es 14 y busca cortar su mala racha con Thierno Barry, pero no contará con Grealish. Manchester City marcha segundo y necesita ganar con Haaland para acercarse al Arsenal.</desc>
 	</programme>
 	<programme channel="80807" start="20261229191500 -0300" stop="20261229193000 -0300">
 		<title>Premier League 2026-27: Post partido</title>
@@ -11335,9 +11390,11 @@
 	</programme>
 	<programme channel="84823" start="20261228215700 -0300" stop="20261228223900 -0300">
 		<title>Making Magic</title>
+		<desc>Un análisis detallado del primer episodio de la serie «Harry Potter y la piedra filosofal».</desc>
 	</programme>
 	<programme channel="84823" start="20261228223900 -0300" stop="20261228231800 -0300">
 		<title>Making Magic</title>
+		<desc>Un análisis a fondo del segundo episodio de la serie de «Harry Potter y la piedra filosofal».</desc>
 	</programme>
 	<programme channel="84823" start="20261228231800 -0300" stop="20261229013400 -0300">
 		<title>Practical Magic 2</title>
@@ -13029,7 +13086,10 @@
 		<title>Fútbol Picante</title>
 		<desc>Análisis, entrevistas y comentarios sobre lo acontecido en el fútbol nacional e internacional.</desc>
 	</programme>
-	<programme channel="96876" start="20261228070000 -0300" stop="20261228090000 -0300">
+	<programme channel="96876" start="20261228070000 -0300" stop="20261228080000 -0300">
+		<title>Fútbol Champions League de la AFC</title>
+	</programme>
+	<programme channel="96876" start="20261228080000 -0300" stop="20261228090000 -0300">
 		<title>Fútbol Champions League de la AFC</title>
 	</programme>
 	<programme channel="96876" start="20261228090000 -0300" stop="20261228100000 -0300">
@@ -13188,7 +13248,11 @@
 		<title>Futbol Americano NFL</title>
 		<desc>Jacksonville lidera el Sur y llega con dos triunfos, pero Trevor Lawrence está en duda por conmoción. Dallas suma tres derrotas y busca reaccionar con Dak Prescott y CeeDee Lamb.</desc>
 	</programme>
-	<programme channel="79042" start="20261228070000 -0300" stop="20261228090000 -0300">
+	<programme channel="79042" start="20261228070000 -0300" stop="20261228080000 -0300">
+		<title>Baloncesto NBA G League</title>
+		<desc>Capitanes abre la temporada regular en la Arena CDMX ante Valley Suns. James Bouknight y Zeke Mayo desafían a Kennedy Chandler y Drew Timme en una serie de dos juegos.</desc>
+	</programme>
+	<programme channel="79042" start="20261228080000 -0300" stop="20261228090000 -0300">
 		<title>Baloncesto NBA G League</title>
 		<desc>Capitanes abre la temporada regular en la Arena CDMX ante Valley Suns. James Bouknight y Zeke Mayo desafían a Kennedy Chandler y Drew Timme en una serie de dos juegos.</desc>
 	</programme>
@@ -14676,8 +14740,8 @@
 		<desc>LaLiga FC Futures reúne a las jóvenes promesas del fútbol, en un torneo lleno de talento, emoción y competitividad, donde las futuras estrellas buscan conquistar el título y demostrar su calidad.</desc>
 	</programme>
 	<programme channel="160997" start="20261229230000 -0300" stop="20261230020000 -0300">
-		<title>St. Louis Blues vs Colorado Avalanche (v)</title>
-		<desc>NHL 2026-2027: temporada regular</desc>
+		<title>St. Louis Blues vs Colorado Avalanche</title>
+		<desc>Choque directo en la División Central para desempatar la serie en el Ball Arena.</desc>
 	</programme>
 	<programme channel="160997" start="20261230020000 -0300" stop="20261230030000 -0300">
 		<title>Isu 2026-2027: women - free skating</title>
@@ -15398,6 +15462,10 @@
 	<programme channel="34710" start="20261228033000 -0300" stop="20261228043000 -0300">
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
+	</programme>
+	<programme channel="34710" start="20261228043000 -0300" stop="20261228070000 -0300">
+		<title>NFL Football</title>
+		<desc>The Cowboys host the Jaguars in NFL regular-season play at AT&amp;T Stadium. Dallas enter at 5-9 and losers of three straight, while Jacksonville arrive at 10-4 and winners of three of their last four.</desc>
 	</programme>
 	<programme channel="34710" start="20261228070000 -0300" stop="20261228080000 -0300">
 		<title>NFL GameDay Final</title>
@@ -16536,13 +16604,50 @@
 		<title>Playlist Telehit</title>
 		<desc>Una playlist preparada para cuando no se sabe qué escuchar, con las canciones más top del momento.</desc>
 	</programme>
+	<programme channel="27773" start="20261227210000 -0300" stop="20261227220000 -0300">
+		<title>Latinos 2026: Un año en primer plano</title>
+	</programme>
+	<programme channel="27773" start="20261227220000 -0300" stop="20261227230000 -0300">
+		<title>Showbiz</title>
+	</programme>
+	<programme channel="27773" start="20261227230000 -0300" stop="20261228000000 -0300">
+		<title>Oppenheimer presenta</title>
+		<desc>Un programa de análisis inteligente sobre los temas más relevantes de la actualidad política, económica y social que impactan en América Latina.</desc>
+	</programme>
+	<programme channel="27773" start="20261228000000 -0300" stop="20261228010000 -0300">
+		<title>México opina</title>
+		<desc>Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios.</desc>
+	</programme>
 	<programme channel="27773" start="20261228010000 -0300" stop="20261228013000 -0300">
 		<title>Mirador mundial</title>
 		<desc>Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes.</desc>
 	</programme>
+	<programme channel="27773" start="20261228013000 -0300" stop="20261228020000 -0300">
+		<title>Deportes CNN</title>
+	</programme>
+	<programme channel="27773" start="20261228020000 -0300" stop="20261228030000 -0300">
+		<title>Showbiz</title>
+	</programme>
+	<programme channel="27773" start="20261228030000 -0300" stop="20261228040000 -0300">
+		<title>México opina</title>
+		<desc>Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios.</desc>
+	</programme>
+	<programme channel="27773" start="20261228040000 -0300" stop="20261228050000 -0300">
+		<title>Oppenheimer presenta</title>
+		<desc>Un programa de análisis inteligente sobre los temas más relevantes de la actualidad política, económica y social que impactan en América Latina.</desc>
+	</programme>
 	<programme channel="27773" start="20261228050000 -0300" stop="20261228053000 -0300">
 		<title>Mirador mundial</title>
 		<desc>Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes.</desc>
+	</programme>
+	<programme channel="27773" start="20261228053000 -0300" stop="20261228060000 -0300">
+		<title>Deportes CNN</title>
+	</programme>
+	<programme channel="27773" start="20261228060000 -0300" stop="20261228070000 -0300">
+		<title>Latinos 2026: Un año en primer plano</title>
+	</programme>
+	<programme channel="27773" start="20261228070000 -0300" stop="20261228080000 -0300">
+		<title>Showbiz</title>
 	</programme>
 	<programme channel="27773" start="20261228080000 -0300" stop="20261228090000 -0300">
 		<title>México opina</title>
@@ -16772,122 +16877,6 @@
 	<programme channel="123193" start="20261228053000 -0300" stop="20261228060000 -0300">
 		<title>Viva el rey Julien</title>
 		<desc>Dispuesto a recuperar el trono, Tío rey Julien convence a Julien de ir a territorio Foosa.</desc>
-	</programme>
-	<programme channel="123193" start="20261228083500 -0300" stop="20261228090000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>El ego de Madame Arándano se descontrola luego de protagonizar una película. Larry ayuda a Pete a buscar empleo, pero no siempre es bienvenido.</desc>
-	</programme>
-	<programme channel="123193" start="20261228090000 -0300" stop="20261228092500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Jimmy reta a Larry a un duelo de pimientos picantes. Larry integra su cuadrilla con un pirata, un astronauta y un superhéroe.</desc>
-	</programme>
-	<programme channel="123193" start="20261228092500 -0300" stop="20261228095000 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Dinotrux pasan la noche en el desierto para evitar una tormenta de arena. Cuando despiertan, se dan cuenta de que les faltan las piezas más importantes.</desc>
-	</programme>
-	<programme channel="123193" start="20261228095000 -0300" stop="20261228101500 -0300">
-		<title>Dinotrux</title>
-		<desc>Los Dinotrux tratan de huir del caos armando una balsa y tirándose al mar. No saben que el peligro los acecha también en el agua.</desc>
-	</programme>
-	<programme channel="123193" start="20261228101500 -0300" stop="20261228104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Es la reunión anual de la gestión de monstruo, pero Casper queda atrapado; por otra parte, una abuelita nombra a Casper un héroe en la televisión por salvar la vida de sus gatos.</desc>
-	</programme>
-	<programme channel="123193" start="20261228104000 -0300" stop="20261228110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>El padre de Jimmy es acosado por un fantasma de sueño; después, Casper se encuentra un anillo mágico en el ático de la escuela.</desc>
-	</programme>
-	<programme channel="123193" start="20261228110500 -0300" stop="20261228113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Los Cerebrotes reclutan a Oh para que responda preguntas sobre los humanos. Oh recibe consejos sobre cómo mentir, pero sus mentiras se salen de control.</desc>
-	</programme>
-	<programme channel="123193" start="20261228113000 -0300" stop="20261228115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip tiene un dilema cuando la estrella Chercophonie promociona sus canciones. Donny lleva a Oh de pesca para enseñarle a controlar sus emociones.</desc>
-	</programme>
-	<programme channel="123193" start="20261228115500 -0300" stop="20261228122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Un espía sofisticado comparte sus aparatos de agente secreto con Peabody. Además, aparece Alexander Cartwright, quien inventó el béisbol, pero que no deja de cambiar las reglas.</desc>
-	</programme>
-	<programme channel="123193" start="20261228122000 -0300" stop="20261228124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>El escritor William Shakespeare se niega a darle un papel a Peabody para una obra. El inventor Peter Cooper le inyecta demasiada vida a la gelatina.</desc>
-	</programme>
-	<programme channel="123193" start="20261228124500 -0300" stop="20261228131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Día salvaje en el estudio: un koala enojado se come a un guía aborigen. Peabody conoce al fabricante de salchichas que lo inspiró a inventar la máquina del tiempo.</desc>
-	</programme>
-	<programme channel="123193" start="20261228131000 -0300" stop="20261228133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Lotta se somete a una prueba de personalidad y descubre que es malvada. Tiny y Lucrecia buscan conseguir los disfraces de las chicas para la convención de cuerno-cornios.</desc>
-	</programme>
-	<programme channel="123193" start="20261228133500 -0300" stop="20261228140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Audrey, Dot, Lotta, Richie, Lucretia y Tiny llegan a la Cuerno-Convención y deciden dividirse en tres grupos para maximizar la aventura.</desc>
-	</programme>
-	<programme channel="123193" start="20261228140000 -0300" stop="20261228142500 -0300">
-		<title>Glitter Model</title>
-		<desc>Clara se pone celosa cuando Marcia es invitada a una editorial en Glitter Model. Ahora tendrá que acostumbrarse a compartir protagonismo con su madre, una mujer que tiene su propio brillo.</desc>
-	</programme>
-	<programme channel="123193" start="20261228142500 -0300" stop="20261228145000 -0300">
-		<title>Glitter Model</title>
-		<desc>Manu hace una aparición especial en un desfile de moda y firma un contrato con Glitter Model. Todo parece un sueño, hasta que su éxito comienza a afectar sus amistades.</desc>
-	</programme>
-	<programme channel="123193" start="20261228145000 -0300" stop="20261228151500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Para que supere su fobia acuática, Gato es lanzado al océano por los piratas y se reencuentra con un viejo amor marítimo.</desc>
-	</programme>
-	<programme channel="123193" start="20261228151500 -0300" stop="20261228153500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>El tiempo se termina para San Lorenzo mientras los héroes se enfrentan a un perico con un ejército de esqueletos tras hallar el tesoro.</desc>
-	</programme>
-	<programme channel="123193" start="20261228153500 -0300" stop="20261228160000 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Gato vuelve a San Lorenzo con la Corona de Almas y unos esqueletos que tienen a todos aterrados. Uli no parece ser tan malvado.</desc>
-	</programme>
-	<programme channel="123193" start="20261228160000 -0300" stop="20261228162500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>DJ Suki y Poppy se preparan para el cumpleaños de CJ, sin la ayuda de un insecto. Poppy comparte un álbum de recortes de los eventos del día con su padre.</desc>
-	</programme>
-	<programme channel="123193" start="20261228162500 -0300" stop="20261228165000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Un percance en la fiesta de fondue hace que Arroyín tenga que defender su caso en la corte. Los trolls se unen para construir una cápsula del tiempo para los trolls del futuro.</desc>
-	</programme>
-	<programme channel="123193" start="20261228165000 -0300" stop="20261228171500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Poppy y Ramón cambian de cuerpo al tocar una piedra preciosa muy especial. Ramón organiza una fiesta en su búnker.</desc>
-	</programme>
-	<programme channel="123193" start="20261228171500 -0300" stop="20261228174000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Han desmantelado Baby Corp y se han cortado las comunicaciones, pero eso no impedirá que Jefe Bebé reúna a todos sus empleados. Tim pasa el último día con Danny.</desc>
-	</programme>
-	<programme channel="123193" start="20261228174000 -0300" stop="20261228180500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El sótano de los Templeton está repleto de pañales. El Jefe Bebé traza un plan para entrar en Baby Corp, echar a sus enemigos y recuperar su empresa.</desc>
-	</programme>
-	<programme channel="123193" start="20261228180500 -0300" stop="20261228183000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los constantes berrinches del peor bebé del mundo alteran a todo el vecindario. El equipo de operaciones de Bebé-Corp intentará revertir la crisis.</desc>
-	</programme>
-	<programme channel="123193" start="20261228183000 -0300" stop="20261228185500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Los miembros de la tripulación se encuentran con sus dobles de tonos azules después de un aterrizaje forzoso en un planeta alienígena gobernado por niños.</desc>
-	</programme>
-	<programme channel="123193" start="20261228185500 -0300" stop="20261228192000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Jorge y Berto deben rescatar a Melvin, quien está cautivo por los diabólicos Grandians.</desc>
-	</programme>
-	<programme channel="123193" start="20261228192000 -0300" stop="20261228194500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos en el espacio</title>
-		<desc>Jorge y Berto se ven obligados a realizar tratamientos de belleza a enormes grandonas. El Dr. Melenon revela un secreto impactante.</desc>
-	</programme>
-	<programme channel="123193" start="20261228194500 -0300" stop="20261228201000 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Los chicos están desesperados por ayudar a sus amigos de la aldea de los pandas. Po debe hallar una manera de derrotar a Jindiao antes de que controle el mundo.</desc>
-	</programme>
-	<programme channel="123193" start="20261228201000 -0300" stop="20261228203500 -0300">
-		<title>Kung Fu Panda: The Paws of Destiny</title>
-		<desc>Po, los niños y los nuevos guardianes pandas deben trabajar juntos para derrotar a Jindiao de una vez por todas.</desc>
 	</programme>
 	<programme channel="123193" start="20261228203500 -0300" stop="20261228210000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
@@ -17386,7 +17375,7 @@
 	</programme>
 	<programme channel="601333" start="20261229162000 -0300" stop="20261229183000 -0300">
 		<title>Premier League Soccer</title>
-		<desc>Hull City host Leeds United in the Premier League at MKM Stadium. Leeds have won two of the last five meetings between the sides, with the most recent ending 3-3 at this same venue.</desc>
+		<desc>Hull City host Leeds United in the Premier League at MKM Stadium. Ninth-placed Hull drew with Liverpool on Dec. 26, while sixth-placed Leeds lost to Aston Villa and arrive two points ahead of their hosts.</desc>
 	</programme>
 	<programme channel="601333" start="20261229183000 -0300" stop="20261229190000 -0300">
 		<title>XX años después del club Pachuca</title>
@@ -17493,16 +17482,29 @@
 	<programme channel="601334" start="20261229020000 -0300" stop="20261229060000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261229060000 -0300" stop="20261229100000 -0300">
+	<programme channel="601334" start="20261229060000 -0300" stop="20261229080000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261229100000 -0300" stop="20261229140000 -0300">
+	<programme channel="601334" start="20261229080000 -0300" stop="20261229100000 -0300">
+		<title>Futbol Inglés</title>
+		<desc>Tottenham es duodécimo y busca reaccionar tras caer ante Liverpool y Hull, con Maddison como figura. Bournemouth marcha décimo y amenaza con Tavernier, su goleador.</desc>
+	</programme>
+	<programme channel="601334" start="20261229100000 -0300" stop="20261229120000 -0300">
+		<title>Futbol Inglés</title>
+		<desc>Hull City marcha noveno y sigue invicto en casa, aunque llega sin McBurnie. Liverpool es cuarto y busca acercarse a la cima con Isak y Wirtz tras vencer al Tottenham.</desc>
+	</programme>
+	<programme channel="601334" start="20261229120000 -0300" stop="20261229140000 -0300">
+		<title>Futbol Inglés</title>
+		<desc>Newcastle es octavo y llega de vencer 4 a 1 al Brentford, con doblete de Harvey Barnes. Manchester City marcha segundo y busca recortar seis puntos al Arsenal con Haaland.</desc>
+	</programme>
+	<programme channel="601334" start="20261229140000 -0300" stop="20261229162000 -0300">
 		<title>Foxmas</title>
 	</programme>
-	<programme channel="601334" start="20261229140000 -0300" stop="20261229180000 -0300">
-		<title>Foxmas</title>
+	<programme channel="601334" start="20261229162000 -0300" stop="20261229183000 -0300">
+		<title>Futbol Inglés</title>
+		<desc>Jornada 18 de la temporada 2026-27 de la Premier League. Tottenham se enfrenta a Brighton &amp; Hove Albion. Desde el estadio Tottenham Hotspur.</desc>
 	</programme>
-	<programme channel="601334" start="20261229180000 -0300" stop="20261229220000 -0300">
+	<programme channel="601334" start="20261229183000 -0300" stop="20261229220000 -0300">
 		<title>Foxmas</title>
 	</programme>
 	<programme channel="601334" start="20261229220000 -0300" stop="20261230000000 -0300">
