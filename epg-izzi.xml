@@ -1935,9 +1935,21 @@
 		<title>Carrera Panamericana</title>
 		<desc>La carrera se sigue festejando como uno de los eventos deportivos y culturales más importantes de México.</desc>
 	</programme>
+	<programme channel="15178" start="20261229220000 -0300" stop="20261229230000 -0300">
+		<title>Conversando con Cristina Pacheco</title>
+		<desc>Cristina recibe a la banda de rock, Jaguares. Una conversación que revela las profundidades de su música, su impacto cultural y su trayectoria artística, que ha dejado una huella imborrable en la escena musical de México.</desc>
+	</programme>
+	<programme channel="15178" start="20261229230000 -0300" stop="20261230000000 -0300">
+		<title>Juana Inés</title>
+		<desc>El secreto de una monja es revelado y el arzobispo reacciona con severidad; los sentimientos de Juana Inés la sorprenden.</desc>
+	</programme>
 	<programme channel="15178" start="20261230000000 -0300" stop="20261230010000 -0300">
 		<title>Punto de referencia, tu noticiero</title>
 		<desc>Espacio que busca atender a las audiencias y su derecho a estar informado, con el objetivo que los mexicanos tengan un espacio diferente al que se ve y escucha en los medios corporativos.</desc>
+	</programme>
+	<programme channel="15178" start="20261230010000 -0300" stop="20261230030000 -0300">
+		<title>Bodas de oro</title>
+		<desc>Un matrimonio de ancianos decide evocar su noviazgo y sus primeros años de matrimonio durante sus bodas de oro.</desc>
 	</programme>
 	<programme channel="15178" start="20261230030000 -0300" stop="20261230030200 -0300">
 		<title>Himno nacional</title>
@@ -1978,9 +1990,6 @@
 		<title>Diálogos en confianza</title>
 		<desc>Un espacio donde se abordan diversas problemáticas relacionadas con la salud y la familia. De la mano de expertos en la materia.</desc>
 	</programme>
-	<programme channel="15178" start="20261230143000 -0300" stop="20261230150000 -0300">
-		<title>Aprender a envejecer</title>
-	</programme>
 	<programme channel="15178" start="20261230150000 -0300" stop="20261230150300 -0300">
 		<title>Once Noticias al minuto</title>
 		<desc>Bicentenario del natalicio de Margarita Maza.</desc>
@@ -2015,10 +2024,6 @@
 	<programme channel="15178" start="20261230200000 -0300" stop="20261230200300 -0300">
 		<title>Once Noticias al minuto</title>
 		<desc>Bicentenario del natalicio de Margarita Maza.</desc>
-	</programme>
-	<programme channel="15178" start="20261230200300 -0300" stop="20261230203000 -0300">
-		<title>El libro rojo: Especies amenazadas</title>
-		<desc>El miedo a los inofensivos murciélagos, así como la destrucción de sus hábitats, los han puesto en peligro de extinción.</desc>
 	</programme>
 	<programme channel="15178" start="20261230203000 -0300" stop="20261230210000 -0300">
 		<title>México biocultural</title>
@@ -3115,27 +3120,13 @@
 		<title>Mañanera 360</title>
 		<desc>Análisis de los temas de mayor interés de la conferencia matutina presidencial, así como un balance informativo de lo que sucede en México.</desc>
 	</programme>
-	<programme channel="114762" start="20261230131500 -0300" stop="20261230144000 -0300">
-		<title>CEU: Conquistar la esperanza</title>
-		<desc>Documental sobre el Consejo Estudiantil Universitario, CEU por sus siglas, que entre 1986 y 1987 se ganó a la opinión pública e impidió reformas contra el derecho a la educación pública media superior y superior en México.</desc>
-	</programme>
 	<programme channel="114762" start="20261230144000 -0300" stop="20261230160500 -0300">
 		<title>France 24</title>
 		<desc>Las noticias y otros contenidos en inglés desde Francia.</desc>
 	</programme>
-	<programme channel="114762" start="20261230160500 -0300" stop="20261230165300 -0300">
-		<title>Antropológicas</title>
-	</programme>
 	<programme channel="114762" start="20261230165300 -0300" stop="20261230165500 -0300">
 		<title>Corte informativo</title>
 		<desc>Un sismo de 7.4 grados fue registrado en Coalcomán, Michoacán.</desc>
-	</programme>
-	<programme channel="114762" start="20261230165500 -0300" stop="20261230175500 -0300">
-		<title>Entre Cuba y México, todo es bonito y sabroso</title>
-	</programme>
-	<programme channel="114762" start="20261230175500 -0300" stop="20261230191800 -0300">
-		<title>Cuadernos de La Habana. Gilberto Bosques en Cuba</title>
-		<desc>Se narra la labor de Gilberto Bosques como embajador de México en Cuba, donde destaca su valentía al asilar a Fidel y Raúl Castro bajo la dictadura de Batista, su defensa de la soberanía y su papel clave en la histórica alianza bilateral.</desc>
 	</programme>
 	<programme channel="114762" start="20261230191800 -0300" stop="20261230192000 -0300">
 		<title>Corte informativo</title>
@@ -3508,6 +3499,7 @@
 	</programme>
 	<programme channel="20742" start="20261231212500 -0300" stop="20261231213000 -0300">
 		<title>Campanadas Fin de Año: Canarias 2026</title>
+		<desc>Retransmisión de las Campanadas 2026 en Canarias desde la plaza de Santa Ana, en Las Palmas de Gran Canaria.</desc>
 	</programme>
 	<programme channel="20742" start="20261231213000 -0300" stop="20261231220000 -0300">
 		<title>Noticias 24h</title>
@@ -3763,6 +3755,7 @@
 	</programme>
 	<programme channel="16374" start="20261231220000 -0300" stop="20261231230000 -0300">
 		<title>Who Can Forget 2026?</title>
+		<desc>It was the year a furry orphan broke the internet, a ruthless dictator was brought to justice and Capitol Hill got the blues. Who can forget 2026?</desc>
 	</programme>
 	<programme channel="16374" start="20261231230000 -0300" stop="20270101000000 -0300">
 		<title>A New Year With Kat &amp; Tyrus 2027</title>
@@ -3782,6 +3775,7 @@
 	</programme>
 	<programme channel="16374" start="20270101030000 -0300" stop="20270101040000 -0300">
 		<title>Who Can Forget 2026?</title>
+		<desc>It was the year a furry orphan broke the internet, a ruthless dictator was brought to justice and Capitol Hill got the blues. Who can forget 2026?</desc>
 	</programme>
 	<programme channel="16374" start="20270101040000 -0300" stop="20270101050000 -0300">
 		<title>The Five</title>
@@ -4398,6 +4392,9 @@
 		<title>Un posto al sole</title>
 		<desc>Los sucesos del palacio Palladini, donde vecinos, amigos, enemigos y amantes llevan una vida interesante.</desc>
 	</programme>
+	<programme channel="75785" start="20261229220000 -0300" stop="20261229233000 -0300">
+		<title>Sul cammino di Francesco: La vita di Biagio Conte</title>
+	</programme>
 	<programme channel="75785" start="20261230004500 -0300" stop="20261230021500 -0300">
 		<title>In punta di fioretto</title>
 	</programme>
@@ -4447,9 +4444,6 @@
 	<programme channel="75785" start="20261230094500 -0300" stop="20261230100000 -0300">
 		<title>Rubrica TG2</title>
 		<desc>Una serie de reportajes especiales para explorar diferentes temas de interés general y comprender mejor la sociedad en la que vivimos, con las últimas actualizaciones y las novedades más importantes.</desc>
-	</programme>
-	<programme channel="75785" start="20261230100000 -0300" stop="20261230113000 -0300">
-		<title>Nino Benvenuti, una leggenda italiana</title>
 	</programme>
 	<programme channel="75785" start="20261230113000 -0300" stop="20261230120000 -0300">
 		<title>Cartoni animati</title>
@@ -4659,67 +4653,83 @@
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261230045500 -0300" stop="20261230090000 -0300">
+	<programme channel="16800" start="20261230045500 -0300" stop="20261230092800 -0300">
 		<title>Espejo público</title>
 		<desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década. El programa además incluye investigaciones especiales de toda índole y analiza las problemáticas de forma profunda y desde un punto de vista objetivo, se incluye un segmento con las quejas y denuncias del público y se comentan las opiniones de la audiencia televidente que sigue al programa, la cual se conecta directamente por medio de la página web de forma dinámica.</desc>
 	</programme>
-	<programme channel="16800" start="20261230090000 -0300" stop="20261230110000 -0300">
+	<programme channel="16800" start="20261230092800 -0300" stop="20261230105800 -0300">
 		<title>Zapeando</title>
 		<desc>Se abordan temas de interés en las redes sociales, comentarios, divertidos montajes, y por supuesto, videos de zapping.</desc>
 	</programme>
-	<programme channel="16800" start="20261230110000 -0300" stop="20261230114500 -0300">
+	<programme channel="16800" start="20261230105800 -0300" stop="20261230113100 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261230114500 -0300" stop="20261230144500 -0300">
+	<programme channel="16800" start="20261230113100 -0300" stop="20261230113500 -0300">
+		<title>Deportes</title>
+		<desc>Sección de noticias relacionadas con el mundo del deporte.</desc>
+	</programme>
+	<programme channel="16800" start="20261230113500 -0300" stop="20261230153200 -0300">
 		<title>Espejo público</title>
 		<desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década. El programa además incluye investigaciones especiales de toda índole y analiza las problemáticas de forma profunda y desde un punto de vista objetivo, se incluye un segmento con las quejas y denuncias del público y se comentan las opiniones de la audiencia televidente que sigue al programa, la cual se conecta directamente por medio de la página web de forma dinámica.</desc>
 	</programme>
-	<programme channel="16800" start="20261230144500 -0300" stop="20261230151500 -0300">
+	<programme channel="16800" start="20261230153200 -0300" stop="20261230153500 -0300">
 		<title>Tu Tiempo con Roberto Brasero</title>
 		<desc>Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena.</desc>
 	</programme>
-	<programme channel="16800" start="20261230151500 -0300" stop="20261230154500 -0300">
+	<programme channel="16800" start="20261230153500 -0300" stop="20261230160300 -0300">
 		<title>Cocina abierta</title>
 		<desc>Karlos Arguiñano ofrece diversión e innovación para que comer cada día no sea una tarea monótona. Los niños son los que dan más guerra a la hora de comer, por eso Arguiñano no se olvidará de ellos y propondrá platos divertidos para sus paladares.</desc>
 	</programme>
-	<programme channel="16800" start="20261230154500 -0300" stop="20261230170000 -0300">
+	<programme channel="16800" start="20261230160300 -0300" stop="20261230170500 -0300">
 		<title>Pasapalabra</title>
 		<desc>El mítico concurso "Pasapalabra" regresa renovado a la que fuera su casa, Antena 3, de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.</desc>
 	</programme>
-	<programme channel="16800" start="20261230170000 -0300" stop="20261230174500 -0300">
+	<programme channel="16800" start="20261230170500 -0300" stop="20261230173700 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261230174500 -0300" stop="20261230191500 -0300">
+	<programme channel="16800" start="20261230173700 -0300" stop="20261230174100 -0300">
+		<title>Deportes</title>
+		<desc>Sección de noticias relacionadas con el mundo del deporte.</desc>
+	</programme>
+	<programme channel="16800" start="20261230174100 -0300" stop="20261230190400 -0300">
 		<title>Y ahora Sonsoles</title>
 		<desc>Se aborda la crónica social y toda la actualidad del día con un grupo de colaboradores de diversos ámbitos. El espacio se divide en diferentes secciones y cuenta con un equipo de reporteros que salen a la calle.</desc>
 	</programme>
-	<programme channel="16800" start="20261230191500 -0300" stop="20261230203000 -0300">
+	<programme channel="16800" start="20261230190400 -0300" stop="20261230200700 -0300">
 		<title>Sueños de libertad</title>
 		<desc>Begoña Montes es una mujer que vive atrapada en un matrimonio tóxico y busca la ansiada libertad en la España de 1958. Amor, rivalidad, familia, amistad, duelos de clases y, una historia optimista y esperanzadora.</desc>
 	</programme>
-	<programme channel="16800" start="20261230203000 -0300" stop="20261230213000 -0300">
+	<programme channel="16800" start="20261230200700 -0300" stop="20261230210900 -0300">
 		<title>La ruleta de la suerte</title>
 		<desc>Concurso que pone a prueba la agilidad mental, los reflejos y el conocimiento de cada uno de los participantes.</desc>
 	</programme>
-	<programme channel="16800" start="20261230213000 -0300" stop="20261230223000 -0300">
+	<programme channel="16800" start="20261230210900 -0300" stop="20261230221100 -0300">
 		<title>Pasapalabra</title>
 		<desc>El mítico concurso "Pasapalabra" regresa renovado a la que fuera su casa, Antena 3, de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final.</desc>
 	</programme>
-	<programme channel="16800" start="20261230223000 -0300" stop="20261230233000 -0300">
+	<programme channel="16800" start="20261230221100 -0300" stop="20261230233000 -0300">
 		<title>El hormiguero 3.0</title>
 		<desc>Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica. Presentado y dirigido por Pablo Motos.</desc>
 	</programme>
-	<programme channel="16800" start="20261230233000 -0300" stop="20261231030000 -0300">
+	<programme channel="16800" start="20261230233000 -0300" stop="20261231004000 -0300">
 		<title>Pongamos que hablo de Penélope Cruz</title>
 		<desc>A través de más de 30 entrevistas, Iñaki López arroja luz sobre la actriz española Penélope Cruz. Participan personas que la conocen muy bien, como su hermana o diferentes personalidades que han trabajado codo a codo con ella.</desc>
 	</programme>
-	<programme channel="16800" start="20261231030000 -0300" stop="20261231040000 -0300">
+	<programme channel="16800" start="20261231004000 -0300" stop="20261231020100 -0300">
+		<title>Cara al show con Marc Giró</title>
+		<desc>Programa de entretenimiento con formato de late night que combina monólogo, entrevistas y colaboradores para abordar la actualidad desde el humor.</desc>
+	</programme>
+	<programme channel="16800" start="20261231020100 -0300" stop="20261231021500 -0300">
+		<title>Los Más...</title>
+		<desc>Los mejores videoclips del panorama musical y las últimas novedades.</desc>
+	</programme>
+	<programme channel="16800" start="20261231021500 -0300" stop="20261231045500 -0300">
 		<title>Noticias</title>
 		<desc>Todas las noticias de actualidad del acontecer español e internacional.</desc>
 	</programme>
-	<programme channel="16800" start="20261231040000 -0300" stop="20261231090000 -0300">
+	<programme channel="16800" start="20261231045500 -0300" stop="20261231090000 -0300">
 		<title>Espejo público</title>
 		<desc>Reportajes sobre temas variados que atañen a diferentes clases sociales, noticias de interés público que están haciendo parte de los titulares en los medios de comunicación, las mejores entrevistas políticas, son una parte de este magazín informativo que ha estado vigente por más de una década. El programa además incluye investigaciones especiales de toda índole y analiza las problemáticas de forma profunda y desde un punto de vista objetivo, se incluye un segmento con las quejas y denuncias del público y se comentan las opiniones de la audiencia televidente que sigue al programa, la cual se conecta directamente por medio de la página web de forma dinámica.</desc>
 	</programme>
@@ -5048,7 +5058,7 @@
 	</programme>
 	<programme channel="16707" start="20261230200000 -0300" stop="20261230203000 -0300">
 		<title>Bob Esponja</title>
-		<desc>En la escuela nocturna, Bob Esponja y Patricio se sumergen en una serie de clases sobre temas muy diversos. Plankton contrata a Bubble Bass en el Crustáceo Cascarudi y se da cuenta de que puede aprovecharlo para hacerse con una cangreburger.</desc>
+		<desc>En la escuela nocturna, Bob Esponja y Patricio se sumergen en una serie de clases sobre temas muy diversos. Plankton contrata a Róbalo Burbuja en el Crustáceo Cascarudo y se da cuenta de que puede aprovecharlo para hacerse con una cangreburguer.</desc>
 	</programme>
 	<programme channel="16707" start="20261230203000 -0300" stop="20261230205000 -0300">
 		<title>Bob Esponja</title>
@@ -6322,51 +6332,51 @@
 		<title>Hombres del Ártico</title>
 		<desc>James acude a proteger su negocio de madera y en el camino choca con otro habitante del pueblo. Stan podría llegar a perder toda la pesca del invierno. Un depredador acecha a Charlie mientras termina la cabaña. La tragedia vuelve a sorprender a Pat.</desc>
 	</programme>
-	<programme channel="25788" start="20261230103400 -0300" stop="20261230112400 -0300">
+	<programme channel="25788" start="20261230103400 -0300" stop="20261230112300 -0300">
 		<title>Alaska: Hombres primitivos</title>
 		<desc>Los Brown comienzan con la construcción de un establo; el desastre surge cuando las inundaciones azotan la región; Noah inventa un dispositivo ingenioso; Billy le da a Rain una gran responsabilidad.</desc>
 	</programme>
-	<programme channel="25788" start="20261230112400 -0300" stop="20261230121400 -0300">
+	<programme channel="25788" start="20261230112300 -0300" stop="20261230121300 -0300">
 		<title>Alaska: Hombres primitivos</title>
 		<desc>Ami se prepara para un chequeo médico importante. Billy está preocupado. Un oso destruye el colmenar de Bam, por lo que los jóvenes se ven obligados a reconstruirlo antes de que sea demasiado tarde.</desc>
 	</programme>
-	<programme channel="25788" start="20261230121400 -0300" stop="20261230130400 -0300">
+	<programme channel="25788" start="20261230121300 -0300" stop="20261230130100 -0300">
 		<title>Alaska: Hombres primitivos</title>
 		<desc>La construcción del granero necesita la cooperación de todos, pero la familia confronta a Bam cuando decide prestar más atención a sus propios proyectos.</desc>
 	</programme>
-	<programme channel="25788" start="20261230130400 -0300" stop="20261230144200 -0300">
+	<programme channel="25788" start="20261230130100 -0300" stop="20261230143900 -0300">
 		<title>Supervivencia al desnudo: edición extrema</title>
 		<desc>Un gran éxito alimentario anima a Terra y a todo su equipo. Tras la muerte de un caimán, Malorie aspira a un premio mayor. Heather se sorprende cuando Adam le dice que no ha compartido la comida.</desc>
 	</programme>
-	<programme channel="25788" start="20261230144200 -0300" stop="20261230161900 -0300">
+	<programme channel="25788" start="20261230143900 -0300" stop="20261230161800 -0300">
 		<title>Supervivencia al desnudo: edición extrema</title>
 		<desc>Kaiela guía al equipo en un viaje difícil. La tensión entre Adam y Heather lleva al nuevo grupo a escoger un bando. Heather toma una decisión arriesgada.</desc>
 	</programme>
-	<programme channel="25788" start="20261230161900 -0300" stop="20261230175700 -0300">
+	<programme channel="25788" start="20261230161800 -0300" stop="20261230175500 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Tras luchar contra sus propios demonios, dos supervivientes intentan sobrevivir 21 días en Sudáfrica, donde deben enfrentarse a cocodrilos devoradores de hombres, leones al acecho y serpientes venenosas.</desc>
 	</programme>
-	<programme channel="25788" start="20261230175700 -0300" stop="20261230193600 -0300">
+	<programme channel="25788" start="20261230175500 -0300" stop="20261230193500 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Un cazador y un agricultor unen sus conocimientos para sobrevivir 21 días en Sudáfrica.</desc>
 	</programme>
-	<programme channel="25788" start="20261230193600 -0300" stop="20261230202700 -0300">
+	<programme channel="25788" start="20261230193500 -0300" stop="20261230202600 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Un fotógrafo y un ingeniero llegan a Limpopo, Sudáfrica. Pero después de diez días sin comida, comienzan a cuestionar su capacidad de llegar hasta el final.</desc>
 	</programme>
-	<programme channel="25788" start="20261230202700 -0300" stop="20261230211900 -0300">
+	<programme channel="25788" start="20261230202600 -0300" stop="20261230211800 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Un boxeador profesional y un policía retirado intentan sobrevivir 21 días en África, donde enfrentan la amenaza de una manada de hipopótamos agresivos.</desc>
 	</programme>
-	<programme channel="25788" start="20261230211900 -0300" stop="20261230230000 -0300">
+	<programme channel="25788" start="20261230211800 -0300" stop="20261230225900 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>En un desafío internacional de tribus, una superviviente debe enfrentarse a la menstruación en medio de la sabana africana.</desc>
 	</programme>
-	<programme channel="25788" start="20261230230000 -0300" stop="20261231004200 -0300">
+	<programme channel="25788" start="20261230225900 -0300" stop="20261231004100 -0300">
 		<title>Supervivencia al desnudo: Náufragos</title>
 		<desc>Al divisar humo en una costa lejana, un equipo busca otro campamento. La travesía por la selva lleva a Mandy al límite. Los estilos opuestos de supervivencia de Dani y Jarrell provocan una fuerte pelea. Un participante es evacuado por motivos médicos.</desc>
 	</programme>
-	<programme channel="25788" start="20261231004200 -0300" stop="20261231022100 -0300">
+	<programme channel="25788" start="20261231004100 -0300" stop="20261231022100 -0300">
 		<title>Naked and Afraid: Shipwrecked</title>
 		<desc>Por primera vez, 12 veteranos de "Supervivencia al Desnudo" enfrentan un reto extremo.</desc>
 	</programme>
@@ -6398,31 +6408,31 @@
 		<title>Alaska: Hombres primitivos</title>
 		<desc>La manada se prepara para un inminente incendio forestal que amenaza con la culminación del establo; Noah camina hacia el altar para convertirse en el primer Brown casado.</desc>
 	</programme>
-	<programme channel="25788" start="20261231111700 -0300" stop="20261231120500 -0300">
+	<programme channel="25788" start="20261231111700 -0300" stop="20261231120300 -0300">
 		<title>Alaska: Hombres primitivos</title>
 		<desc>El grupo se apresura en concluir la primera gran edificación del rancho nuevo. La familia Brown acoge a un nuevo miembro en su seno cuando Noah camina hasta el altar para convertirse en el primer Brown casado.</desc>
 	</programme>
-	<programme channel="25788" start="20261231120500 -0300" stop="20261231133900 -0300">
+	<programme channel="25788" start="20261231120300 -0300" stop="20261231133800 -0300">
 		<title>Supervivencia al desnudo: bajo cero</title>
 		<desc>Los supervivientes unen fuerzas. Cuando el grupo se divide para buscar recursos, se obtienen proteínas, pero surge tensión entre Lynsey y Terra. Nathan utiliza un método de cocción primitivo para maximizar la carne. Adam y Heather aclaran las cosas.</desc>
 	</programme>
-	<programme channel="25788" start="20261231133900 -0300" stop="20261231151300 -0300">
+	<programme channel="25788" start="20261231133800 -0300" stop="20261231151200 -0300">
 		<title>Supervivencia al desnudo: Bajo cero</title>
 		<desc>En las Montañas Rocosas, las temperaturas bajo cero, la hipotermia y la congelación son solo algunos de los peligros que doce de las estrellas más populares y experimentadas de "Supervivencia al desnudo" deben enfrentar durante 14 días y noches.</desc>
 	</programme>
-	<programme channel="25788" start="20261231151300 -0300" stop="20261231160100 -0300">
+	<programme channel="25788" start="20261231151200 -0300" stop="20261231160000 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Momentos destacados con serpientes que los supervivencialistas han tenido que soportar. Hechos fascinantes sobre serpientes de todo el mundo.</desc>
 	</programme>
-	<programme channel="25788" start="20261231160100 -0300" stop="20261231170900 -0300">
+	<programme channel="25788" start="20261231160000 -0300" stop="20261231170800 -0300">
 		<title>Supervivencia al desnudo Brasil: la tribu</title>
 		<desc>En la sabana africana, los supervivientes de Naked and Afraid Brasil se dividen en tribus. Se acerca la noche y necesitan fuego, agua y refugio. La tensión va en aumento.</desc>
 	</programme>
-	<programme channel="25788" start="20261231170900 -0300" stop="20261231181000 -0300">
+	<programme channel="25788" start="20261231170800 -0300" stop="20261231180900 -0300">
 		<title>Supervivencia al desnudo Brasil: la tribu</title>
 		<desc>Una ola de calor azota a las tribus. La escasez de alimentos obliga a los supervivientes a asumir riesgos aún mayores para seguir adelante con el desafío.</desc>
 	</programme>
-	<programme channel="25788" start="20261231181000 -0300" stop="20261231190800 -0300">
+	<programme channel="25788" start="20261231180900 -0300" stop="20261231190800 -0300">
 		<title>Supervivencia al desnudo: Brasil</title>
 		<desc>En el cuarto día del desafío, los participantes comienzan a sentir los efectos de la falta de alimentos. Tony está mentalmente agotado y Leti trabaja en el refugio debido al frío, mientras Sati y René viven en relativa paz.</desc>
 	</programme>
@@ -6430,19 +6440,19 @@
 		<title>Supervivencia al desnudo: Brasil</title>
 		<desc>Tras un tercio del desafío, la primera gran tormenta pone a prueba tanto la capacidad de los participantes para construir refugios como la unidad de los equipos en situaciones límite.</desc>
 	</programme>
-	<programme channel="25788" start="20261231200500 -0300" stop="20261231210500 -0300">
+	<programme channel="25788" start="20261231200500 -0300" stop="20261231210400 -0300">
 		<title>Supervivencia al desnudo: Brasil</title>
 		<desc>Después de la mitad de los días, la situación de los participantes es muy frágil: deben tomar decisiones difíciles para sobrevivir y cualquier error puede sacarlos del desafío.</desc>
 	</programme>
-	<programme channel="25788" start="20261231210500 -0300" stop="20261231220700 -0300">
+	<programme channel="25788" start="20261231210400 -0300" stop="20261231220700 -0300">
 		<title>Supervivencia al desnudo: Brasil</title>
 		<desc>Llega la fase final y los desplazamientos de los equipos se multiplican. René lucha por liderar y alimentar a su grupo. Sati sufre un accidente que compromete su continuidad en el desafío.</desc>
 	</programme>
-	<programme channel="25788" start="20261231220700 -0300" stop="20261231231300 -0300">
+	<programme channel="25788" start="20261231220700 -0300" stop="20261231231200 -0300">
 		<title>Supervivencia al desnudo Brasil: la tribu</title>
 		<desc>Viejos conflictos resurgen. Algunos encuentran abundancia, otros siguen en escasez. La sabana permanece implacable hasta el último minuto del desafío.</desc>
 	</programme>
-	<programme channel="25788" start="20261231231300 -0300" stop="20270101005100 -0300">
+	<programme channel="25788" start="20261231231200 -0300" stop="20270101005100 -0300">
 		<title>Naked and Afraid: Shipwrecked</title>
 		<desc>Jamie enfrenta una grave infección tras el ataque de una raya. Malu y Mandy están en desacuerdo con Ana Lis por sus prioridades de supervivencia. Los campamentos se unen y combinan sus mapas para el rescate, pero dos sobrevivientes quedan fuera del desafío.</desc>
 	</programme>
@@ -6458,23 +6468,23 @@
 		<title>Supervivencia al desnudo</title>
 		<desc>EJ Snyder y Kellie Nightlinger ponen sus habilidades a prueba cuando tienen que sobrevivir en el Serengueti africano durante 21 días.</desc>
 	</programme>
-	<programme channel="25788" start="20270101051500 -0300" stop="20270101060100 -0300">
+	<programme channel="25788" start="20270101051500 -0300" stop="20270101055900 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Clint Jivoin y Laura Zerra están varados en una isla panameña durante 21 días. Cubiertos de moscas de arena y amenazados por las serpientes y los cocodrilos, los dos tienen que mantenerse juntos, usando sus habilidades y experiencia para sobrevivir.</desc>
 	</programme>
-	<programme channel="25788" start="20270101060100 -0300" stop="20270101064500 -0300">
+	<programme channel="25788" start="20270101055900 -0300" stop="20270101064500 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Jonathan y Alison están aislados en una de las islas Maldivas. La insolación y el hambre conspiran para evitar que completen 21 días de supervivencia.</desc>
 	</programme>
-	<programme channel="25788" start="20270101064500 -0300" stop="20270101073000 -0300">
+	<programme channel="25788" start="20270101064500 -0300" stop="20270101072900 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Una pareja deberá sobrevivir en el desierto africano de Serengeti durante 21 días, sin comida, agua o ropa. EJ Snyder y Kellie Night ponen sus destrezas ante la prueba más dura: vencer al terreno agreste y al ambiente lleno de depredadores.</desc>
 	</programme>
-	<programme channel="25788" start="20270101073000 -0300" stop="20270101081600 -0300">
+	<programme channel="25788" start="20270101072900 -0300" stop="20270101081500 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Puma Cabra y Julie Wright tienen que sobrevivir en Sabah, Borneo, durante 21 días. La selva es su enemigo mientras luchan contra la enfermedad, el hambre, y los elementos ponen a prueba su determinación a cada paso.</desc>
 	</programme>
-	<programme channel="25788" start="20270101081600 -0300" stop="20270101090000 -0300">
+	<programme channel="25788" start="20270101081500 -0300" stop="20270101090000 -0300">
 		<title>Supervivencia al desnudo</title>
 		<desc>Billy Berger y Ky Furneaux están en apuros al tener que sobrevivir durante 21 días en un pantano de Luisiana. Pierden su refugio en una tormenta y tienen que sortear serpientes letales y evitar caimanes hambrientos.</desc>
 	</programme>
@@ -7514,23 +7524,23 @@
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una pareja no ve la hora de dejar atrás la vida en la ciudad y mudarse a Eden, Utah, con sus hermosas vistas panorámicas y espacios abiertos.</desc>
 	</programme>
-	<programme channel="111055" start="20270101062200 -0300" stop="20270101064500 -0300">
+	<programme channel="111055" start="20270101062200 -0300" stop="20270101065000 -0300">
 		<title>La mejor inversión</title>
 		<desc>Renovaciones de una suite principal en Washington, D.C.</desc>
 	</programme>
-	<programme channel="111055" start="20270101064500 -0300" stop="20270101070500 -0300">
+	<programme channel="111055" start="20270101065000 -0300" stop="20270101071000 -0300">
 		<title>Carpas hawaianas</title>
 		<desc>Nathan y Jenny tienen la tarea de construir una yurta única en Oahu, Hawái, con algunos toques de creatividad. La pareja cumple los sueños de sus clientes, dos artistas, con muebles modulares, una mesada inigualable y una pared dedicada a la exposición de sus obras.</desc>
 	</programme>
-	<programme channel="111055" start="20270101070500 -0300" stop="20270101075000 -0300">
+	<programme channel="111055" start="20270101071000 -0300" stop="20270101075600 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una pareja casada de Brooklyn busca una casa de vacaciones en la región de Adirondack Park, al norte del estado de Nueva York. Les encanta la marcada diferencia entre las estaciones, pero las viviendas dentro de su presupuesto necesitan renovaciones.</desc>
 	</programme>
-	<programme channel="111055" start="20270101075000 -0300" stop="20270101083300 -0300">
+	<programme channel="111055" start="20270101075600 -0300" stop="20270101084100 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Finalistas deben crear salas de estar con colores vivos; los diseñadores aparecen en "The Talk" para compartir consejos sobre los colores.</desc>
 	</programme>
-	<programme channel="111055" start="20270101083300 -0300" stop="20270101091700 -0300">
+	<programme channel="111055" start="20270101084100 -0300" stop="20270101092300 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una fábrica mexicana se convierte en una casa de lujo; una casa de árbol sin paredes en Australia; una casa en Irlanda está escondida detrás de una pantalla de metal; departamento en Moscú; roca en sala de California; casa sin ventanas en Japón.</desc>
 	</programme>
@@ -8032,7 +8042,11 @@
 		<title>Cobra Kai</title>
 		<desc>Daniel invita a Anthony a unirse a Miyagi-Do y descubre que no conoce a su hijo tan bien como pensaba. Miguel descubre la verdad sobre Johnny y Carmen.</desc>
 	</programme>
-	<programme channel="16213" start="20270101083300 -0300" stop="20270101090000 -0300">
+	<programme channel="16213" start="20270101083300 -0300" stop="20270101084800 -0300">
+		<title>Hollywood One on One</title>
+		<desc>Interviews with celebrities.</desc>
+	</programme>
+	<programme channel="16213" start="20270101084800 -0300" stop="20270101090000 -0300">
 		<title>Hollywood One on One</title>
 		<desc>Interviews with celebrities.</desc>
 	</programme>
@@ -8788,7 +8802,7 @@
 	</programme>
 	<programme channel="80807" start="20261230171500 -0300" stop="20261230191500 -0300">
 		<title>Futbol Inglés</title>
-		<desc>Jornada 18 de la temporada 2026-27 de la Premier League. Ipswich Town se enfrenta a Chelsea Desde el estadio Portman Road.</desc>
+		<desc>Ipswich es último y lleva cinco jornadas sin ganar, con Julio Enciso como referente. Chelsea marcha octavo y busca acercarse a Europa con João Pedro y Cole Palmer.</desc>
 	</programme>
 	<programme channel="80807" start="20261230191500 -0300" stop="20261230193000 -0300">
 		<title>Premier League 2026-27: Post partido</title>
@@ -12818,7 +12832,11 @@
 		<title>Fútbol picante</title>
 		<desc>Se analiza si Joel Huiqui es el director técnico para construir un proyecto ganador en la Noria.</desc>
 	</programme>
-	<programme channel="96876" start="20261230070000 -0300" stop="20261230090000 -0300">
+	<programme channel="96876" start="20261230070000 -0300" stop="20261230080000 -0300">
+		<title>Fútbol EFL Championship</title>
+		<desc>Acción de la EFL temporada 2026-27. Jornada 24. Wrexham enfrenta a Blackburn Rovers. Desde el SToK Cae Ras.</desc>
+	</programme>
+	<programme channel="96876" start="20261230080000 -0300" stop="20261230090000 -0300">
 		<title>Fútbol EFL Championship</title>
 		<desc>Acción de la EFL temporada 2026-27. Jornada 24. Wrexham enfrenta a Blackburn Rovers. Desde el SToK Cae Ras.</desc>
 	</programme>
@@ -12983,7 +13001,11 @@
 		<title>Goodyear Cotton Bowl</title>
 		<desc>Cobertura del Pop-Tarts Bowl 2026. Oklahoma State (8-4) se enfrenta a Clemson (8-4). Desde el Camping World Stadium, en Orlando Florida. Primer encuentro entre ambos equipos en su historia.</desc>
 	</programme>
-	<programme channel="79042" start="20261230070000 -0300" stop="20261230090000 -0300">
+	<programme channel="79042" start="20261230070000 -0300" stop="20261230080000 -0300">
+		<title>Baloncesto NBA G League</title>
+		<desc>Acción de la temporada regular 2026-27 de la NBA G League. Valley Suns visita a Capitanes CDMX. Desde la Arena Ciudad de México, en Ciudad de México, México.</desc>
+	</programme>
+	<programme channel="79042" start="20261230080000 -0300" stop="20261230090000 -0300">
 		<title>Baloncesto NBA G League</title>
 		<desc>Acción de la temporada regular 2026-27 de la NBA G League. Valley Suns visita a Capitanes CDMX. Desde la Arena Ciudad de México, en Ciudad de México, México.</desc>
 	</programme>
@@ -13500,7 +13522,7 @@
 	</programme>
 	<programme channel="41677" start="20270101000000 -0300" stop="20270101010000 -0300">
 		<title>Análisis futbolístico</title>
-		<desc>La temporada 2026 de fútbol ha terminado, pero dejó maravillosos momentos que se pueden disfrutar en esta recopilación.</desc>
+		<desc>El Torneo Apertura 2026 nos dejó grandes momentos que puedes disfrutar en esta recopilación.</desc>
 	</programme>
 	<programme channel="41677" start="20270101010000 -0300" stop="20270101020000 -0300">
 		<title>Noticiero</title>
@@ -13514,7 +13536,7 @@
 	</programme>
 	<programme channel="41677" start="20270101040000 -0300" stop="20270101050000 -0300">
 		<title>Análisis futbolístico</title>
-		<desc>La temporada 2026 de fútbol ha terminado, pero dejó maravillosos momentos que se pueden disfrutar en esta recopilación.</desc>
+		<desc>El Torneo Apertura 2026 nos dejó grandes momentos que puedes disfrutar en esta recopilación.</desc>
 	</programme>
 	<programme channel="41677" start="20270101050000 -0300" stop="20270101053000 -0300">
 		<title>Gearing Up</title>
@@ -15091,13 +15113,9 @@
 		<title>NFL Fantasy Live</title>
 		<desc>Millions of NFL fans live in a fantasy world where survival depends on successfully navigating the twists and turns of a grueling season. After all, relying on a second-string quarterback or an untested wide receiver to come up big is usually foolhardy. Avoiding such predicaments takes plenty of preparation, and that's where "NFL Fantasy Live" comes into play. Host Marcas Grant provides the advice and analysis fantasy fans need to make winning lineup decisions. And being armed with the latest player updates, stats and trends goes a long way toward turning fantasies into championships.</desc>
 	</programme>
-	<programme channel="34710" start="20261230030000 -0300" stop="20261230053000 -0300">
+	<programme channel="34710" start="20261230030000 -0300" stop="20261230060000 -0300">
 		<title>NFL Football</title>
 		<desc>The Kansa City Chiefs play host to the San Francisco 49ers in NFL regular-season play at Arrowhead Stadium. San Francisco arrive 13-1 and winners of seven straight, while Kansas City have dropped two in a row to fall to 9-5 recently.</desc>
-	</programme>
-	<programme channel="34710" start="20261230053000 -0300" stop="20261230060000 -0300">
-		<title>NFL Network</title>
-		<desc>News and highlights from the National Football League.</desc>
 	</programme>
 	<programme channel="34710" start="20261230060000 -0300" stop="20261230070000 -0300">
 		<title>The Insiders</title>
@@ -16461,6 +16479,10 @@
 		<title>Asi lo Vivimos</title>
 		<desc>Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.</desc>
 	</programme>
+	<programme channel="123193" start="20261230002000 -0300" stop="20261230004500 -0300">
+		<title>Las épicas aventuras del Capitán Calzoncillos</title>
+		<desc>Jorge y Berto no pueden esperar para pasar el verano juntos en el campamento, pero el Sr. Carrasquilla tiene una sorpresa desagradable.</desc>
+	</programme>
 	<programme channel="123193" start="20261230043500 -0300" stop="20261230050500 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po y los chicos toman un atajo hacia el bote con destino a la Ciudad Prohibida y un mono los acecha. Zhizhu informa al alcalde Li de los sonidos que provienen de Wellspring.</desc>
@@ -16472,114 +16494,6 @@
 	<programme channel="123193" start="20261230053000 -0300" stop="20261230060000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po y los chicos vuelven a ser atacados, esta vez por ratas topo que han considerado a Bao su dios, pero cuando Bao no puede derrotar a la criatura mítica que asola el páramo, Fan Tong se acerca para salvar el día.</desc>
-	</programme>
-	<programme channel="123193" start="20261230083500 -0300" stop="20261230090000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Ichabeezer recibe la visita de tres fantasmas. Bob quiere montar una obra navideña y conoce el verdadero significado de las fiestas.</desc>
-	</programme>
-	<programme channel="123193" start="20261230090000 -0300" stop="20261230092500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Ichabeezer aprende sobre la importancia de tener cimientos sólidos. Larry ayuda a fabricantes de juguetes y aprende sobre la amabilidad y honestidad.</desc>
-	</programme>
-	<programme channel="123193" start="20261230092500 -0300" stop="20261230095000 -0300">
-		<title>Dinotrux</title>
-		<desc>Terrortrux amenaza con destruir el cráter. Ty considera unir fuerzas con D-Structor para salvar ambos hogares.</desc>
-	</programme>
-	<programme channel="123193" start="20261230095000 -0300" stop="20261230101500 -0300">
-		<title>Dinotrux - Supercargados</title>
-		<desc>Los Dinotrux descubren insectos capaces de supercargar sus habilidades y deben hallar la forma de aprender a usarlos con responsabilidad.</desc>
-	</programme>
-	<programme channel="123193" start="20261230101500 -0300" stop="20261230104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper tiene que dar una presentación de historia un poco difícil; Wolfie sale en un alboroto de luna llena y los padres de Jimmy lo confunden con su hijo.</desc>
-	</programme>
-	<programme channel="123193" start="20261230104000 -0300" stop="20261230110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper intenta ayudar a un autor aburrido a pensar en una idea para un nuevo libro, pero solo logra asustarlo; después, Casper y su familia pierden todo su poder fantasmal.</desc>
-	</programme>
-	<programme channel="123193" start="20261230110500 -0300" stop="20261230113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip aprende sobre lealtad cuando una señora de los gatos alienígena secuestra a Puerquín. Las fotos de Tip y Oh son populares en Internet.</desc>
-	</programme>
-	<programme channel="123193" start="20261230113000 -0300" stop="20261230115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Oh se pone celoso por la atención que Tip le dedica a su nuevo vecino. Oh trata de ayudar a Lucy a unirse al Grupo Jugoso, pero termina hablando de más.</desc>
-	</programme>
-	<programme channel="123193" start="20261230115500 -0300" stop="20261230122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Sherman aplasta a un rival al saltar un tiburón. Un afamado escultor aprende cómo hacerle frente a una madre autoritaria.</desc>
-	</programme>
-	<programme channel="123193" start="20261230122000 -0300" stop="20261230124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Tras obtener un resultado muy bajo en una prueba de coeficiente intelectual, Peabody viaja en el tiempo y conoce a la primera mujer paleontóloga de la historia, Mary Anning.</desc>
-	</programme>
-	<programme channel="123193" start="20261230124500 -0300" stop="20261230131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Peabody y Sherman no se ponen de acuerdo en la temperatura ambiente del ático y provocan un huracán que lo inundará. Además, ambos viajan a Hispania para conocer al gran estilista Ziryab.</desc>
-	</programme>
-	<programme channel="123193" start="20261230131000 -0300" stop="20261230133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Audrey decide investigar a Moño. Ricky ayuda a Lotta a comenzar su negocio soñado: vender animales de peluche personalizados en San Francisco.</desc>
-	</programme>
-	<programme channel="123193" start="20261230133500 -0300" stop="20261230140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Fredo se burla públicamente de una película, por lo que Lotta lo reta a filmar la suya. Lotta descubre a su conejita mascota enamorada de su gato enemigo.</desc>
-	</programme>
-	<programme channel="123193" start="20261230140000 -0300" stop="20261230142500 -0300">
-		<title>Glitter Model</title>
-		<desc>Clara quiere pasar la noche en Tudo de Bom, y como sus padres no se lo permiten, ella les miente para salirse con la suya. Ahora, tendrá que afrontar las consecuencias de una noche que se le sale de las manos.</desc>
-	</programme>
-	<programme channel="123193" start="20261230142500 -0300" stop="20261230145000 -0300">
-		<title>Glitter Model</title>
-		<desc>La clienta más importante de Camille le pide que se reinvente y deje atrás el glamour. La diva acepta el reto y ahora busca su lado humilde.</desc>
-	</programme>
-	<programme channel="123193" start="20261230145000 -0300" stop="20261230151500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Mientras en San Lorenzo todo el mundo busca a Gato, él despierta en mitad de la selva. Solo, rodeado de peligros, tendrá que poner en práctica todos los trucos que conoce para sobrevivir.</desc>
-	</programme>
-	<programme channel="123193" start="20261230151500 -0300" stop="20261230153500 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>El reformatorio para ladrones de Dulcinea incita a Uli a aprender a ser bueno. Sin embargo, Gato no confía en absoluto en la idea de que un malhechor pueda cambiar la verdadera naturaleza de su corazón.</desc>
-	</programme>
-	<programme channel="123193" start="20261230153500 -0300" stop="20261230160000 -0300">
-		<title>Las aventuras del Gato con Botas</title>
-		<desc>Dulcinea le pide ayuda a su escritor favorito porque la Corona de las Almas permanece inerte, a pesar de haber recuperado la gema.</desc>
-	</programme>
-	<programme channel="123193" start="20261230160000 -0300" stop="20261230162500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Para crear una relación con los Bertenos, Poppy inscribe a los trolls en una competencia de Bertenoból. El jugo de Chiquilina tiene un rival: Diamantino.</desc>
-	</programme>
-	<programme channel="123193" start="20261230162500 -0300" stop="20261230165000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Ramón acepta ayudar al Tipo Nube a darle un abrazo exclusivo a alguien muy especial. Arroyín vuelve a Villa Troll.</desc>
-	</programme>
-	<programme channel="123193" start="20261230165000 -0300" stop="20261230171500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Poppy trata de descubrir quién ha estado dejando regalos cada luna de la cosecha. Poppy intenta reparar un día de festejo.</desc>
-	</programme>
-	<programme channel="123193" start="20261230171500 -0300" stop="20261230174000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El equipo de operaciones inscribe a uno de los suyos en un prestigioso concurso de belleza para asegurarse de que el ganador sea digno de la confianza de Bebé-Corp.</desc>
-	</programme>
-	<programme channel="123193" start="20261230174000 -0300" stop="20261230180500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Por primera vez, Jefe Bebé debe tomarse el día de trabajo porque sufre de estreñimiento y no puede ir al baño. Esta vez le tocará a Tim hacerse cago de la empresa.</desc>
-	</programme>
-	<programme channel="123193" start="20261230180500 -0300" stop="20261230183000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Los hermanos se quedan en casa con la niñera mientras sus padres tienen una cita. Jefe Bebé solo quiere hacerla quedar mal, pero ella es demasiado buena.</desc>
-	</programme>
-	<programme channel="123193" start="20261230183000 -0300" stop="20261230185500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Atrapados en campamentos diferentes, Jorge y Berto tienen un plan para asustar al Sr. Carrasquilla.</desc>
-	</programme>
-	<programme channel="123193" start="20261230185500 -0300" stop="20261230192000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Ansioso por quitarse de encima a los campistas, el Sr. Carrasquilla les ordena que escalen Cumbre Caída, donde se rumorea que vive una criatura aterradora.</desc>
-	</programme>
-	<programme channel="123193" start="20261230192000 -0300" stop="20261230194500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Jorge y Berto no piden tanto, solo alguna que otra divertida búsqueda de un tesoro que no incluya seguir las órdenes del Sr. Carrasquilla. No obstante, deberían tener cuidado con lo que desean.</desc>
 	</programme>
 	<programme channel="123193" start="20261230194500 -0300" stop="20261230201000 -0300">
 		<title>Kung Fu Panda: The Paws of Destiny</title>
