@@ -1897,6 +1897,10 @@
 		<title>M/Aquí</title>
 		<desc>Entrevista a celebridades de diversos ámbitos, quienes muestran su gran creatividad para superar las dificultades.</desc>
 	</programme>
+	<programme channel="15178" start="20261230220000 -0300" stop="20261230230000 -0300">
+		<title>Conversando con Cristina Pacheco</title>
+		<desc>Entrevista con el cantautor Joan Sebastián.</desc>
+	</programme>
 	<programme channel="15178" start="20261230233000 -0300" stop="20261231000000 -0300">
 		<title>Sacro y profano</title>
 		<desc>Bernardo Barranco, experto en temas de religión y sociedad, analiza temas actuales relacionados con la religión en México y el mundo, acompañado de sus invitados.</desc>
@@ -1940,23 +1944,9 @@
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
-	<programme channel="15178" start="20261231090700 -0300" stop="20261231093000 -0300">
-		<title>México biocultural</title>
-		<desc>México ha sido considerado como uno de los países con mayor patrimonio biocultural en el mundo.</desc>
-	</programme>
 	<programme channel="15178" start="20261231093000 -0300" stop="20261231100000 -0300">
 		<title>Perspectivas históricas</title>
 		<desc>Análisis del significado, impacto e interés por la justicia y reparación para las víctimas de desaparición forzada en la historia de México, así como el papel del Estado y las comisiones de la verdad en el proceso.</desc>
-	</programme>
-	<programme channel="15178" start="20261231100000 -0300" stop="20261231103000 -0300">
-		<title>Aquí nos tocó vivir</title>
-	</programme>
-	<programme channel="15178" start="20261231103000 -0300" stop="20261231121500 -0300">
-		<title>Festival Internacional Cervantino 2026</title>
-	</programme>
-	<programme channel="15178" start="20261231121500 -0300" stop="20261231123000 -0300">
-		<title>Historia del pueblo mexicano</title>
-		<desc>En la segunda mitad del siglo 19, se formaron en el país comunidades que promovieron la construcción de una sociedad justa, como las asociaciones mutualistas y la primera organización nacional de trabajadores "El Gran Círculo de Obreros de México".</desc>
 	</programme>
 	<programme channel="15178" start="20261231123000 -0300" stop="20261231143000 -0300">
 		<title>Diálogos en confianza</title>
@@ -1969,10 +1959,6 @@
 	<programme channel="15178" start="20261231150000 -0300" stop="20261231164500 -0300">
 		<title>La pícara Susana</title>
 		<desc>Una joven rica debe casarse con un conde, pero se enamora de un profesor pobre que llega a ordenar su biblioteca.</desc>
-	</programme>
-	<programme channel="15178" start="20261231164500 -0300" stop="20261231170000 -0300">
-		<title>Historia del pueblo mexicano</title>
-		<desc>En la guerra de Independencia, los afrodescendientes lucharon por la libertad, pero la explotación, discriminación y pobreza persistieron. Incluso la abolición de la esclavitud en 1829 no erradicó su precaria realidad ni la restricción política.</desc>
 	</programme>
 	<programme channel="15178" start="20261231170000 -0300" stop="20261231173000 -0300">
 		<title>Once Lab</title>
@@ -1993,21 +1979,6 @@
 	<programme channel="15178" start="20261231190000 -0300" stop="20261231190700 -0300">
 		<title>Sam y Julia</title>
 		<desc>Julia se ha mudado a la misma casa que Sam. Las divertidas aventuras de los dos ratones ayudarán a Julia a integrarse mejor en este entorno diferente, que cada día es un poco más suyo.</desc>
-	</programme>
-	<programme channel="15178" start="20261231190700 -0300" stop="20261231191500 -0300">
-		<title>Los cuentos de Yetili</title>
-		<desc>Nina y Leon entran a la librería mientras Yetili le da el toque final a su último invento, un excelente servidor de salsa.</desc>
-	</programme>
-	<programme channel="15178" start="20261231191500 -0300" stop="20261231193000 -0300">
-		<title>Edu y Lucy</title>
-		<desc>Lucy termina su cabaña, pero una nevada la derrumba. Con ayuda y nieve, construye el lugar perfecto para una batalla de bolas de nieve.</desc>
-	</programme>
-	<programme channel="15178" start="20261231193000 -0300" stop="20261231200000 -0300">
-		<title>Un día en ON</title>
-		<desc>Los niños se preparan para la última cena del año en la fonda Sopa de Letras. ¿Está todo listo para el festejo?</desc>
-	</programme>
-	<programme channel="15178" start="20261231200000 -0300" stop="20261231203000 -0300">
-		<title>El libro rojo: Especies amenazadas</title>
 	</programme>
 	<programme channel="15178" start="20261231203000 -0300" stop="20261231210000 -0300">
 		<title>31 minutos</title>
@@ -3061,31 +3032,13 @@
 		<title>France 24</title>
 		<desc>Las noticias y otros contenidos en inglés desde Francia.</desc>
 	</programme>
-	<programme channel="114762" start="20261231113500 -0300" stop="20261231133500 -0300">
-		<title>Un hombre nuevo en un mundo viejo. Felipe Carrillo Puerto</title>
-	</programme>
-	<programme channel="114762" start="20261231133500 -0300" stop="20261231143500 -0300">
-		<title>Grandes figuras del arte mexicano</title>
-		<desc>A 119 años del nacimiento de Frida Kahlo, Canal 22 recuerda a una de las mayores representantes del arte mexicano.</desc>
-	</programme>
 	<programme channel="114762" start="20261231143500 -0300" stop="20261231160500 -0300">
 		<title>El Infierno de Todos Tan Temido</title>
 		<desc>Un participante del movimiento estudiantil de 1968 es recluido en un manicomio y ahí continúa su lucha rebelde.</desc>
 	</programme>
-	<programme channel="114762" start="20261231160500 -0300" stop="20261231170000 -0300">
-		<title>México cancha abierta</title>
-		<desc>En Azcapotzalco, Noemí Arzate dirige su propia selección. Tras sacrificar su transición hormonal para criar a sus sobrinos, transformó una cancha de barrio en la liga LGBT más grande de la zona: un espacio donde nadie quede jamás fuera de lugar.</desc>
-	</programme>
-	<programme channel="114762" start="20261231170000 -0300" stop="20261231180000 -0300">
-		<title>Salud y deporte</title>
-	</programme>
 	<programme channel="114762" start="20261231180000 -0300" stop="20261231190000 -0300">
 		<title>Encuadre iberoamericano</title>
 		<desc>El programa se centra en la recuperación de lo más relevante de la producción cinematográfica de Iberoamérica, las películas más destacadas y sus creadores.</desc>
-	</programme>
-	<programme channel="114762" start="20261231190000 -0300" stop="20261231200000 -0300">
-		<title>Quienes hacen nuestro cine</title>
-		<desc>Relato sobre el proceso de génesis, producción, rodaje y las repercusiones de la película "Amores perros".</desc>
 	</programme>
 	<programme channel="114762" start="20261231200000 -0300" stop="20261231210000 -0300">
 		<title>Quienes hacen nuestro cine</title>
@@ -4147,10 +4100,6 @@
 		<title>Quem Ama Cuida</title>
 		<desc>Otoniel trata Arthur com hostilidade, mas Elisa pergunta se ele quer esperar Adriana chegar. Cleber nota que Pedro não conseguiu tirar Adriana da cabeça. Ademir aconselha Pilar a retirar o processo contra Arthur.</desc>
 	</programme>
-	<programme channel="50798" start="20261231073000 -0300" stop="20261231090000 -0300">
-		<title>Corrida de São Silvestre 2025</title>
-		<desc>Centésima edição da Corrida Internacional de São Silvestre, prova de rua com percurso de 15 km tradicionalmente realizada no último dia do ano. Tanto a largada como a chegada acontecem na Avenida Paulista, em São Paulo?SP.</desc>
-	</programme>
 	<programme channel="50798" start="20261231090000 -0300" stop="20261231101000 -0300">
 		<title>Vai que Cola</title>
 		<desc>Depois de se envolver em uma falcatrua, o malandro Valdomiro vai morar em uma pensão no subúrbio carioca. Dona Jô, proprietária do local, acredita que o rapaz tem um bom coração e decide recebê-lo como hóspede.</desc>
@@ -4425,9 +4374,6 @@
 		<title>Rubrica TG2</title>
 		<desc>Una serie de reportajes especiales para explorar diferentes temas de interés general y comprender mejor la sociedad en la que vivimos, con las últimas actualizaciones y las novedades más importantes.</desc>
 	</programme>
-	<programme channel="75785" start="20261231100000 -0300" stop="20261231113000 -0300">
-		<title>Il Settebello: Nel cuore della leggenda</title>
-	</programme>
 	<programme channel="75785" start="20261231113000 -0300" stop="20261231120000 -0300">
 		<title>Cartoni animati</title>
 		<desc>Selezione di cartoni animati a cura della rete: spazio di programmazione dedicato ai più piccoli.</desc>
@@ -4450,9 +4396,6 @@
 	<programme channel="75785" start="20261231160000 -0300" stop="20261231163000 -0300">
 		<title>Tg1</title>
 		<desc>TG1, experto en la información y las noticias, es el noticiero más visto de la televisión italiana.</desc>
-	</programme>
-	<programme channel="75785" start="20261231163000 -0300" stop="20261231170000 -0300">
-		<title>Messaggio di fine anno del Presidente della Repubblica 2026</title>
 	</programme>
 	<programme channel="75785" start="20261231170000 -0300" stop="20261231220000 -0300">
 		<title>L'anno che verrà</title>
@@ -5944,7 +5887,7 @@
 	</programme>
 	<programme channel="123737" start="20270102000000 -0300" stop="20270102010000 -0300">
 		<title>CSI on Trial</title>
-		<desc>Basándose en un testimonio experto acerca de los patrones de las manchas de sangre, un jurado condena al policía estatal, David Camm, de haber matado a su familia. Años después, fue exonerado cuando se descubrió una nueva evidencia.</desc>
+		<desc>Tras ser condenado por el asesinato de su familia, el policía David Camm recupera su libertad años después, cuando nuevas pruebas revelan errores en la investigación y demuestran su inocencia.</desc>
 	</programme>
 	<programme channel="123737" start="20270102010000 -0300" stop="20270102011500 -0300">
 		<title>Breakthrough</title>
@@ -5976,7 +5919,7 @@
 	</programme>
 	<programme channel="123737" start="20270102060000 -0300" stop="20270102070000 -0300">
 		<title>CSI on Trial</title>
-		<desc>Basándose en un testimonio experto acerca de los patrones de las manchas de sangre, un jurado condena al policía estatal, David Camm, de haber matado a su familia. Años después, fue exonerado cuando se descubrió una nueva evidencia.</desc>
+		<desc>Tras ser condenado por el asesinato de su familia, el policía David Camm recupera su libertad años después, cuando nuevas pruebas revelan errores en la investigación y demuestran su inocencia.</desc>
 	</programme>
 	<programme channel="123737" start="20270102070000 -0300" stop="20270102071500 -0300">
 		<title>Breakthrough</title>
@@ -7478,27 +7421,27 @@
 		<title>Casa nueva en dos pasos</title>
 		<desc>Mientras trabaja con dos nuevos padres, Mary utiliza sus trucos de diseño para diferenciar su hogar de la competencia. Jon debe encontrarles una casa con espacios grandes.</desc>
 	</programme>
-	<programme channel="111055" start="20270102060000 -0300" stop="20270102062100 -0300">
+	<programme channel="111055" start="20270102060000 -0300" stop="20270102062200 -0300">
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Cansados del calor y las muchedumbres, una pareja de Dallas se muda a las montañas de Colorado. Buscan una casa más nueva con vistas hermosas y suficiente espacio para los niños.</desc>
 	</programme>
-	<programme channel="111055" start="20270102062100 -0300" stop="20270102064400 -0300">
+	<programme channel="111055" start="20270102062200 -0300" stop="20270102065100 -0300">
 		<title>La mejor inversión</title>
 		<desc>Reformas de cocina y comedor en Vail, Colorado.</desc>
 	</programme>
-	<programme channel="111055" start="20270102064400 -0300" stop="20270102070400 -0300">
+	<programme channel="111055" start="20270102065100 -0300" stop="20270102071100 -0300">
 		<title>Carpas hawaianas</title>
 		<desc>Una joven pareja diseña una yurta, una tienda de campaña, de estructura modular. Se esfuerzan porque cada pieza tenga un toque único.</desc>
 	</programme>
-	<programme channel="111055" start="20270102070400 -0300" stop="20270102074900 -0300">
+	<programme channel="111055" start="20270102071100 -0300" stop="20270102075700 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una familia amante de la naturaleza espera encontrar una casa junto a la Cadena de Lagos. Este antiguo campo de naranjos se ha convertido en un lugar de veraneo.</desc>
 	</programme>
-	<programme channel="111055" start="20270102074900 -0300" stop="20270102083200 -0300">
+	<programme channel="111055" start="20270102075700 -0300" stop="20270102084200 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Los finalistas deben crear una suite dormitorio de fantasía en un espacio circular.</desc>
 	</programme>
-	<programme channel="111055" start="20270102083200 -0300" stop="20270102091700 -0300">
+	<programme channel="111055" start="20270102084200 -0300" stop="20270102092500 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una casa de Hollywood de pesadilla; una casa de la suerte; un castillo de lujo en Francia; una casa verde de piedra; apartamentos puntiagudos; un viejo molino de viento se asemeja a un panel de miel; casa irlandesa con la luz del día; torre colorida.</desc>
 	</programme>
@@ -8785,6 +8728,7 @@
 	</programme>
 	<programme channel="80807" start="20270101090000 -0300" stop="20270101090200 -0300">
 		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
 	<programme channel="80807" start="20270101090200 -0300" stop="20270101090500 -0300">
 		<title>TNT Buzz</title>
@@ -8792,6 +8736,7 @@
 	</programme>
 	<programme channel="80807" start="20270101090500 -0300" stop="20270101090600 -0300">
 		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
 	<programme channel="80807" start="20270101090600 -0300" stop="20270101104200 -0300">
 		<title>Muerte en un funeral</title>
@@ -8814,7 +8759,7 @@
 	</programme>
 	<programme channel="80807" start="20270101170000 -0300" stop="20270101190000 -0300">
 		<title>Futbol Inglés</title>
-		<desc>Jornada 19 de la temporada 2026-27 de la Premier League. Desde el estadio Elland Road. En los últimos cinco enfrentamientos, el Everton se ha llevado dos victorias, ha habido dos empates y el Leeds ha ganado una vez; el último partido terminó 1-1.</desc>
+		<desc>Leeds es quinto y busca afianzarse en zona europea con Calvert-Lewin, tras vencer 5 a 0 al Hull. Everton marcha 14 y llega con tres derrotas seguidas, pese a los goles de Thierno Barry.</desc>
 	</programme>
 	<programme channel="80807" start="20270101190000 -0300" stop="20270101190500 -0300">
 		<title>Premier League 2026-27: Post partido</title>
@@ -8857,6 +8802,7 @@
 	</programme>
 	<programme channel="80807" start="20270102085500 -0300" stop="20270102090000 -0300">
 		<title>TNT Buzz</title>
+		<desc>Programa de entrevistas, reportajes y noticias del mundo del entretenimiento para estar al corriente del acontecer actual.</desc>
 	</programme>
 	<programme channel="107366" start="20261230200600 -0300" stop="20261230211700 -0300">
 		<title>CSI</title>
@@ -15070,10 +15016,6 @@
 		<title>NFL Fantasy Live</title>
 		<desc>Millions of NFL fans live in a fantasy world where survival depends on successfully navigating the twists and turns of a grueling season. After all, relying on a second-string quarterback or an untested wide receiver to come up big is usually foolhardy. Avoiding such predicaments takes plenty of preparation, and that's where "NFL Fantasy Live" comes into play. Host Marcas Grant provides the advice and analysis fantasy fans need to make winning lineup decisions. And being armed with the latest player updates, stats and trends goes a long way toward turning fantasies into championships.</desc>
 	</programme>
-	<programme channel="34710" start="20261231090000 -0300" stop="20261231100000 -0300">
-		<title>2027 Pro Bowl Selection Show</title>
-		<desc>The announcement of the AFC and NFC all-star squads; player interviews; analysis of selections.</desc>
-	</programme>
 	<programme channel="34710" start="20261231100000 -0300" stop="20261231120000 -0300">
 		<title>Good Morning Football</title>
 		<desc>NFL Network enters the morning show fray with a three-hour live presentation. Each day, "Good Morning Football" brings viewers up-to-the-minute breaking NFL news and local NFL stories on a national platform. The show features a combination of headline-making interviews and a discussion of a wide array of issues in the areas of sports, news and entertainment. By booking celebrity guests and opinionated national and local journalists -- and taking advantage of a close collaboration with all 32 NFL franchises -- "Good Morning Football" breaks out within and well beyond its time period.</desc>
@@ -16321,9 +16263,6 @@
 		<title>Redacción con Nacho Girón</title>
 		<desc>Noticias de última hora, temas de actualidad y los titulares de todo el mundo, con énfasis especial en el contenido regional de Sudamérica y México.</desc>
 	</programme>
-	<programme channel="27773" start="20261231180000 -0300" stop="20261231190000 -0300">
-		<title>Foro de jóvenes latinos: el poder de su voto</title>
-	</programme>
 	<programme channel="27773" start="20261231190000 -0300" stop="20261231200000 -0300">
 		<title>Directo USA</title>
 		<desc>Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.</desc>
@@ -16468,6 +16407,38 @@
 		<title>Kung Fu Panda: The Paws of Destiny</title>
 		<desc>Po y los niños llegan a la ciudad de Gongmen en busca de alguien que tiene información sobre el accidente del dirigible. Mientras tanto, Xiao, de luto por la presunta muerte de sus nuevos amigos panda, va al bosque y encuentra a un nuevo amigo.</desc>
 	</programme>
+	<programme channel="123193" start="20261231060000 -0300" stop="20261231062500 -0300">
+		<title>El amanecer de los Croods</title>
+		<desc>Los Croods encuentran nuevos amigos, nuevas criaturas y ven un mundo que nunca antes habían visto.</desc>
+	</programme>
+	<programme channel="123193" start="20261231062500 -0300" stop="20261231065000 -0300">
+		<title>El amanecer de los Croods</title>
+		<desc>Los Croods encuentran nuevos amigos, nuevas criaturas y ven un mundo que nunca antes habían visto.</desc>
+	</programme>
+	<programme channel="123193" start="20261231065000 -0300" stop="20261231071500 -0300">
+		<title>La escuela del terror de Casper</title>
+		<desc>Casper, el fantasma amistoso, busca nuevos amigos en la escuela del terror.</desc>
+	</programme>
+	<programme channel="123193" start="20261231071500 -0300" stop="20261231074000 -0300">
+		<title>La escuela del terror de Casper</title>
+		<desc>Casper, el fantasma amistoso, busca nuevos amigos en la escuela del terror.</desc>
+	</programme>
+	<programme channel="123193" start="20261231074000 -0300" stop="20261231075000 -0300">
+		<title>Chuggington</title>
+		<desc>Las divertidas aventuras de tres jóvenes trenes: Wilson, Brewster y Koko; y sus experiencias en su entrenamiento para aprender a conducir por los raíles de la vida. Ellos conocerán a un montón de nuevos trenes y se harán muy amigos.</desc>
+	</programme>
+	<programme channel="123193" start="20261231075000 -0300" stop="20261231080500 -0300">
+		<title>Chuggington</title>
+		<desc>Las divertidas aventuras de tres jóvenes trenes: Wilson, Brewster y Koko; y sus experiencias en su entrenamiento para aprender a conducir por los raíles de la vida. Ellos conocerán a un montón de nuevos trenes y se harán muy amigos.</desc>
+	</programme>
+	<programme channel="123193" start="20261231080500 -0300" stop="20261231081500 -0300">
+		<title>Chuggington</title>
+		<desc>Las divertidas aventuras de tres jóvenes trenes: Wilson, Brewster y Koko; y sus experiencias en su entrenamiento para aprender a conducir por los raíles de la vida. Ellos conocerán a un montón de nuevos trenes y se harán muy amigos.</desc>
+	</programme>
+	<programme channel="123193" start="20261231081500 -0300" stop="20261231082500 -0300">
+		<title>Chuggington</title>
+		<desc>Las divertidas aventuras de tres jóvenes trenes: Wilson, Brewster y Koko; y sus experiencias en su entrenamiento para aprender a conducir por los raíles de la vida. Ellos conocerán a un montón de nuevos trenes y se harán muy amigos.</desc>
+	</programme>
 	<programme channel="123193" start="20261231082500 -0300" stop="20261231083500 -0300">
 		<title>Yoko</title>
 		<desc>Un grupo de amigos se reúne y juega cada día en un parque para vivir fantásticas aventuras. Un ser mágico llamado Yoko ayuda a los pequeños a cumplir sus fantasías. Los niños viajan a muchos lugares increíbles.</desc>
@@ -16492,14 +16463,6 @@
 		<title>Ra Ra el León</title>
 		<desc>Raa Raa es un león muy pequeño que disfruta de tener muchas aventuras ruidosas y divertidas. Junto a su grupo de amigos, viven un viaje a través de la jungla Jingly Jangly, aprendiendo y desarrollando sus habilidades de comunicación.</desc>
 	</programme>
-	<programme channel="123193" start="20261231093500 -0300" stop="20261231100000 -0300">
-		<title>VeggieTales: en casa</title>
-		<desc>Las aventuras de Bob el Tomate, Larry el pepino y el resto de la pandilla de vegetales.</desc>
-	</programme>
-	<programme channel="123193" start="20261231100000 -0300" stop="20261231102500 -0300">
-		<title>VeggieTales: en casa</title>
-		<desc>Las aventuras de Bob el Tomate, Larry el pepino y el resto de la pandilla de vegetales.</desc>
-	</programme>
 	<programme channel="123193" start="20261231102500 -0300" stop="20261231105000 -0300">
 		<title>La escuela del terror de Casper</title>
 		<desc>Casper, el fantasma amistoso, busca nuevos amigos en la escuela del terror.</desc>
@@ -16507,38 +16470,6 @@
 	<programme channel="123193" start="20261231105000 -0300" stop="20261231111500 -0300">
 		<title>La escuela del terror de Casper</title>
 		<desc>Casper, el fantasma amistoso, busca nuevos amigos en la escuela del terror.</desc>
-	</programme>
-	<programme channel="123193" start="20261231111500 -0300" stop="20261231114000 -0300">
-		<title>Dinotrux</title>
-		<desc>Ty y su mejor amigo Revvit viven en un mundo con otras criaturas gigantes que son mitad dinosaurio, mitad camión, en un paisaje exuberante lleno de volcanes y bosques.</desc>
-	</programme>
-	<programme channel="123193" start="20261231114000 -0300" stop="20261231120500 -0300">
-		<title>Dinotrux</title>
-		<desc>Ty y su mejor amigo Revvit viven en un mundo con otras criaturas gigantes que son mitad dinosaurio, mitad camión, en un paisaje exuberante lleno de volcanes y bosques.</desc>
-	</programme>
-	<programme channel="123193" start="20261231120500 -0300" stop="20261231123000 -0300">
-		<title>Dinotrux</title>
-		<desc>Ty y su mejor amigo Revvit viven en un mundo con otras criaturas gigantes que son mitad dinosaurio, mitad camión, en un paisaje exuberante lleno de volcanes y bosques.</desc>
-	</programme>
-	<programme channel="123193" start="20261231123000 -0300" stop="20261231125500 -0300">
-		<title>Voltron: El defensor legendario</title>
-		<desc>Los adolescentes transportados desde la Tierra se convierten en pilotos de leones robóticos durante una guerra intergaláctica.</desc>
-	</programme>
-	<programme channel="123193" start="20261231125500 -0300" stop="20261231132000 -0300">
-		<title>Voltron: El defensor legendario</title>
-		<desc>Los adolescentes transportados desde la Tierra se convierten en pilotos de leones robóticos durante una guerra intergaláctica.</desc>
-	</programme>
-	<programme channel="123193" start="20261231132000 -0300" stop="20261231134500 -0300">
-		<title>She-ra y las princesas del poder</title>
-		<desc>Una espada mágica transforma a una joven huérfana en la guerrera She-Ra. Con estos nuevos poderes, She-Ra se unirá a la Resistencia para luchar contra el mal.</desc>
-	</programme>
-	<programme channel="123193" start="20261231134500 -0300" stop="20261231144500 -0300">
-		<title>She-ra y las princesas del poder</title>
-		<desc>Una espada mágica transforma a una joven huérfana en la guerrera She-Ra. Con estos nuevos poderes, She-Ra se unirá a la Resistencia para luchar contra el mal.</desc>
-	</programme>
-	<programme channel="123193" start="20261231144500 -0300" stop="20261231151000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Una continuación de la película Home, en el que un alienígena llamado Oh se relaciona con Tip y su familia.</desc>
 	</programme>
 	<programme channel="123193" start="20261231151000 -0300" stop="20261231153500 -0300">
 		<title>El amanecer de los Croods</title>
@@ -16548,49 +16479,9 @@
 		<title>El amanecer de los Croods</title>
 		<desc>Los Croods encuentran nuevos amigos, nuevas criaturas y ven un mundo que nunca antes habían visto.</desc>
 	</programme>
-	<programme channel="123193" start="20261231160000 -0300" stop="20261231162500 -0300">
-		<title>Spirit: Cabalgando libre: Academia de equitación</title>
-		<desc>Lucky y sus amigas dejan Miradero para vivir y aprender en la prestigiosa Academia de Equitación Palomino Bluffs.</desc>
-	</programme>
-	<programme channel="123193" start="20261231162500 -0300" stop="20261231165000 -0300">
-		<title>Spirit: Cabalgando libre: Academia de equitación</title>
-		<desc>Lucky y sus amigas dejan Miradero para vivir y aprender en la prestigiosa Academia de Equitación Palomino Bluffs.</desc>
-	</programme>
-	<programme channel="123193" start="20261231165000 -0300" stop="20261231171500 -0300">
-		<title>Spirit: Cabalgando libre: Academia de equitación</title>
-		<desc>Lucky y sus amigas dejan Miradero para vivir y aprender en la prestigiosa Academia de Equitación Palomino Bluffs.</desc>
-	</programme>
-	<programme channel="123193" start="20261231171500 -0300" stop="20261231174000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Dos amigos de cuarto grado convierten a su intrépido director en el Capitán Calzoncillos, un superhéroe que busca salvar el día.</desc>
-	</programme>
-	<programme channel="123193" start="20261231174000 -0300" stop="20261231180500 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Dos amigos de cuarto grado convierten a su intrépido director en el Capitán Calzoncillos, un superhéroe que busca salvar el día.</desc>
-	</programme>
-	<programme channel="123193" start="20261231180500 -0300" stop="20261231183000 -0300">
-		<title>Las épicas aventuras del Capitán Calzoncillos</title>
-		<desc>Dos amigos de cuarto grado convierten a su intrépido director en el Capitán Calzoncillos, un superhéroe que busca salvar el día.</desc>
-	</programme>
-	<programme channel="123193" start="20261231183000 -0300" stop="20261231185500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Con ayuda de su hermano y cómplice, Tim, el jefe en pañales intenta equilibrar la vida familiar con su trabajo.</desc>
-	</programme>
-	<programme channel="123193" start="20261231185500 -0300" stop="20261231192000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Con ayuda de su hermano y cómplice, Tim, el jefe en pañales intenta equilibrar la vida familiar con su trabajo.</desc>
-	</programme>
-	<programme channel="123193" start="20261231192000 -0300" stop="20261231194500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Con ayuda de su hermano y cómplice, Tim, el jefe en pañales intenta equilibrar la vida familiar con su trabajo.</desc>
-	</programme>
 	<programme channel="123193" start="20261231194500 -0300" stop="20261231201000 -0300">
 		<title>Trolls: ¡No pierdas el ritmo!</title>
 		<desc>Las aventuras animadas de Poppy, Branch y el resto de los residentes de Troll Village.</desc>
-	</programme>
-	<programme channel="123193" start="20261231201000 -0300" stop="20261231203500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Audrey, Lotta y Dot están de regreso en la calle Harvey, donde se enfrentan a nuevos enemigos y conocen a sus ídolos.</desc>
 	</programme>
 	<programme channel="123193" start="20261231203500 -0300" stop="20261231210000 -0300">
 		<title>¡Chicas Harvey por siempre!</title>
