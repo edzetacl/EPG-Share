@@ -1839,6 +1839,10 @@
 		<title>CV directo</title>
 		<desc>Venta de productos de todo tipo.</desc>
 	</programme>
+	<programme channel="15178" start="20261231210000 -0300" stop="20261231220000 -0300">
+		<title>Foro Once</title>
+		<desc>El festival OTI era un concurso de canciones que se realizaba en cada país de Iberoamérica.</desc>
+	</programme>
 	<programme channel="15178" start="20261231230000 -0300" stop="20270101000000 -0300">
 		<title>XI Festival Mundial del Bolero</title>
 		<desc>La más destacada celebración del género. El XI Festival Mundial del Bolero se llevó a cabo en el Teatro de La Ciudad Esperanza Iris.</desc>
@@ -1850,6 +1854,10 @@
 	<programme channel="15178" start="20270101030000 -0300" stop="20270101030200 -0300">
 		<title>Himno nacional</title>
 		<desc>Entonación de las notas del himno nacional de Venezuela.</desc>
+	</programme>
+	<programme channel="15178" start="20270101030200 -0300" stop="20270101044500 -0300">
+		<title>Chachita la de Triana</title>
+		<desc>Un pintor se casa en Sevilla con una bailarina, causando el enojo de su padre, y cuando nace su hija es el peor momento.</desc>
 	</programme>
 	<programme channel="15178" start="20270101060000 -0300" stop="20270101074500 -0300">
 		<title>Diálogos en confianza</title>
@@ -1867,10 +1875,6 @@
 		<title>Radio, Televisión, y Cinematografía</title>
 		<desc>Radio, Televisión y Cinematografía.</desc>
 	</programme>
-	<programme channel="15178" start="20270101090700 -0300" stop="20270101093000 -0300">
-		<title>México biocultural</title>
-		<desc>Una visita a uno de los espacios naturales protegidos dentro de la zona arqueológica de Palenque, Chiapas. Gracias a su diversidad de flora y fauna, desde 1979 es considerada Patrimonio Mundial de la Humanidad.</desc>
-	</programme>
 	<programme channel="15178" start="20270101093000 -0300" stop="20270101100000 -0300">
 		<title>Perspectivas históricas</title>
 		<desc>Análisis del significado, impacto e interés por la justicia y reparación para las víctimas de desaparición forzada en la historia de México, así como el papel del Estado y las comisiones de la verdad en el proceso.</desc>
@@ -1879,13 +1883,6 @@
 		<title>Festival Internacional Cervantino 2026</title>
 		<desc>Espectáculo musical y visual que celebra la riqueza cultural de Michoacán y su aporte a la identidad mexicana. Un viaje de diversos estilos musicales y danzas.</desc>
 	</programme>
-	<programme channel="15178" start="20270101121500 -0300" stop="20270101123000 -0300">
-		<title>Historia del pueblo mexicano</title>
-		<desc>En la segunda mitad del siglo 19, se formaron en el país comunidades que promovieron la construcción de una sociedad justa, como las asociaciones mutualistas y la primera organización nacional de trabajadores "El Gran Círculo de Obreros de México".</desc>
-	</programme>
-	<programme channel="15178" start="20270101123000 -0300" stop="20270101143000 -0300">
-		<title>Diálogos en confianza</title>
-	</programme>
 	<programme channel="15178" start="20270101143000 -0300" stop="20270101161500 -0300">
 		<title>Chachita la de Triana</title>
 		<desc>Un pintor se casa en Sevilla con una bailarina, causando el enojo de su padre, y cuando nace su hija es el peor momento.</desc>
@@ -1893,25 +1890,6 @@
 	<programme channel="15178" start="20270101161500 -0300" stop="20270101163000 -0300">
 		<title>Colores del fútbol</title>
 		<desc>Un deporte que trasciende fronteras y que es el punto de partida de esta serie de documentales producidos conjuntamente.</desc>
-	</programme>
-	<programme channel="15178" start="20270101163000 -0300" stop="20270101183000 -0300">
-		<title>Festival Internacional Cervantino 2026</title>
-	</programme>
-	<programme channel="15178" start="20270101183000 -0300" stop="20270101185500 -0300">
-		<title>Tu cocina</title>
-		<desc>En esta ocasión Yuri nos presenta recetas preparadas donde el ingrediente principal es el maíz.</desc>
-	</programme>
-	<programme channel="15178" start="20270101185500 -0300" stop="20270101193000 -0300">
-		<title>Lu y sus amigos</title>
-		<desc>Lu está impaciente por celebrar Navidad con sus amigos y su familia, especialmente con su primo recién nacido.</desc>
-	</programme>
-	<programme channel="15178" start="20270101193000 -0300" stop="20270101194500 -0300">
-		<title>Open Season: La naturaleza llama</title>
-		<desc>Un oso de la cueva descongelado es confundido con Boog y causa estragos cuando lo llevan de regreso al campamento.</desc>
-	</programme>
-	<programme channel="15178" start="20270101194500 -0300" stop="20270101200000 -0300">
-		<title>Open Season: La naturaleza llama</title>
-		<desc>Un oso de la cueva descongelado es confundido con Boog y causa estragos cuando lo llevan de regreso al campamento.</desc>
 	</programme>
 	<programme channel="15178" start="20270101200000 -0300" stop="20270101215500 -0300">
 		<title>Amar fue su pecado</title>
@@ -2930,6 +2908,13 @@
 	<programme channel="61719" start="20270103080000 -0300" stop="20270103090000 -0300">
 		<title>Milenio 23H con Jorge Martínez</title>
 	</programme>
+	<programme channel="114762" start="20261231210000 -0300" stop="20261231230000 -0300">
+		<title>La fiesta del bolero de México y Cuba para el mundo</title>
+	</programme>
+	<programme channel="114762" start="20261231230000 -0300" stop="20270101010000 -0300">
+		<title>Goitia, un dios para sí mismo</title>
+		<desc>La vida de un pintor, incomprendido en su época, que logró plasmar su visión sobre la desigualdad y las luchas sociales.</desc>
+	</programme>
 	<programme channel="114762" start="20270101010000 -0300" stop="20270101020000 -0300">
 		<title>En Corto</title>
 		<desc>Compilación de cortometrajes y un espacio de expresión para sus creadores.</desc>
@@ -2938,9 +2923,12 @@
 		<title>Festival Internacional Cervantino 2026</title>
 		<desc>Una celebración donde las fronteras se borran para dar paso al arte, la música y la diversidad cultural. El 53 Festival Internacional Cervantino reúne en Guanajuato voces, tradiciones y propuestas contemporáneas de México y el mundo, con una programación que conecta distintas formas de crear, sentir y compartir la cultura.</desc>
 	</programme>
-	<programme channel="114762" start="20270101083500 -0300" stop="20270101091500 -0300">
-		<title>México lindo</title>
-		<desc>La confitería tradicional de México se distingue por la variedad de obleas, natillas, cajetas y otras golosinas. Un recorrido por tres estados de la República mexicana para descubrir la magia de la elaboración de los dulces artesanales más queridos.</desc>
+	<programme channel="114762" start="20270101033500 -0300" stop="20270101053500 -0300">
+		<title>La fiesta del bolero de México y Cuba para el mundo</title>
+	</programme>
+	<programme channel="114762" start="20270101063500 -0300" stop="20270101073500 -0300">
+		<title>Quienes hacen nuestro cine</title>
+		<desc>Relato sobre el proceso de génesis, producción, rodaje y las repercusiones de la película "Amores perros".</desc>
 	</programme>
 	<programme channel="114762" start="20270101091500 -0300" stop="20270101103000 -0300">
 		<title>France 24</title>
@@ -2950,23 +2938,9 @@
 		<title>Conversatorios desde la FIL Zócalo</title>
 		<desc>En el marco de la #FILZócalo2026, Sol González Eguia, participante de la Global Sumud Flotilla, analiza cómo el genocidio en Palestina destruye la memoria colectiva y rompe familias. Sigue el conversatorio Palestina, el genocidio en curso.</desc>
 	</programme>
-	<programme channel="114762" start="20270101113000 -0300" stop="20270101133000 -0300">
-		<title>México y Cuba: una historia fraterna de delicada honestidad</title>
-		<desc>Se propone mostrar la relación fraternal entre México y Cuba, la cual viene de lejos y se asienta en hombres y mujeres que lucharon en su momento por la independencia de sus respectivos pueblos.</desc>
-	</programme>
 	<programme channel="114762" start="20270101133000 -0300" stop="20270101143000 -0300">
 		<title>Mañanera 360</title>
 		<desc>Análisis de los temas de mayor interés de la conferencia matutina presidencial, así como un balance informativo de lo que sucede en México.</desc>
-	</programme>
-	<programme channel="114762" start="20270101143000 -0300" stop="20270101153000 -0300">
-		<title>A fonda</title>
-		<desc>Ya sea por falta de una liturgia propia, por la necesidad de la urgencia o desparpajo casi anárquico, los chilangos han creado una ciudad poco solemne y con reglas poco claras, pero que existen. No creen en las recetas, pero valoran los formatos.</desc>
-	</programme>
-	<programme channel="114762" start="20270101153000 -0300" stop="20270101163000 -0300">
-		<title>A la conquista del sabor</title>
-	</programme>
-	<programme channel="114762" start="20270101163000 -0300" stop="20270101184000 -0300">
-		<title>Festival Internacional Cervantino 2026</title>
 	</programme>
 	<programme channel="114762" start="20270101184000 -0300" stop="20270101205000 -0300">
 		<title>La gallina clueca</title>
@@ -4315,9 +4289,6 @@
 		<title>Rubrica TG2</title>
 		<desc>Una serie de reportajes especiales para explorar diferentes temas de interés general y comprender mejor la sociedad en la que vivimos, con las últimas actualizaciones y las novedades más importantes.</desc>
 	</programme>
-	<programme channel="75785" start="20270101100000 -0300" stop="20270101113000 -0300">
-		<title>Ombre di gloria</title>
-	</programme>
 	<programme channel="75785" start="20270101113000 -0300" stop="20270101120000 -0300">
 		<title>Cartoni animati</title>
 		<desc>Selezione di cartoni animati a cura della rete: spazio di programmazione dedicato ai più piccoli.</desc>
@@ -4340,9 +4311,6 @@
 	<programme channel="75785" start="20270101160000 -0300" stop="20270101163000 -0300">
 		<title>Tg1</title>
 		<desc>TG1, experto en la información y las noticias, es el noticiero más visto de la televisión italiana.</desc>
-	</programme>
-	<programme channel="75785" start="20270101163000 -0300" stop="20270101170000 -0300">
-		<title>Fashion Beat</title>
 	</programme>
 	<programme channel="75785" start="20270101170000 -0300" stop="20270101181500 -0300">
 		<title>È sempre mezzogiorno</title>
@@ -7349,23 +7317,23 @@
 		<title>Nuestro hogar en la montaña</title>
 		<desc>Una pareja está preparada para escapar del ruido y caos de Charlotte, Carolina del Norte, y rodearse de las vistas de la cordillera Azul en una casa de vacaciones; buscan un lugar cerca de Hendersonville con espacio para la familia.</desc>
 	</programme>
-	<programme channel="111055" start="20270103062200 -0300" stop="20270103064500 -0300">
+	<programme channel="111055" start="20270103062200 -0300" stop="20270103065100 -0300">
 		<title>La mejor inversión</title>
 		<desc>Grandes reformas en Boston. Un porche cubierto se convierte en una suite principal. Renovación de la cocina. Zona de espera.</desc>
 	</programme>
-	<programme channel="111055" start="20270103064500 -0300" stop="20270103070500 -0300">
+	<programme channel="111055" start="20270103065100 -0300" stop="20270103071100 -0300">
 		<title>Carpas hawaianas</title>
 		<desc>Nathan y Jenny desean construir una yurta en su propiedad de Oahu. Sin embargo, cuando la lluvia y el lodo demoran la construcción, Nathan y Jenny trabajan contra reloj para finalizar la yurta a tiempo.</desc>
 	</programme>
-	<programme channel="111055" start="20270103070500 -0300" stop="20270103075000 -0300">
+	<programme channel="111055" start="20270103071100 -0300" stop="20270103075700 -0300">
 		<title>Nuestro hogar frente al lago: renovación</title>
 		<desc>Una familia de militares, conocida por sus frecuentes traslados, busca una propiedad frente al lago que les sirva de punto de referencia. Su escapada frente al mar será un lugar donde los niños puedan crecer y crear recuerdos en el agua.</desc>
 	</programme>
-	<programme channel="111055" start="20270103075000 -0300" stop="20270103083300 -0300">
+	<programme channel="111055" start="20270103075700 -0300" stop="20270103084200 -0300">
 		<title>La búsqueda del diseñador estrella</title>
 		<desc>Los finalistas crean el episodio piloto del programa de diseño de sus sueños; creando un cuarto para los dueños actuales.</desc>
 	</programme>
-	<programme channel="111055" start="20270103083300 -0300" stop="20270103091700 -0300">
+	<programme channel="111055" start="20270103084200 -0300" stop="20270103092400 -0300">
 		<title>Hogares increíbles</title>
 		<desc>Una casa hace olas en Los Ángeles; una casa Danesa abrazos a sus propietarios; graffiti; casa de burbuja de vidrio; antiguo aserradero; orbitando departamento francés; edificios de granjas italianas.</desc>
 	</programme>
@@ -14917,10 +14885,6 @@
 		<title>NFL GameDay Final</title>
 		<desc>The crew wraps up the day's NFL action with all the highlights and reactions from the game plus postgame interviews with the night's best performers.</desc>
 	</programme>
-	<programme channel="34710" start="20270101070000 -0300" stop="20270101100000 -0300">
-		<title>NFL Football</title>
-		<desc>Watch American Football action as Baltimore Ravens takes on Cincinnati Bengals.</desc>
-	</programme>
 	<programme channel="34710" start="20270101100000 -0300" stop="20270101120000 -0300">
 		<title>Good Morning Football</title>
 		<desc>NFL Network enters the morning show fray with a three-hour live presentation. Each day, "Good Morning Football" brings viewers up-to-the-minute breaking NFL news and local NFL stories on a national platform. The show features a combination of headline-making interviews and a discussion of a wide array of issues in the areas of sports, news and entertainment. By booking celebrity guests and opinionated national and local journalists -- and taking advantage of a close collaboration with all 32 NFL franchises -- "Good Morning Football" breaks out within and well beyond its time period.</desc>
@@ -14933,21 +14897,9 @@
 		<title>NFL Total Access</title>
 		<desc>The NFL Network's flagship program airs six nights a week, churning out the day's top headlines and much more covering all 32 teams. The show also provides fans with exclusive footage from inside team facilities and interviews with players and coaches. Joining host MJ Acosta-Ruiz with analysis and insight are a deep roster of NFL Network personnel plus other former players as guest analysts throughout each week.</desc>
 	</programme>
-	<programme channel="34710" start="20270101160000 -0300" stop="20270101170000 -0300">
-		<title>NFL Football</title>
-		<desc>The Cowboys host the Eagles in an NFC East rivalry game at AT&amp;T Stadium. Dallas are 5-6 after a 51-30 win over Tennessee, while Philadelphia arrive at 3-7 having dropped seven straight before last week's narrow win over Pittsburgh.</desc>
-	</programme>
 	<programme channel="34710" start="20270101170000 -0300" stop="20270101180000 -0300">
 		<title>NFL Football</title>
 		<desc>The Denver Broncos host the Buffalo Bills in NFL regular-season play at Empower Field at Mile High. First and second in the AFC square off in a Christmas Week 16 game. Denver stands at 11-3 and Buffalo at 12-2 heading into the contest.</desc>
-	</programme>
-	<programme channel="34710" start="20270101180000 -0300" stop="20270101190000 -0300">
-		<title>NFL Football</title>
-		<desc>The Green Bay Packers host the Buffalo Bills in NFL regular-season play at Lambeau Field. The Bills arrive at 10-2 and first in the AFC East, while Green Bay, at 7-5, is coming off a win in New Orleans.</desc>
-	</programme>
-	<programme channel="34710" start="20270101190000 -0300" stop="20270101200000 -0300">
-		<title>NFL Football</title>
-		<desc>The Rams host the Bills at SoFi Stadium. Buffalo lost its previous game to New England 29-26, while the Rams have alternated wins and losses. The Rams rely on Matthew Stafford, who has six touchdowns; Buffalo looks to Josh Allen, who has six as well.</desc>
 	</programme>
 	<programme channel="34710" start="20270101200000 -0300" stop="20270101210000 -0300">
 		<title>NFL Games of the Year</title>
@@ -16094,6 +16046,14 @@
 		<title>Playlist Telehit</title>
 		<desc>Una playlist preparada para cuando no se sabe qué escuchar, con las canciones más top del momento.</desc>
 	</programme>
+	<programme channel="27773" start="20261231210000 -0300" stop="20261231220000 -0300">
+		<title>Asi lo Vivimos</title>
+		<desc>Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.</desc>
+	</programme>
+	<programme channel="27773" start="20270101040500 -0300" stop="20270101050000 -0300">
+		<title>Asi lo Vivimos</title>
+		<desc>Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.</desc>
+	</programme>
 	<programme channel="27773" start="20270101050000 -0300" stop="20270101060000 -0300">
 		<title>Showbiz</title>
 	</programme>
@@ -16101,17 +16061,11 @@
 		<title>Asi lo Vivimos</title>
 		<desc>Un resumen de los eventos noticiosos más importantes del año en política, economía, deportes, desastres naturales y más.</desc>
 	</programme>
-	<programme channel="27773" start="20270101090000 -0300" stop="20270101100000 -0300">
-		<title>La historia completa con Anderson Cooper</title>
-	</programme>
 	<programme channel="27773" start="20270101100000 -0300" stop="20270101110000 -0300">
 		<title>CNN América</title>
 	</programme>
 	<programme channel="27773" start="20270101110000 -0300" stop="20270101120000 -0300">
 		<title>CNN América</title>
-	</programme>
-	<programme channel="27773" start="20270101120000 -0300" stop="20270101130000 -0300">
-		<title>Foro de jóvenes latinos: el poder de su voto</title>
 	</programme>
 	<programme channel="27773" start="20270101130000 -0300" stop="20270101140000 -0300">
 		<title>Asi lo Vivimos</title>
@@ -16396,122 +16350,6 @@
 	<programme channel="123193" start="20270101053000 -0300" stop="20270101060000 -0300">
 		<title>Trollhunters</title>
 		<desc>Después de encontrar un misterioso amuleto, un adolescente y sus amigos persiguen un destino poco probable y se disponen a salvar dos mundos.</desc>
-	</programme>
-	<programme channel="123193" start="20270101083500 -0300" stop="20270101090000 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Bob gana mucha fama con los juegos de árcade, pero pone a prueba su humildad. Tom quiere que Larry lo ayude a vencer a su actor rival.</desc>
-	</programme>
-	<programme channel="123193" start="20270101090000 -0300" stop="20270101092500 -0300">
-		<title>VeggieTales: En la Ciudad</title>
-		<desc>Larry quiere demostrarle a sus amigos que su langosta puede cantar y bailar. Larry se esfuerza por aprender una pirueta de skateboard.</desc>
-	</programme>
-	<programme channel="123193" start="20270101092500 -0300" stop="20270101095000 -0300">
-		<title>Dinotrux - Supercargados</title>
-		<desc>Basu come turbos y pierde el control, pero puede que esta inesperada hiperactividad lo ayude a detener a los Chatarradáctilos.</desc>
-	</programme>
-	<programme channel="123193" start="20270101095000 -0300" stop="20270101101500 -0300">
-		<title>Dinotrux - Supercargados</title>
-		<desc>Dozer tiene un problema de sobrecalentamiento y debe esforzarse por no perder la calma. Sus amigos lo ayudan con baños minerales.</desc>
-	</programme>
-	<programme channel="123193" start="20270101101500 -0300" stop="20270101104000 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Casper se convierte en un sustituto gárgola para la seguridad de su escuela; después, una maldición que se multiplica está arruinando el modelo del barco de Casper.</desc>
-	</programme>
-	<programme channel="123193" start="20270101104000 -0300" stop="20270101110500 -0300">
-		<title>La escuela del terror de Casper</title>
-		<desc>Una enojada Caja Sorpresa busca la forma de vengarse de los directores de la escuela; un dulce extraterrestre se une al grupo.</desc>
-	</programme>
-	<programme channel="123193" start="20270101110500 -0300" stop="20270101113000 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip y Oh cuentan cómo ayudaron a los buvs y a los humanos a hacerse amigos. Tras tomar un jugo buv energizante, los abuelos de Tip se sienten mejor que nunca.</desc>
-	</programme>
-	<programme channel="123193" start="20270101113000 -0300" stop="20270101115500 -0300">
-		<title>Home: las aventuras de Tip y Oh</title>
-		<desc>Tip y Oh compiten por encontrar la pareja perfecta para Lucy. En el parque acuático, Tip está cansada de tener que mantener a Oh y a Elrod fuera de peligro.</desc>
-	</programme>
-	<programme channel="123193" start="20270101115500 -0300" stop="20270101122000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Cuando Sherman dice una mentira, Peabody quiere enseñarle que la honestidad es la mejor política. Peabody y Sherman viajan a Chicago para conocer al fundador de la primera agencia de detectives privados, el Sr. Pinkerton.</desc>
-	</programme>
-	<programme channel="123193" start="20270101122000 -0300" stop="20270101124500 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Una visita de Juanito Manzanas transforma el penthouse en un paraíso. La reina Hatshepsut abre el primer zoológico del mundo.</desc>
-	</programme>
-	<programme channel="123193" start="20270101124500 -0300" stop="20270101131000 -0300">
-		<title>El show de Peabody y Sherman</title>
-		<desc>Peabody y Sherman ayudan a Hobson con su lista de deseos. La histórica caminata del explorador Robert Peary hacia el Polo Norte se desvía hacia el taller de Santa Claus.</desc>
-	</programme>
-	<programme channel="123193" start="20270101131000 -0300" stop="20270101133500 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Cada chica Harvey comparte una historia de su pasado. Gerald conduce a la pandilla a visitar su ciudad natal.</desc>
-	</programme>
-	<programme channel="123193" start="20270101133500 -0300" stop="20270101140000 -0300">
-		<title>¡Chicas Harvey por siempre!</title>
-		<desc>Frufrú finge ser un psíquico. Dot se enfrenta a los Apesto-Bandidos, un equipo maloliente que se parece mucho a los chicos Bloogey.</desc>
-	</programme>
-	<programme channel="123193" start="20270101140000 -0300" stop="20270101142500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Una historia de terror asusta a Grandulón. Poppy idea un plan para ayudarlo. Grandulón contrata a un entrenador para preparar al Sr. Peluche.</desc>
-	</programme>
-	<programme channel="123193" start="20270101142500 -0300" stop="20270101145000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Un nuevo concursante de los Juegos de Fiesta podría eclipsar a Diamantino. Poppy y Ramón narran cuentos clásicos para entretener a los niños.</desc>
-	</programme>
-	<programme channel="123193" start="20270101145000 -0300" stop="20270101151500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Satín y Seda montan un desfile para sorprender a una creadora de tendencias. Con una guerra de almohadas, la aldea decidirá a quién pertenece la almohada del destino.</desc>
-	</programme>
-	<programme channel="123193" start="20270101151500 -0300" stop="20270101154000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Un cofre con disfraces de Trolls y un diario produce que Branch sospeche que un impostor los vigila de cerca. Poppy oculta su temor ante los demás, pero ayuda a Branch.</desc>
-	</programme>
-	<programme channel="123193" start="20270101154000 -0300" stop="20270101160500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Branch aprende la importancia de la paciencia cuando Poppy le enseña las técnicas de "pelo-jitsu". Chiquilina quiere suavizar su intensidad.</desc>
-	</programme>
-	<programme channel="123193" start="20270101160500 -0300" stop="20270101163000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Branch ha pasado a ser uno de los mejores amigos de Poppy y el padre de Poppy lo invita a ir de caza. Además, DJ Suqui es la encargada de organizar la próxima fiesta.</desc>
-	</programme>
-	<programme channel="123193" start="20270101163000 -0300" stop="20270101165500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Un trozo de arcoíris cae como un meteorito y hay que arreglarlo antes de que caiga entero y acabe con todo. Branch y Nube irán a arreglarlo.</desc>
-	</programme>
-	<programme channel="123193" start="20270101165500 -0300" stop="20270101172000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Cuando Cooper le pierde el rastro a Guy Diamond en un bosque, Poppy y Branch lo ayudan a volver sobre sus pasos. Poppy promete recrear el postre favorito de Branch a cualquier precio.</desc>
-	</programme>
-	<programme channel="123193" start="20270101172000 -0300" stop="20270101174500 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Las fiestas Pop Up están de moda y aparecen en cualquier momento. Además, desde que capturaron a Arquero, los Trolls tratan de conseguir su amistad.</desc>
-	</programme>
-	<programme channel="123193" start="20270101174500 -0300" stop="20270101181000 -0300">
-		<title>Trolls: ¡No pierdas el ritmo!</title>
-		<desc>Los Trolls descubren que Arquero no era el único espía de los Asaltafiestas. Poppy confía en que Arquero los va a ayudar, pero Branch no confía en él.</desc>
-	</programme>
-	<programme channel="123193" start="20270101181000 -0300" stop="20270101183500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>El amor por los bebés nunca fue mejor, pero todo podría cambiar en un santiamén. Jefe Bebé y su equipo tienen a Bubbeezee entre ceja y ceja.</desc>
-	</programme>
-	<programme channel="123193" start="20270101183500 -0300" stop="20270101190000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Como el recién nombrado director general, Jefe Bebé establece una meta para que el amor de los bebés alcance el 100 por ciento, y todos trabajan horas extras para complacerlo.</desc>
-	</programme>
-	<programme channel="123193" start="20270101190000 -0300" stop="20270101192500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Jefe Bebé le declara la guerra a un popular programa de televisión protagonizado por una cabra enana, un tamandua y su manipulador humano.</desc>
-	</programme>
-	<programme channel="123193" start="20270101192500 -0300" stop="20270101195000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Jefe Bebé organiza una fiesta para combatir la baja moral de la empresa, luego envía a un gerente para ayudar a Tim a manejar algunos negocios familiares.</desc>
-	</programme>
-	<programme channel="123193" start="20270101195000 -0300" stop="20270101201500 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Para incrementar el amor por los bebés, el Jefe Bebé planea cambiar el nombre del equipo de fútbol local.</desc>
-	</programme>
-	<programme channel="123193" start="20270101201500 -0300" stop="20270101204000 -0300">
-		<title>Un jefe en pañales: De vuelta a los negocios</title>
-		<desc>Después de colarse para ver una película para adultos, Tim está listo para el mundo de los adultos. El Jefe Bebé duerme en la casa de un amigo.</desc>
 	</programme>
 	<programme channel="123193" start="20270101204000 -0300" stop="20270101210500 -0300">
 		<title>Un jefe en pañales: De vuelta a los negocios</title>
